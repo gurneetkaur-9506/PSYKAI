@@ -1,6 +1,0 @@
-{
-    "eyra.model": "openai/gpt-oss-20b",
-    "eyra.retentionDays": 90,
-    "eyra.privacyMode": false,
-    "eyra.preferredLanguage": "python"
-}
