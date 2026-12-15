@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Create Account</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- LEFT SIDE — 55% CINEMATIC PHOTOGRAPHY -->
+    <section class="relative w-full lg:w-[55%] min-h-[280px] lg:min-h-[1024px] flex flex-col justify-between overflow-hidden border-b lg:border-b-0 lg:border-r border-outline bg-surface" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIS3pfrj9kufRF0IU17z2muK9DGrfvVZ8lZWlYOOkanydfV2qt5TBCMM-m4GM6If7BMSkH8dMxMQkRijvcKZfCvZ2_sDOQeeN5lAXPArbVIuL3Eovy1mnlmDJniijekrKTirauhgkRqXAIg_KnocjVAEjVTNFTsojtsAsWm0IHf_CjGuiVHxXtcbG-q2uuwRsAWZTKHEx_DILt3oivuGya5_e2zOPkud5HJRWuN8iP_anzlDWImNawEowmTubA" alt="Contemplative profile beside a glass prism in low light" class="absolute inset-0 w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/55 to-surface/75"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-surface/75 via-transparent to-surface/65"></div>
+
+      <div class="relative z-10 p-6 sm:p-8 lg:p-12 flex items-center justify-between gap-4">
+        <a href="../landing-page/PsykaiLandingPage.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors">
+          <span data-design-text-token="headline-sm">PSYKAI</span>
+        </a>
+        <div class="hidden sm:flex items-center gap-3">
+          <span class="w-4 h-px bg-highlight-red inline-block"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">FIG. 02 / PERSONAL ARCHIVE</span>
+        </div>
+      </div>
+
+      <div class="relative z-10 p-6 sm:p-8 lg:p-12 flex flex-col gap-3 max-w-xl">
+        <div class="flex items-center gap-3">
+          <span class="w-5 h-px bg-highlight-red inline-block"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">DECODE. DISCOVER. EVOLVE.</span>
+        </div>
+        <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">
+          Curiosity is where <span class="italic">discovery begins.</span>
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Curate books, peer-reviewed research, cinema and conversations around the psychology that intrigues you.
+        </p>
+      </div>
+    </section>
+
+    <!-- RIGHT SIDE — 45% CHARCOAL FORM -->
+    <main class="w-full lg:w-[45%] bg-surface-container-low flex flex-col justify-center px-6 py-10 sm:px-12 lg:px-14">
+      <div class="w-full max-w-md mx-auto flex flex-col gap-6">
+        <header class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Create your account.</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Build a personal library around the psychology that fascinates you.</p>
+        </header>
+
+        <div id="signup-alert" hidden role="alert" class="p-3.5 bg-surface border border-highlight-red rounded-sm flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-body-md text-on-surface shrink-0 mt-0.5" aria-hidden="true">error_outline</span>
+          <p id="signup-alert-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></p>
+        </div>
+
+        <button id="google-signup-btn" type="button" class="w-full inline-flex items-center justify-center gap-3 px-4 py-3 bg-surface border border-outline rounded-sm text-on-surface hover:border-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#F5EFE6" d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81Z"></path>
+          </svg>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Sign up with Google</span>
+        </button>
+
+        <div class="flex items-center gap-4">
+          <span class="flex-1 h-px bg-outline"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">OR</span>
+          <span class="flex-1 h-px bg-outline"></span>
+        </div>
+
+        <form id="signup-form" novalidate class="flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="signup-name" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">FULL NAME</label>
+            <input id="signup-name" type="text" required autocomplete="name" placeholder="Aarav Kapoor" class="w-full bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-highlight-red focus:ring-0 transition-colors">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="signup-email" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">EMAIL ADDRESS</label>
+            <input id="signup-email" type="email" required autocomplete="email" placeholder="name@domain.com" class="w-full bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-highlight-red focus:ring-0 transition-colors">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="signup-password" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PASSWORD</label>
+            <div class="relative flex items-center">
+              <input id="signup-password" type="password" required autocomplete="new-password" placeholder="Create a password" class="w-full bg-surface border border-outline rounded-sm pl-3.5 pr-11 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-highlight-red focus:ring-0 transition-colors">
+              <button type="button" data-pw-toggle="signup-password" aria-label="Show password" class="pw-toggle-btn absolute right-3 text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Password Requirements -->
+          <div class="p-3 bg-surface border border-outline-variant rounded-sm flex flex-col gap-1.5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PASSWORD REQUIREMENTS</span>
+            <ul class="flex flex-col gap-1">
+              <li id="req-len" class="flex items-center gap-2 font-body text-body-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">radio_button_unchecked</span>
+                <span data-design-text-token="body-sm">At least 8 characters</span>
+              </li>
+              <li id="req-upper" class="flex items-center gap-2 font-body text-body-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">radio_button_unchecked</span>
+                <span data-design-text-token="body-sm">One uppercase letter</span>
+              </li>
+              <li id="req-num" class="flex items-center gap-2 font-body text-body-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">radio_button_unchecked</span>
+                <span data-design-text-token="body-sm">One number</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="signup-confirm" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">CONFIRM PASSWORD</label>
+            <div class="relative flex items-center">
+              <input id="signup-confirm" type="password" required autocomplete="new-password" placeholder="Re-enter your password" class="w-full bg-surface border border-outline rounded-sm pl-3.5 pr-11 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-highlight-red focus:ring-0 transition-colors">
+              <button type="button" data-pw-toggle="signup-confirm" aria-label="Show confirm password" class="pw-toggle-btn absolute right-3 text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <label class="inline-flex items-start gap-2.5 cursor-pointer pt-1">
+            <input id="signup-terms" type="checkbox" required class="mt-0.5 rounded-sm bg-surface border-outline text-primary focus:ring-highlight-red">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              I agree to the <a href="#terms" class="text-on-surface border-b border-outline hover:border-highlight-red">Terms</a> and <a href="#privacy" class="text-on-surface border-b border-outline hover:border-highlight-red">Privacy Policy</a>.
+            </span>
+          </label>
+
+          <button id="signup-submit-btn" type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-5 py-3 rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors disabled:opacity-40 disabled:pointer-events-none mt-1">
+            <span id="signup-submit-label" data-design-text-token="label-lg" class="font-body text-label-lg">Create Account</span>
+          </button>
+        </form>
+
+        <div class="pt-4 border-t border-outline-variant text-center">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            Already have an account?
+            <a href="../auth-signin/PsykaiSignIn.html" class="text-on-surface border-b border-outline hover:border-highlight-red pb-0.5 ml-1 transition-colors">Sign in</a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll(".pw-toggle-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = document.getElementById(btn.getAttribute("data-pw-toggle"));
+          if (!target) return;
+          var isHidden = target.type === "password";
+          target.type = isHidden ? "text" : "password";
+          btn.querySelector("span").textContent = isHidden ? "visibility_off" : "visibility";
+        });
+      });
+
+      var pw = document.getElementById("signup-password");
+      var reqLen = document.getElementById("req-len");
+      var reqUpper = document.getElementById("req-upper");
+      var reqNum = document.getElementById("req-num");
+
+      function updateReq(el, ok) {
+        el.querySelector("span").textContent = ok ? "check_circle" : "radio_button_unchecked";
+        el.className = "flex items-center gap-2 font-body text-body-sm " + (ok ? "text-on-surface" : "text-on-surface-variant");
+      }
+
+      pw.addEventListener("input", function () {
+        var v = pw.value || "";
+        updateReq(reqLen, v.length >= 8);
+        updateReq(reqUpper, /[A-Z]/.test(v));
+        updateReq(reqNum, /[0-9]/.test(v));
+      });
+
+      var form = document.getElementById("signup-form");
+      var alertBox = document.getElementById("signup-alert");
+      var alertText = document.getElementById("signup-alert-text");
+      var submitBtn = document.getElementById("signup-submit-btn");
+      var submitLabel = document.getElementById("signup-submit-label");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        alertBox.setAttribute("hidden", "");
+
+        var name = (document.getElementById("signup-name").value || "").trim();
+        var email = (document.getElementById("signup-email").value || "").trim();
+        var p1 = pw.value || "";
+        var p2 = document.getElementById("signup-confirm").value || "";
+        var terms = document.getElementById("signup-terms").checked;
+
+        if (!name || !email || email.indexOf("@") === -1) {
+          alertText.textContent = "Please provide your full name and a valid email address.";
+          alertBox.removeAttribute("hidden");
+          return;
+        }
+        if (p1.length < 8 || !/[A-Z]/.test(p1) || !/[0-9]/.test(p1)) {
+          alertText.textContent = "Password must meet all listed requirements.";
+          alertBox.removeAttribute("hidden");
+          return;
+        }
+        if (p1 !== p2) {
+          alertText.textContent = "Passwords do not match.";
+          alertBox.removeAttribute("hidden");
+          return;
+        }
+        if (!terms) {
+          alertText.textContent = "Please agree to the Terms and Privacy Policy to continue.";
+          alertBox.removeAttribute("hidden");
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitLabel.textContent = "Creating account...";
+        setTimeout(function () {
+          window.location.href = "../auth-verify-email/PsykaiEmailVerification.html";
+        }, 450);
+      });
+    })();
+  </script>
+
+
+</body></html>

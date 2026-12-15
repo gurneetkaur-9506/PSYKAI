@@ -1,0 +1,611 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — The Psychology of Power | Collection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. AUTHENTICATED NAVIGATION -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline text-on-surface hover:border-highlight-red transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors">
+            <span data-design-text-token="headline-sm">PSYKAI</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors">
+            <span data-design-text-token="body-md">Home</span>
+          </a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors">
+            <span data-design-text-token="body-md">Explore</span>
+          </a>
+          <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors">
+            <span data-design-text-token="body-md">Topics</span>
+          </a>
+          <a href="../collections/PsykaiCollections.html" aria-current="page" class="font-body text-body-md text-on-surface border-b border-highlight-red py-1 transition-colors">
+            <span data-design-text-token="body-md">Collections</span>
+          </a>
+          <a href="#library" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors">
+            <span data-design-text-token="body-md">My Library</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3 relative">
+          <a href="#col-search-input" aria-label="Search within collection" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </a>
+
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="notifications-menu" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-highlight-red" aria-hidden="true"></span>
+            </button>
+            <div id="notifications-menu" hidden class="absolute right-0 mt-2 w-72 bg-surface-container border border-outline rounded-sm p-4 z-40">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-2 mb-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">ARCHIVE UPDATES</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">1 NEW</span>
+              </div>
+              <a href="#collection-resources" class="text-left hover:text-ivory">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">The Psychology of Power dossier updated</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-0.5">2H AGO</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="relative">
+            <button id="profile-menu-btn" type="button" aria-label="Open user profile menu" aria-expanded="false" aria-controls="profile-menu" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-sm border border-outline bg-surface-container-low hover:border-highlight-red transition-colors">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-sm bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">AK</span>
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-menu" hidden class="absolute right-0 mt-2 w-56 bg-surface-container border border-outline rounded-sm py-2 z-40">
+              <div class="px-4 py-2.5 border-b border-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Aarav Kapoor</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Personal Library</p>
+              </div>
+              <a href="../onboarding-interests/PsykaiInterestSelection.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high">
+                <span data-design-text-token="body-sm">Edit Interests</span>
+              </a>
+              <a href="../onboarding-formats/PsykaiFormatSelection.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high">
+                <span data-design-text-token="body-sm">Format Preferences</span>
+              </a>
+              <a href="../landing-page/PsykaiLandingPage.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high border-t border-outline-variant">
+                <span data-design-text-token="body-sm">Sign Out</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline bg-surface-container-low px-5 py-4 flex flex-col gap-3">
+        <a href="../home-personalized/PsykaiPersonalizedHome.html" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Home</span></a>
+        <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Explore</span></a>
+        <a href="../topic-details/PsykaiTopicDetails.html" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Topics</span></a>
+        <a href="../collections/PsykaiCollections.html" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Collections</span></a>
+        <a href="#library" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2"><span data-design-text-token="body-md">My Library</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Breadcrumb -->
+      <div class="w-full bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin py-3">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 flex-wrap">
+            <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Home</span></a>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">/</span>
+            <a href="../collections/PsykaiCollections.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Collections</span></a>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">/</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">The Psychology of Power</span>
+          </nav>
+        </div>
+      </div>
+
+      <!-- COLLECTION HERO -->
+      <section class="relative w-full border-b border-outline bg-surface overflow-hidden">
+        <div class="relative w-full min-h-[380px] lg:min-h-[440px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JDZEViHW5sy8y9E-cXvy792jd8X_CE287we_la5G9_cvZNW4wanI1aoPR1yYcFCN1-wMks8algtqwIfwHo3B9OlkC1vIK_o7sMfINHpuAHFQgL356G6-CP9b5I8QK1vhnbLsJmZnsTbERyuWdCEoGtom0yGQl_B6kg150GFqqqhvcb6RuG3LIq0_-SfO5SJpi9sbuGfzrwYMzCo-GtsNdH_JaOhdY5JjAr3nCw7MP_pKjIJIVrXpjHRtPZxW" alt="The Psychology of Power collection cover" class="absolute inset-0 w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-surface/40"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-6 lg:px-page-margin py-12 flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <span class="w-5 h-px bg-highlight-red inline-block"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">CURATED DOSSIER · PSYKAI EDITORIAL ARCHIVE</span>
+            </div>
+            <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance max-w-3xl">The Psychology of Power</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+              Explore the psychological forces behind authority, influence, obedience and control through different forms of storytelling and scientific research.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase px-2.5 py-1 bg-primary text-on-primary tabular-nums">24 RESOURCES</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase px-2.5 py-1 bg-surface-container border border-outline text-on-surface-variant">EXPLORE IN ANY ORDER</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="save-collection-btn" type="button" class="inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors">
+                <span id="save-col-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark_border</span>
+                <span id="save-col-label" data-design-text-token="label-lg" class="font-body text-label-lg">Save Collection</span>
+              </button>
+              <button id="share-collection-btn" type="button" class="inline-flex items-center gap-2 bg-surface-container-low text-on-surface px-4 py-2.5 rounded-sm border border-outline hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">share</span>
+                <span id="share-col-label" data-design-text-token="label-lg" class="font-body text-label-lg">Share Collection</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMAT FILTERS & SEARCH -->
+      <section class="w-full border-b border-outline bg-surface-container-low sticky top-20 z-20 py-4">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div id="col-format-tabs" class="flex items-center gap-5 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Filter collection resources by format">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <div class="relative flex items-center bg-surface border border-outline rounded-sm focus-within:border-highlight-red transition-colors">
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant pl-3" aria-hidden="true">search</span>
+              <input id="col-search-input" type="search" aria-label="Search within collection" placeholder="Search within collection" class="bg-transparent border-0 px-2.5 py-1.5 w-48 sm:w-56 font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:ring-0 focus:outline-none">
+            </div>
+
+            <label for="col-sort-select" class="sr-only">Sort collection resources</label>
+            <select id="col-sort-select" class="bg-surface border border-outline rounded-sm px-3 py-1.5 font-body text-body-sm text-on-surface focus:border-highlight-red focus:ring-0">
+              <option value="curated">Curated Order</option>
+              <option value="newest">Newest First</option>
+              <option value="az">Title A–Z</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- MIXED RESOURCE GRID -->
+      <section id="collection-resources" class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <span id="col-items-count" data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant tabular-nums">SHOWING 10 RESOURCES</span>
+          </div>
+
+          <div id="col-resources-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div id="col-resources-empty" hidden class="bg-surface-container-low border border-outline rounded-sm p-10 text-center flex flex-col items-center gap-3">
+            <span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">search_off</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">No matching resources in this collection</h3>
+            <button id="col-reset-btn" type="button" class="mt-2 px-4 py-2 bg-primary text-on-primary rounded-sm font-body text-label-lg hover:bg-highlight-red transition-colors">
+              <span data-design-text-token="label-lg">Reset Filters</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RELATED COLLECTIONS -->
+      <section class="w-full border-b border-outline bg-surface-container-low py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">CONTINUE EXPLORING</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Related collections</h2>
+            </div>
+            <a href="../collections/PsykaiCollections.html" class="inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">All collections</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+
+          <div id="related-collections-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="library" class="w-full bg-surface py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-outline pb-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+            <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">Decode. Discover. Evolve.</p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6 lg:gap-8">
+            <a href="../landing-page/PsykaiLandingPage.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">About</span></a>
+            <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Explore</span></a>
+            <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Resources</span></a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Contact</span></a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Privacy</span></a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Terms</span></a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            © 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.
+          </p>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PSYCHOLOGY &amp; BEHAVIOURAL ARCHIVE</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="42f839d008fc68c9===../../images/pick_influence.jpg|||3cb2e742e2026afd===../../images/rail_book_2.jpg|||d16feb51ea09f10c===../../images/pick_research.jpg|||aad4d68bdf0e867d===../../images/pick_gone_girl.jpg|||0a93b110bc9250a8===../../images/poster_nightcrawler.jpg|||d47be3cb2fa6c407===../../images/rail_research_2.jpg|||cc2c9cf339ef1ce9===../../images/pick_hidden_brain.jpg|||f3e3278ea6907be0===../../images/format_videos.jpg|||441bcf5437d4593a===../../images/format_articles.jpg|||63d40b7cfcfc8ff3===../../images/anime_death_note.jpg">
+    window.PSYKAI_COLLECTION_DETAIL = {
+      formats: [
+        { id: "all", label: "All" },
+        { id: "books", label: "Books" },
+        { id: "movies", label: "Movies" },
+        { id: "research", label: "Research" },
+        { id: "articles", label: "Articles" },
+        { id: "videos", label: "Videos" },
+        { id: "podcasts", label: "Podcasts" },
+        { id: "anime", label: "Anime" }
+      ],
+      resources: [
+        { id: "r-1", format: "books", badge: "BOOK", icon: "menu_book", title: "Influence", creator: "Robert Cialdini", year: 1984, note: "Foundational analysis of authority, reciprocity, and compliance triggers.", image: "https://lh3.googleusercontent.com/aida/ALJJyrDUYmxQiScAVUbB_JQJ9PJIPjGTYCDmYMhOw_GrMEAzPOHYA6iUdl67lv0Xv4Ns3yj4_OulHKv-n1D_wrdrOjNipMtcpITOrVGpPV27ynhNkPC1xv7qU5fi2wlPRbkepRgZu14hc5sE6L4k-V_Sg9bXCqo0Z5rUQoIngZaTyWxutjzXp8P_sMj_1iuI8EE8Lm5WjwjILe7dYKdOpHi4gybW5e-hT95MnqJ69K7tCpNAGOkwQC8RBi15" },
+        { id: "r-2", format: "books", badge: "BOOK", icon: "menu_book", title: "The Laws of Human Nature", creator: "Robert Greene", year: 2018, note: "Historical patterns of status, envy, and strategic persuasion.", image: "https://lh3.googleusercontent.com/aida/ALJJyrB_B65UfmGE7-i0EAH6ss3UsUrH9ONabEGNBURwNwhR7_6nTAqK0CDk85aEjNpONDdM-aVfcuveXAgpLJIVRwbaVQ6Q2fNvUiOYE6ft7DWoDXEWZtHx1WYR6pfj6R_VeNSjbhbVMSbNMQbE3U6VsBF2soJUk7k3QHQbWMa9CAcCsHbRRdV6Rv_7XXnurY4t5jh2NJ7D9n20M_EFYPgtO-zCLNQZCP8FPkBdC5BvytQTMnxaF_U" },
+        { id: "r-3", format: "research", badge: "RESEARCH", icon: "science", title: "Behavioral Study of Obedience", creator: "Stanley Milgram", year: 1963, note: "Empirical investigation of compliance under authoritative instruction.", image: "https://lh3.googleusercontent.com/aida/ALJJyrB6LuJ26fQO0Gvxc1ggEQ3DyPiygpld7qh1X79wBDG4EH0-lvVuOUksnv90Jv9JkuKA0aWLRAcBsimfSXPnc93FfmK3W-D3BxYLevf91NKLy1PJvwjy0CSyF_WGkkt04xkIIDe62dMEE_-ZpJEuP4k0GK9YsBCHWSEgrvang4ckFvtyYGVGcRPXvFykjUcNvfWsbZmmb4u_TLbP0iiuwh9B0YDRSYUN-YWBRLaBqK6a9pqlLlRi" },
+        { id: "r-4", format: "movies", badge: "MOVIE", icon: "movie", title: "Gone Girl", creator: "David Fincher", year: 2014, note: "Narrative framing, public perception, and coercive leverage.", image: "https://lh3.googleusercontent.com/aida/ALJJyrDjKVeBk2cJE06eMpFVUZcj_ylCMmYcGJKIAjeLcxQgmj_Ux_h_4C-qRfGpxDr7bgMOMadM6YLS-Ow84Wh_j8uFSb658rYtOIOoyQKGX020wcsjpABBGtddzxUtTDl2Ym4LeS3EVlXhFrkQebNcPA0jTv_0CaHiaeZyZ9IFCBsECUUSR2U9_uC0F-2si70D1WOR4F7s_4RJtP52bp6g67pEgdd5EtWUqpCKFS9wH3_lHeLVb9uexOE" },
+        { id: "r-5", format: "movies", badge: "MOVIE", icon: "movie", title: "Nightcrawler", creator: "Dan Gilroy", year: 2014, note: "Machiavellian ambition and moral detachment in media.", image: "https://lh3.googleusercontent.com/aida/ALJJyrCzxgB2hvJQKZZeFptp-v7wHg8RFXSOH7HUrFl5sMmPbqXxJs0tqh6KbU6EfA7SJdG7_c8a-i9yB8D6Tps1m9045Q9ETSBdV4usiACU1uJUspgsFIHTUirKOy3grFl3ZqOzpQ1y-r6u99XydHmijWE1-BxoftsRkPIVTiKNbUOnnA1I5_d4yQ-RtSo63ZhJpbDt_VQKQwqs0qrIgnSNUKELC6ieijcAgh5IvlNQYpAalKOC-aCj5454AsEnQYg" },
+        { id: "r-6", format: "research", badge: "RESEARCH", icon: "science", title: "Moral Disengagement in Inhumanities", creator: "Albert Bandura", year: 1999, note: "Cognitive mechanisms that suspend moral self-sanctions.", image: "https://lh3.googleusercontent.com/aida/ALJJyrBsPCfudiyXJWj6NO6MyxXSYN8HMN-LNJeLkDZBhD00oyE9PVZchJnl2-2KTG6GCJEb15w7W2oz2bs5YbdtaJx9jvPr9HhS_wMRtv0jsSjSk6Rck5Cvywt87A8UfRGv1O6t2SISuo4NIKKbQX2PCscy5o34zrQD8b2bJkXbj5FJet9gjNbLTVDg1XQmINtj9LU-EYn9Uf-CzI95w5ElTVmYI8wvC9ImIpcFnjwk2kCCdXQ2fIk0Oe9hOA" },
+        { id: "r-7", format: "podcasts", badge: "PODCAST", icon: "podcasts", title: "Hidden Brain: The Halo Effect", creator: "Shankar Vedantam", year: 2023, note: "How perceived authority and charm bias judgment.", image: "https://lh3.googleusercontent.com/aida/ALJJyrA1mVFmqNPrpBxV3ECjlJV6ecPBpANv8X7Th0CoBGy1vfjhTTTJueYOyIWnGFSMUgVkc4gb9dG7GaZAacidv-mRCXQ9lcwkf5T3ljIwc973wKIwj0AreDeWCDghWweB1f5WCzMVOxl8sd87S1rLfL_OyROrwf4qupYTmLv1n3GhoYULAuMYZChEqYaNKAEQa07nvTaiL6bhOBjpvuvGO3K0NfQAcqaxuapZK_BigZ3ceiLYS7mgztjHiRdx" },
+        { id: "r-8", format: "videos", badge: "VIDEO", icon: "play_circle", title: "The Science of Persuasion", creator: "Robert Cialdini", year: 2012, note: "Concise lecture on six universal drivers of social influence.", image: "https://lh3.googleusercontent.com/aida/ALJJyrC48oFQO4fQE2pjlJTeZG2NHqcKlQ7h580NFmUJec3EconKeONq9aty32xgcTCcYWZ1ksHJg8hkxOjc_q0S9niPYZDUltbCUDiJrKcP-OGo8XWX3uworiSZrSzHkDSIRkSM6b-fPADG8vUBIuVw09uy0n9Nv9YLZs8l6MW1MnQTH50vUnh0wlVbC1VicG-hj29ikMqwBgFTtfCStQotP7fuQ2m1w14uX6WZ8AJcLM9OJIzTSTtpUg" },
+        { id: "r-9", format: "articles", badge: "ARTICLE", icon: "article", title: "How Authority Shapes Quiet Compliance", creator: "PSYKAI Editorial Archive", year: 2025, note: "Editorial synthesis on status cues and institutional deference.", image: "https://lh3.googleusercontent.com/aida/ALJJyrD-HPeMsIgGWugPo37OfKHhcKpe1nT2Iw-3bpPRGAJ9ZPWd3ZQgZTH1Ts7ns-wnL4yPJ3PjDmyovmsaxRUqHfFdgKwnxJ-DQvpmj6GoFUKX-oCpuekHsjE3nAz2kqDwhxp43JJbVM8QRcZUVRg2dlE7peLtci799t3epCSOUO63UUz2GE3tAOzUY10_-6q7hYAlyaFKN7G3M6H_uOSPbZ_QFTnU6wKmkzXgwSB88olRWV1bjLq_dBx01Q" },
+        { id: "r-10", format: "anime", badge: "ANIME", icon: "animation", title: "Death Note", creator: "Tetsuro Araki", year: 2006, note: "God complex, strategic manipulation, and cat-and-mouse reasoning.", image: "https://lh3.googleusercontent.com/aida/ALJJyrDPYf8QbcvTqy1GkObxaZm3Eazm7p_BnTp9M27w7OioE1GMLnL-Oix7d_UWj_ntABzsc9t0k3TxsAiwMorf2W8Gnu2SnpkTQy40mi9vy9njoLQCsJcnAYOtnhM2xwXJ_WQv9qn9Q0nBK7Kwk_MHJLmfOxNuF-PMMYgkfzv6YTTqUCCnB9Z-i__d1Kj26ScnahhUKSVuLb2nwuLUtIZo7pduf1bqBl9GBAnmcNaJFu1yrZ1MRQpMibu-9Bw" }
+      ],
+      relatedCollections: [
+        { code: "COLLECTION 04", title: "The Art of Persuasion", desc: "Reciprocity, social proof, and ethical vs. covert influence mechanisms.", count: "16 RESOURCES" },
+        { code: "COLLECTION 05", title: "The Science of Deception", desc: "Cognitive load, confidence games, and why human lie detection often fails.", count: "18 RESOURCES" },
+        { code: "COLLECTION 03", title: "Inside the Criminal Mind", desc: "Forensic profiling, psychopathy assessment, and investigative non-fiction.", count: "22 RESOURCES" }
+      ]
+    };
+
+    (function () {
+      var data = window.PSYKAI_COLLECTION_DETAIL;
+      if (!data) return;
+
+      var state = {
+        savedCol: false,
+        sharedCol: false,
+        activeFormat: "all",
+        searchQuery: "",
+        sortBy: "curated",
+        savedIds: {}
+      };
+
+      // Header dropdowns & mobile nav
+      var menuToggle = document.getElementById("mobile-menu-toggle");
+      var mobileDrawer = document.getElementById("mobile-nav-drawer");
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener("click", function () {
+          var isOpen = !mobileDrawer.hasAttribute("hidden");
+          if (isOpen) {
+            mobileDrawer.setAttribute("hidden", "");
+            menuToggle.setAttribute("aria-expanded", "false");
+          } else {
+            mobileDrawer.removeAttribute("hidden");
+            menuToggle.setAttribute("aria-expanded", "true");
+          }
+        });
+      }
+
+      function setupDropdown(btnId, menuId, otherMenuId, otherBtnId) {
+        var btn = document.getElementById(btnId);
+        var menu = document.getElementById(menuId);
+        var otherMenu = document.getElementById(otherMenuId);
+        var otherBtn = document.getElementById(otherBtnId);
+        if (!btn || !menu) return;
+        btn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var isOpen = !menu.hasAttribute("hidden");
+          if (otherMenu) otherMenu.setAttribute("hidden", "");
+          if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+          if (isOpen) {
+            menu.setAttribute("hidden", "");
+            btn.setAttribute("aria-expanded", "false");
+          } else {
+            menu.removeAttribute("hidden");
+            btn.setAttribute("aria-expanded", "true");
+          }
+        });
+      }
+      setupDropdown("notifications-btn", "notifications-menu", "profile-menu", "profile-menu-btn");
+      setupDropdown("profile-menu-btn", "profile-menu", "notifications-menu", "notifications-btn");
+
+      document.addEventListener("click", function () {
+        ["notifications-menu", "profile-menu"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.setAttribute("hidden", "");
+        });
+        ["notifications-btn", "profile-menu-btn"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.getElementById("save-collection-btn").addEventListener("click", function () {
+        state.savedCol = !state.savedCol;
+        document.getElementById("save-col-icon").textContent = state.savedCol ? "bookmark" : "bookmark_border";
+        document.getElementById("save-col-label").textContent = state.savedCol ? "Saved Collection" : "Save Collection";
+      });
+      document.getElementById("share-collection-btn").addEventListener("click", function () {
+        state.sharedCol = true;
+        document.getElementById("share-col-label").textContent = "Link Copied";
+      });
+
+      function renderFormatTabs() {
+        var container = document.getElementById("col-format-tabs");
+        container.innerHTML = data.formats.map(function (fmt) {
+          var active = state.activeFormat === fmt.id;
+          return (
+            '<button type="button" role="tab" aria-selected="' + (active ? 'true' : 'false') + '" data-fmt="' + fmt.id + '" class="col-fmt-tab shrink-0 whitespace-nowrap py-1.5 font-body text-body-md border-b-2 transition-colors ' + (active ? 'border-highlight-red text-on-surface' : 'border-transparent text-on-surface-variant hover:text-on-surface') + '">' +
+              '<span data-design-text-token="body-md">' + fmt.label + '</span>' +
+            '</button>'
+          );
+        }).join("");
+
+        container.querySelectorAll(".col-fmt-tab").forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            state.activeFormat = tab.getAttribute("data-fmt");
+            renderFormatTabs();
+            renderResourcesGrid();
+          });
+        });
+      }
+
+      function renderResourcesGrid() {
+        var grid = document.getElementById("col-resources-grid");
+        var empty = document.getElementById("col-resources-empty");
+        var countEl = document.getElementById("col-items-count");
+
+        var items = data.resources.filter(function (r) {
+          if (state.activeFormat !== "all" && r.format !== state.activeFormat) return false;
+          if (state.searchQuery) {
+            var q = state.searchQuery.toLowerCase();
+            var hay = (r.title + " " + r.creator + " " + r.note).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        if (state.sortBy === "newest") {
+          items = items.slice().sort(function (a, b) { return b.year - a.year; });
+        } else if (state.sortBy === "az") {
+          items = items.slice().sort(function (a, b) { return a.title.localeCompare(b.title); });
+        }
+
+        countEl.textContent = "SHOWING " + items.length + (items.length === 1 ? " RESOURCE" : " RESOURCES");
+
+        if (items.length === 0) {
+          grid.innerHTML = "";
+          empty.removeAttribute("hidden");
+          return;
+        }
+        empty.setAttribute("hidden", "");
+
+        grid.innerHTML = items.map(function (r) {
+          var isSaved = !!state.savedIds[r.id];
+          return (
+            '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-primary h-full">' +
+              '<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-container-low">' +
+                '<img src="' + r.image + '" alt="' + r.title + '" class="w-full h-full object-cover object-center transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '</div>' +
+              '<div class="p-5 flex flex-col flex-1 justify-between gap-4">' +
+                '<header class="flex flex-col gap-2">' +
+                  '<div class="flex items-center justify-between gap-2">' +
+                    '<div class="flex items-center gap-2">' +
+                      '<span class="w-3 h-px bg-highlight-red inline-block"></span>' +
+                      '<span class="material-symbols-outlined text-on-surface-variant text-body-sm" aria-hidden="true">' + r.icon + '</span>' +
+                      '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + r.badge + '</span>' +
+                    '</div>' +
+                    '<button type="button" data-save-res="' + r.id + '" aria-label="Bookmark ' + r.title + '" class="save-res-btn text-on-surface-variant hover:text-highlight-red transition-colors">' +
+                      '<span class="material-symbols-outlined text-title-md" ' + (isSaved ? 'style="font-variation-settings: \'FILL\' 1;"' : '') + ' aria-hidden="true">' + (isSaved ? 'bookmark' : 'bookmark_border') + '</span>' +
+                    '</button>' +
+                  '</div>' +
+                  '<a href="../resource-details/PsykaiResourceDetails.html" class="hover:text-ivory">' +
+                    '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + r.title + '</h3>' +
+                  '</a>' +
+                  '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">' + r.note + '</p>' +
+                '</header>' +
+                '<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">' +
+                  '<span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + r.creator + ' · <span class="tabular-nums">' + r.year + '</span></span>' +
+                  '<a href="../resource-details/PsykaiResourceDetails.html" class="inline-flex items-center gap-1 text-on-surface hover:text-ivory border-b border-outline hover:border-highlight-red pb-0.5 transition-colors">' +
+                    '<span data-design-text-token="label-lg" class="font-body text-label-lg">Open</span>' +
+                  '</a>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+
+        grid.querySelectorAll(".save-res-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var id = btn.getAttribute("data-save-res");
+            state.savedIds[id] = !state.savedIds[id];
+            renderResourcesGrid();
+          });
+        });
+      }
+
+      function renderRelatedCollections() {
+        var grid = document.getElementById("related-collections-grid");
+        grid.innerHTML = data.relatedCollections.map(function (c) {
+          return (
+            '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between bg-surface border border-outline rounded-sm p-6 transition-colors hover:border-highlight-red h-full">' +
+              '<header class="flex flex-col gap-2 mb-4">' +
+                '<div class="flex items-center gap-2">' +
+                  '<span class="w-3 h-px bg-highlight-red inline-block"></span>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + c.code + '</span>' +
+                '</div>' +
+                '<h3 data-design-text-token="headline-md" class="font-title text-headline-md text-on-surface">' + c.title + '</h3>' +
+              '</header>' +
+              '<div class="mb-6">' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">' + c.desc + '</p>' +
+              '</div>' +
+              '<footer class="pt-4 border-t border-outline-variant flex items-center justify-between">' +
+                '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + c.count + '</span>' +
+                '<a href="../collections/PsykaiCollections.html" class="inline-flex items-center gap-1.5 text-on-surface hover:text-ivory border-b border-transparent hover:border-highlight-red transition-colors">' +
+                  '<span data-design-text-token="label-lg" class="font-body text-label-lg">Open dossier</span>' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+                '</a>' +
+              '</footer>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      document.getElementById("col-search-input").addEventListener("input", function (e) {
+        state.searchQuery = e.target.value.trim();
+        renderResourcesGrid();
+      });
+      document.getElementById("col-sort-select").addEventListener("change", function (e) {
+        state.sortBy = e.target.value;
+        renderResourcesGrid();
+      });
+      document.getElementById("col-reset-btn").addEventListener("click", function () {
+        state.activeFormat = "all";
+        state.searchQuery = "";
+        document.getElementById("col-search-input").value = "";
+        renderFormatTabs();
+        renderResourcesGrid();
+      });
+
+      renderFormatTabs();
+      renderResourcesGrid();
+      renderRelatedCollections();
+    })();
+  </script>
+
+
+</body></html>

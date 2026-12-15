@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — My Library (Empty State)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-display text-headline-sm tracking-tight text-on-surface"><span data-design-text-token="headline-sm">PSYKAI</span></a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Home</span></a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Explore</span></a>
+          <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Topics</span></a>
+          <a href="../collections/PsykaiCollections.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Collections</span></a>
+          <a href="../my-library/PsykaiMyLibrary.html" aria-current="page" class="font-body text-body-md text-on-surface border-b border-highlight-red py-1"><span data-design-text-token="body-md">My Library</span></a>
+        </nav>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">AK</span>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="w-full border-b border-outline bg-surface py-10">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">YOUR PERSONAL ARCHIVE</span>
+          </div>
+          <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface">My Library</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Everything you&#39;ve saved, collected and discovered, in one place.</p>
+        </div>
+      </section>
+
+      <!-- Empty States Grid -->
+      <section class="w-full bg-surface py-12 lg:py-16">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+          <!-- Empty Library -->
+          <article class="relative flex flex-col justify-end min-h-80 p-8 bg-surface-container border border-outline rounded-sm overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcv6WS3QWQLo7blpaFf64ieydd8WsdncXHOzjSWUGueS9AFzEge00mlE9HcyqIOzEOH_LN87gmjasdFj8gpwm-9FkFx9F-tK9EZIAj2iuz9_HyNdOhGlSgFcai5LfCdtD_DFyfiH3UmTvg8-zTYZouAeKY-J8rzTO1Auohxeitj1PcV4L4vaRr4NbME4AmpM9XylLtmwAVlAzhbJcxrUbGDUlKkJYYvEK-xVQxnXH5Jp4DLXr5" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface/50"></div>
+            <div class="relative z-10 flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">EMPTY LIBRARY</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Your library is waiting.</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Save the books, films, research and ideas that capture your curiosity.</p>
+              <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="mt-2 inline-flex items-center justify-center px-5 py-2.5 bg-primary text-on-primary rounded-sm hover:bg-highlight-red transition-colors self-start">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Resources</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Empty Collections -->
+          <article class="relative flex flex-col justify-end min-h-80 p-8 bg-surface-container border border-outline rounded-sm overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9JDZEViHW5sy8y9E-cXvy792jd8X_CE287we_la5G9_cvZNW4wanI1aoPR1yYcFCN1-wMks8algtqwIfwHo3B9OlkC1vIK_o7sMfINHpuAHFQgL356G6-CP9b5I8QK1vhnbLsJmZnsTbERyuWdCEoGtom0yGQl_B6kg150GFqqqhvcb6RuG3LIq0_-SfO5SJpi9sbuGfzrwYMzCo-GtsNdH_JaOhdY5JjAr3nCw7MP_pKjIJIVrXpjHRtPZxW" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface/50"></div>
+            <div class="relative z-10 flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">EMPTY COLLECTIONS</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Make your first collection.</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Bring your favourite discoveries together.</p>
+              <a href="../my-library/PsykaiMyLibrary.html" class="mt-2 inline-flex items-center justify-center px-5 py-2.5 bg-surface border border-outline text-on-surface rounded-sm hover:border-highlight-red transition-colors self-start">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Create Collection</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Empty History -->
+          <article class="relative flex flex-col justify-end min-h-80 p-8 bg-surface-container border border-outline rounded-sm overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2m9VRuOx6VnfvX0A1imQ6A3adgJLbgD9YF87gf_cobeOwIoz69ojbchYT_CAjbsspYTdVppbm2fEewOzMs6dj33R38p0Yru65GiNWRDbGkaT8NNrekqRkD2zzVd8ZbBkebNTE8itJCoeIGbudG5AcN_4C9zGQzJ2w6zmKZ17j9tN15Pb4cbrw_PB2ltIMM4CAVIDRr8KtyqyNDHiGZDADblsiTIiCKgHWmTTr0MdV0OE0S-o" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface/50"></div>
+            <div class="relative z-10 flex flex-col gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">EMPTY HISTORY</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Nothing here yet.</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Your chronological browsing archive will appear here as you explore.</p>
+              <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="mt-2 inline-flex items-center justify-center px-5 py-2.5 bg-surface border border-outline text-on-surface rounded-sm hover:border-highlight-red transition-colors self-start">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Start Exploring</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-full bg-surface border-t border-outline py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.</p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

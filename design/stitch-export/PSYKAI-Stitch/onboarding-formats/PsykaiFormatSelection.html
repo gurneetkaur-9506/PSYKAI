@@ -1,0 +1,395 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Content Format Selection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- MINIMAL ONBOARDING HEADER -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="../landing-page/PsykaiLandingPage.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <span data-design-text-token="headline-sm">PSYKAI</span>
+        </a>
+
+        <!-- Minimal Onboarding Step Indicator -->
+        <nav aria-label="Onboarding progress" class="hidden sm:flex items-center gap-4">
+          <a href="../onboarding-interests/PsykaiInterestSelection.html" class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface transition-colors">
+            <span class="material-symbols-outlined text-body-md text-highlight-red" aria-hidden="true">check</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">01 Interests</span>
+          </a>
+          <span class="w-6 h-px bg-outline inline-block" aria-hidden="true"></span>
+          <div class="inline-flex items-center gap-2 text-on-surface border-b border-highlight-red pb-0.5" aria-current="step">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">02 Formats</span>
+          </div>
+        </nav>
+
+        <a href="../explore-discovery/PsykaiExploreDiscovery.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Skip for now</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 w-full py-8 lg:py-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+
+        <!-- Editorial Intro + "I'm open to everything" Option -->
+        <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <div class="flex items-center gap-3 sm:hidden">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">01 INTERESTS — <strong class="text-on-surface font-medium">02 FORMATS</strong></span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">How do you like to <em class="italic font-normal">explore</em>?</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">Choose the formats you enjoy most. We’ll bring more of them into your personal library.</p>
+          </div>
+
+          <button id="open-to-all-btn" type="button" aria-pressed="false" class="inline-flex items-center gap-2.5 self-start lg:self-end px-4 py-2.5 rounded-sm border border-outline bg-surface-container-low text-on-surface hover:border-highlight-red transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red shrink-0">
+            <span id="open-to-all-icon" class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">all_inclusive</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">I’m open to everything</span>
+          </button>
+        </section>
+
+        <!-- 8 CONTENT FORMAT CARDS (4-column x 2-row desktop grid) -->
+        <section aria-label="Content format selection">
+          <div id="format-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+            <!-- Dynamically rendered 8 format cards -->
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- STICKY BOTTOM ACTION BAR -->
+    <div class="sticky bottom-0 z-30 w-full bg-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin py-4 flex flex-wrap items-center justify-between gap-4">
+        <!-- Left: Back button -->
+        <a href="../onboarding-interests/PsykaiInterestSelection.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface px-2 py-2 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Back</span>
+        </a>
+
+        <!-- Centre: Selection count & supporting text -->
+        <div class="flex flex-col items-start sm:items-center text-left sm:text-center">
+          <span id="format-count-label" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">3 formats selected</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">You can change these preferences anytime.</span>
+        </div>
+
+        <!-- Right: Personalize my feed CTA -->
+        <button id="personalize-btn" data-component-id="button-primary-crimson" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-sm border border-primary transition-colors duration-state-change ease-state-change hover:bg-highlight-red hover:border-highlight-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ivory">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Personalize my feed</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="3cb2e742e2026afd===../../images/rail_book_2.jpg|||d16feb51ea09f10c===../../images/pick_research.jpg|||441bcf5437d4593a===../../images/format_articles.jpg|||f3e3278ea6907be0===../../images/format_videos.jpg|||cc2c9cf339ef1ce9===../../images/pick_hidden_brain.jpg|||7df5f0db586355a7===../../images/rail_movie_2.jpg|||00615f2a0b733690===../../images/rail_anime_1.jpg|||07e87098d754cb11===../../images/format_experts.jpg">
+    (function () {
+      var formats = [
+        {
+          id: 'books',
+          code: '01',
+          title: 'Books',
+          description: 'Explore psychological theories, ideas and perspectives.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB_B65UfmGE7-i0EAH6ss3UsUrH9ONabEGNBURwNwhR7_6nTAqK0CDk85aEjNpONDdM-aVfcuveXAgpLJIVRwbaVQ6Q2fNvUiOYE6ft7DWoDXEWZtHx1WYR6pfj6R_VeNSjbhbVMSbNMQbE3U6VsBF2soJUk7k3QHQbWMa9CAcCsHbRRdV6Rv_7XXnurY4t5jh2NJ7D9n20M_EFYPgtO-zCLNQZCP8FPkBdC5BvytQTMnxaF_U',
+          selected: true
+        },
+        {
+          id: 'research-papers',
+          code: '02',
+          title: 'Research Papers',
+          description: 'Discover scientific studies and evidence-based findings.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB6LuJ26fQO0Gvxc1ggEQ3DyPiygpld7qh1X79wBDG4EH0-lvVuOUksnv90Jv9JkuKA0aWLRAcBsimfSXPnc93FfmK3W-D3BxYLevf91NKLy1PJvwjy0CSyF_WGkkt04xkIIDe62dMEE_-ZpJEuP4k0GK9YsBCHWSEgrvang4ckFvtyYGVGcRPXvFykjUcNvfWsbZmmb4u_TLbP0iiuwh9B0YDRSYUN-YWBRLaBqK6a9pqlLlRi',
+          selected: false
+        },
+        {
+          id: 'articles',
+          code: '03',
+          title: 'Articles',
+          description: 'Explore insightful perspectives in shorter reads.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrD-HPeMsIgGWugPo37OfKHhcKpe1nT2Iw-3bpPRGAJ9ZPWd3ZQgZTH1Ts7ns-wnL4yPJ3PjDmyovmsaxRUqHfFdgKwnxJ-DQvpmj6GoFUKX-oCpuekHsjE3nAz2kqDwhxp43JJbVM8QRcZUVRg2dlE7peLtci799t3epCSOUO63UUz2GE3tAOzUY10_-6q7hYAlyaFKN7G3M6H_uOSPbZ_QFTnU6wKmkzXgwSB88olRWV1bjLq_dBx01Q',
+          selected: false
+        },
+        {
+          id: 'videos',
+          code: '04',
+          title: 'Videos',
+          description: 'Watch explanations, lectures and documentaries.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC48oFQO4fQE2pjlJTeZG2NHqcKlQ7h580NFmUJec3EconKeONq9aty32xgcTCcYWZ1ksHJg8hkxOjc_q0S9niPYZDUltbCUDiJrKcP-OGo8XWX3uworiSZrSzHkDSIRkSM6b-fPADG8vUBIuVw09uy0n9Nv9YLZs8l6MW1MnQTH50vUnh0wlVbC1VicG-hj29ikMqwBgFTtfCStQotP7fuQ2m1w14uX6WZ8AJcLM9OJIzTSTtpUg',
+          selected: false
+        },
+        {
+          id: 'podcasts',
+          code: '05',
+          title: 'Podcasts',
+          description: 'Listen to conversations about the human mind.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1mVFmqNPrpBxV3ECjlJV6ecPBpANv8X7Th0CoBGy1vfjhTTTJueYOyIWnGFSMUgVkc4gb9dG7GaZAacidv-mRCXQ9lcwkf5T3ljIwc973wKIwj0AreDeWCDghWweB1f5WCzMVOxl8sd87S1rLfL_OyROrwf4qupYTmLv1n3GhoYULAuMYZChEqYaNKAEQa07nvTaiL6bhOBjpvuvGO3K0NfQAcqaxuapZK_BigZ3ceiLYS7mgztjHiRdx',
+          selected: true
+        },
+        {
+          id: 'movies-series',
+          code: '06',
+          title: 'Movies & Series',
+          description: 'Explore human behaviour through cinematic storytelling.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDHFdqZJHacsdq8xFsp4ZvJkMsVTUs2_J2OM5Re96b_7iG4wRZYF2Ss3auoMZD_cOBT6UUuffd9oH6PId926MLRTVcKdaJZNYsueRCPCREZrhPFx2yw_rNOGpfmXue623h5unizo_pQwjdzqMwQQksvjEoGUrBS6up6mfN44RPFXPEoMnR2YFPOWA9F-26He1lCsVkvPMEptS0OIvLjJxi2e2_SJZfslLHqx7QqwxKi3dncnPA',
+          selected: true
+        },
+        {
+          id: 'anime',
+          code: '07',
+          title: 'Anime',
+          description: 'Discover complex characters and psychological narratives.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsfsyIASIrj13a-ycyKCMPEGOhMTHI25qLfvlb5UQ90F50PNlfO8PHVlLixD8lbA0zTMjqIyAWINyOXxVUCRmZjQr25P2UN_x3rKMKFyTjHr9yuPIbgsFYE6rVzIPQeNPJnDjj5f3Ee1yzVaPl55dkeaBz47nAJuzexeEy5qPN1TfpZA1GJivG28JtJ2pYDNnmLk00AYn4spCsQK85pTb23T_4rtymL6XV0ddokKe8_RfsqH8',
+          selected: false
+        },
+        {
+          id: 'experts-creators',
+          code: '08',
+          title: 'Experts & Creators',
+          description: 'Discover psychologists, researchers and educators.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbOviwH_eM6CLMuGq4MCdXbHmSaU5FTYiJJNQRIV3dxjA1ylDcH6LvZ7I0kdzeF3PZ7PPhQnlu5gslhDmcvgbl-tOoJWI86QsPc26ngbL4R2-GlPrEr2ILaFcJJ-fzMYj4b2JgIVawEDfJQBRu0lqmQ1Jo3nRf9SzajopFImfaLVZmAk6HlB1b3w7i7d3GWlVW1bqpiLKdNTsVZjiUrJx_PjKinU7bEBK3IBa9fkzXrgpzLEV5zXup',
+          selected: false
+        }
+      ];
+
+      var openToEverything = false;
+      var gridEl = document.getElementById('format-grid');
+      var countLabel = document.getElementById('format-count-label');
+      var openBtn = document.getElementById('open-to-all-btn');
+      var openIcon = document.getElementById('open-to-all-icon');
+      var personalizeBtn = document.getElementById('personalize-btn');
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderFormats() {
+        if (!gridEl) return;
+        gridEl.innerHTML = formats.map(function (f) {
+          var isSelected = openToEverything || f.selected;
+          var borderClass = isSelected ? 'border-highlight-red' : 'border-outline hover:border-highlight-red';
+          var scrimOpacity = isSelected ? 'opacity-50' : 'opacity-85 group-hover:opacity-60';
+          var checkClass = isSelected
+            ? 'bg-primary border-highlight-red text-on-primary'
+            : 'bg-surface border-outline text-transparent group-hover:border-highlight-red';
+
+          return (
+            '<button ' +
+              'type="button" ' +
+              'role="checkbox" ' +
+              'aria-checked="' + String(isSelected) + '" ' +
+              'data-format-id="' + escapeHtml(f.id) + '" ' +
+              'data-component-id="card-interactive" ' +
+              'data-component-type="card" ' +
+              'data-component-variant="interactive" ' +
+              'class="group relative flex flex-col justify-between text-left min-h-56 p-5 bg-surface-container border ' + borderClass + ' rounded-sm overflow-hidden transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red"' +
+            '>' +
+              '<img src="' + escapeHtml(f.image) + '" alt="' + escapeHtml(f.title) + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-low/85 to-transparent transition-opacity duration-state-change ' + scrimOpacity + '"></div>' +
+              '<div class="relative z-10 flex items-center justify-between w-full">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant bg-surface/90 px-2 py-0.5 border border-outline">' + escapeHtml(f.code) + '</span>' +
+                '<span class="inline-flex items-center justify-center w-6 h-6 rounded-sm border transition-colors duration-state-change ' + checkClass + '" aria-hidden="true">' +
+                  '<span class="material-symbols-outlined text-body-md" style="font-variation-settings: \'FILL\' 1;">check</span>' +
+                '</span>' +
+              '</div>' +
+              '<header class="relative z-10 flex flex-col gap-1.5 mt-auto pt-10">' +
+                '<h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + escapeHtml(f.title) + '</h2>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">' + escapeHtml(f.description) + '</p>' +
+              '</header>' +
+            '</button>'
+          );
+        }).join('');
+
+        updateSummary();
+      }
+
+      function updateSummary() {
+        var count = openToEverything
+          ? formats.length
+          : formats.filter(function (f) { return f.selected; }).length;
+
+        if (countLabel) {
+          countLabel.textContent = openToEverything
+            ? 'All formats selected'
+            : (count + (count === 1 ? ' format selected' : ' formats selected'));
+        }
+
+        if (openBtn && openIcon) {
+          openBtn.setAttribute('aria-pressed', String(openToEverything));
+          if (openToEverything) {
+            openBtn.classList.remove('border-outline', 'bg-surface-container-low');
+            openBtn.classList.add('border-highlight-red', 'bg-surface-container');
+            openIcon.classList.remove('text-on-surface-variant');
+            openIcon.classList.add('text-highlight-red');
+          } else {
+            openBtn.classList.remove('border-highlight-red', 'bg-surface-container');
+            openBtn.classList.add('border-outline', 'bg-surface-container-low');
+            openIcon.classList.remove('text-highlight-red');
+            openIcon.classList.add('text-on-surface-variant');
+          }
+        }
+      }
+
+      if (gridEl) {
+        gridEl.addEventListener('click', function (e) {
+          var card = e.target.closest('[data-format-id]');
+          if (!card) return;
+          var id = card.getAttribute('data-format-id');
+          if (openToEverything) {
+            openToEverything = false;
+            formats.forEach(function (f) { f.selected = true; });
+          }
+          formats.forEach(function (f) {
+            if (f.id === id) f.selected = !f.selected;
+          });
+          renderFormats();
+        });
+      }
+
+      if (openBtn) {
+        openBtn.addEventListener('click', function () {
+          openToEverything = !openToEverything;
+          renderFormats();
+        });
+      }
+
+      if (personalizeBtn) {
+        personalizeBtn.addEventListener('click', function () {
+          window.location.href = '../explore-discovery/PsykaiExploreDiscovery.html';
+        });
+      }
+
+      renderFormats();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,1197 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. AUTHENTICATED NAVIGATION -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline text-on-surface hover:border-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <a href="#top" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="headline-sm">PSYKAI</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="#top" aria-current="page" class="font-body text-body-md text-on-surface border-b border-highlight-red py-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Home</span>
+          </a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Explore</span>
+          </a>
+          <a href="#your-interests" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Topics</span>
+          </a>
+          <a href="#picked-for-you" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Collections</span>
+          </a>
+          <a href="#library" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">My Library</span>
+          </a>
+        </nav>
+
+        <!-- Right: Search, Notifications, Profile Dropdown -->
+        <div class="flex items-center gap-2.5 sm:gap-3 relative">
+          <a href="#intelligent-discovery" aria-label="Jump to intelligent search" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </a>
+
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="notifications-menu" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-highlight-red" aria-hidden="true"></span>
+            </button>
+            <div id="notifications-menu" hidden class="absolute right-0 mt-2 w-72 bg-surface-container border border-outline rounded-sm p-4 z-40">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-2 mb-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">ARCHIVE UPDATES</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-highlight-red">2 NEW</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <a href="#research-discoveries" class="text-left hover:text-ivory">
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">New paper added in Dark Psychology</p>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-0.5">2H AGO</p>
+                </a>
+                <a href="#movies-series" class="text-left hover:text-ivory pt-2 border-t border-outline-variant">
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">The Psychology of Power dossier updated</p>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-0.5">YESTERDAY</p>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <button id="profile-menu-btn" type="button" aria-label="Open user profile menu" aria-expanded="false" aria-controls="profile-menu" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-sm border border-outline bg-surface-container-low hover:border-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-sm bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">AK</span>
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-menu" hidden class="absolute right-0 mt-2 w-56 bg-surface-container border border-outline rounded-sm py-2 z-40">
+              <div class="px-4 py-2.5 border-b border-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Aarav Kapoor</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Personal Library</p>
+              </div>
+              <a href="../onboarding-interests/PsykaiInterestSelection.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high">
+                <span data-design-text-token="body-sm">Edit Interests</span>
+              </a>
+              <a href="../onboarding-formats/PsykaiFormatSelection.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high">
+                <span data-design-text-token="body-sm">Format Preferences</span>
+              </a>
+              <a href="../landing-page/PsykaiLandingPage.html" class="block px-4 py-2.5 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high border-t border-outline-variant">
+                <span data-design-text-token="body-sm">Sign Out</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline bg-surface-container-low px-5 py-4 flex flex-col gap-3">
+        <a href="#top" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Home</span></a>
+        <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Explore</span></a>
+        <a href="#your-interests" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Topics</span></a>
+        <a href="#picked-for-you" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant"><span data-design-text-token="body-md">Collections</span></a>
+        <a href="#library" class="mobile-nav-link font-body text-body-md text-on-surface-variant py-2"><span data-design-text-token="body-md">My Library</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. DYNAMIC CINEMATIC HERO BANNER -->
+      <section class="relative w-full border-b border-outline bg-surface overflow-hidden">
+        <div id="hero-carousel" class="relative w-full min-h-96 lg:min-h-[520px] flex items-end">
+          <!-- Dynamically populated by PSYKAI_HOME -->
+        </div>
+      </section>
+
+      <!-- 3. YOUR INTERESTS -->
+      <section id="your-interests" class="w-full border-b border-outline bg-surface-container-low py-5">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex items-center justify-between gap-4">
+          <div id="interests-strip" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Your selected interests">
+            <!-- Dynamically populated -->
+          </div>
+          <a href="../onboarding-interests/PsykaiInterestSelection.html" class="inline-flex items-center gap-1.5 shrink-0 text-on-surface-variant hover:text-on-surface border-b border-outline hover:border-highlight-red pb-0.5 transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Edit Interests</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. PICKED FOR YOU -->
+      <section id="picked-for-you" class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">PERSONALIZED FEED</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Picked for you</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" data-scroll-target="picked-rail" data-dir="-1" aria-label="Scroll picked for you left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" data-scroll-target="picked-rail" data-dir="1" aria-label="Scroll picked for you right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+              <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">View all</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </div>
+
+          <div id="picked-rail" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. BECAUSE YOU LIKE [INTEREST] -->
+      <section class="w-full border-b border-outline bg-surface-container-low py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">INTEREST MATCH</span>
+              </div>
+              <h2 id="because-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Because you like Dark Psychology</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" data-scroll-target="because-rail" data-dir="-1" aria-label="Scroll interest recommendations left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" data-scroll-target="because-rail" data-dir="1" aria-label="Scroll interest recommendations right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="because-rail" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. PSYCHOLOGICAL MOVIES & SERIES (2:3 OTT Poster Carousel) -->
+      <section id="movies-series" class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">CINEMA &amp; SERIES</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Psychological movies &amp; series</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" data-scroll-target="movies-rail" data-dir="-1" aria-label="Scroll movies left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" data-scroll-target="movies-rail" data-dir="1" aria-label="Scroll movies right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+              <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">View all</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </div>
+
+          <div id="movies-rail" class="flex gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2">
+            <!-- Dynamically populated 2:3 posters -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. BOOKS YOU MAY LIKE (Bookshelf Carousel) -->
+      <section class="w-full border-b border-outline bg-surface-container-low py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">READING ROOM</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Books you may like</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" data-scroll-target="books-rail" data-dir="-1" aria-label="Scroll books left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" data-scroll-target="books-rail" data-dir="1" aria-label="Scroll books right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="books-rail" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">
+            <!-- Dynamically populated 2:3 book covers -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. RECENTLY VIEWED (Conditional — only shown when browsing history exists) -->
+      <section id="recently-viewed-section" class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">RECENT ARCHIVE</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Recently viewed</h2>
+            </div>
+            <button id="clear-history-btn" type="button" class="text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Clear history</span>
+            </button>
+          </div>
+
+          <div id="recently-viewed-rail" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Dynamically populated when history > 0 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. RESEARCH AND DISCOVERIES (Scientific Archive) -->
+      <section id="research-discoveries" class="w-full border-b border-outline bg-surface-container-low py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">SCIENTIFIC ARCHIVE</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Research and discoveries</h2>
+            </div>
+            <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-1.5 shrink-0 text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Browse all papers</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+
+          <div id="research-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Dynamically populated research dossiers -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. PODCASTS AND VIDEOS -->
+      <section class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-12">
+          <!-- Podcasts Worth Listening To (Square 1:1 covers) -->
+          <div class="flex flex-col gap-6">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center gap-3">
+                  <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">AUDIO SESSIONS</span>
+                </div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Podcasts worth listening to</h2>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" data-scroll-target="podcasts-rail" data-dir="-1" aria-label="Scroll podcasts left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+                </button>
+                <button type="button" data-scroll-target="podcasts-rail" data-dir="1" aria-label="Scroll podcasts right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+            <div id="podcasts-rail" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">
+              <!-- Square 1:1 podcast cards -->
+            </div>
+          </div>
+
+          <!-- Videos, Documentaries & Expert Conversations (Landscape 16:9) -->
+          <div class="flex flex-col gap-6 pt-6 border-t border-outline-variant">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center gap-3">
+                  <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">SCREENINGS &amp; LECTURES</span>
+                </div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Videos, documentaries &amp; expert talks</h2>
+              </div>
+              <div id="video-subfilter-tabs" class="flex flex-wrap items-center gap-2">
+                <!-- Videos worth watching | Psychology documentaries | Expert conversations -->
+              </div>
+            </div>
+            <div id="videos-rail" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">
+              <!-- Landscape 16:9 video cards -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. PSYCHOLOGICAL ANIME -->
+      <section class="w-full border-b border-outline bg-surface-container-low py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">ANIMATED THRILLERS</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Psychological anime</h2>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" data-scroll-target="anime-rail" data-dir="-1" aria-label="Scroll anime left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" data-scroll-target="anime-rail" data-dir="1" aria-label="Scroll anime right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="anime-rail" class="flex gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2">
+            <!-- Dynamically populated anime cards -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. DISCOVER SOMETHING DIFFERENT -->
+      <section class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">BEYOND YOUR FEED</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Discover something different</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Disciplines outside your current selections to broaden your perspective.
+            </p>
+          </div>
+
+          <div id="different-topics-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-stretch">
+            <!-- Dynamically populated topic cards -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. INTELLIGENT DISCOVERY -->
+      <section id="intelligent-discovery" class="w-full py-section lg:py-section-lg bg-surface-container-low border-b border-outline">
+        <div class="max-w-3xl mx-auto px-6 flex flex-col items-center text-center gap-6">
+          <div class="flex items-center gap-3">
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">INTELLIGENT DISCOVERY</span>
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+          </div>
+
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+            What’s on your mind?
+          </h2>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty">
+            Ask a question. Discover the psychology behind it.
+          </p>
+
+          <form id="nl-discovery-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-stretch w-full max-w-2xl bg-surface border border-outline rounded-none focus-within:border-highlight-red transition-colors duration-state-change mt-2">
+            <div class="flex items-center pl-4 text-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">psychology</span>
+            </div>
+            <input id="nl-discovery-input" type="search" aria-label="Ask a question about human behaviour" placeholder="Ask a question — e.g. Why do people become emotionally attached?" class="w-full bg-transparent border-0 px-4 py-4 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0 focus:outline-none">
+            <button type="submit" aria-label="Discover matching psychology" class="inline-flex items-center justify-center px-6 bg-primary text-on-primary hover:bg-highlight-red transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ivory">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+
+          <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 pt-1 max-w-2xl">
+            <button type="button" data-nl-query="Why do people become emotionally attached?" class="nl-prompt font-body text-body-sm text-on-surface-variant border-b border-outline pb-0.5 hover:text-on-surface hover:border-highlight-red transition-colors">
+              <span data-design-text-token="body-sm">Why do people become emotionally attached?</span>
+            </button>
+            <button type="button" data-nl-query="What makes someone charismatic?" class="nl-prompt font-body text-body-sm text-on-surface-variant border-b border-outline pb-0.5 hover:text-on-surface hover:border-highlight-red transition-colors">
+              <span data-design-text-token="body-sm">What makes someone charismatic?</span>
+            </button>
+            <button type="button" data-nl-query="How does manipulation affect decision-making?" class="nl-prompt font-body text-body-sm text-on-surface-variant border-b border-outline pb-0.5 hover:text-on-surface hover:border-highlight-red transition-colors">
+              <span data-design-text-token="body-sm">How does manipulation affect decision-making?</span>
+            </button>
+            <button type="button" data-nl-query="Why are we attracted to certain personalities?" class="nl-prompt font-body text-body-sm text-on-surface-variant border-b border-outline pb-0.5 hover:text-on-surface hover:border-highlight-red transition-colors">
+              <span data-design-text-token="body-sm">Why are we attracted to certain personalities?</span>
+            </button>
+          </div>
+
+          <div id="nl-results-panel" hidden class="w-full max-w-2xl text-left bg-surface border border-outline p-6 mt-4">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-3 mb-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">RECOMMENDED MATCHES</span>
+              <span id="nl-query-echo" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 bg-surface-container border border-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">BOOK</span>
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-1">Attached</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">Amir Levine &amp; Rachel Heller</p>
+              </div>
+              <div class="p-4 bg-surface-container border border-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">RESEARCH PAPER</span>
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-1">Attachment and Loss</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">John Bowlby · Classic Monograph</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 14. FOOTER -->
+    <footer id="library" class="w-full bg-surface py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-outline pb-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+            <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">Decode. Discover. Evolve.</p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6 lg:gap-8">
+            <a href="../landing-page/PsykaiLandingPage.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">About</span></a>
+            <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Explore</span></a>
+            <a href="#research-discoveries" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Resources</span></a>
+            <a href="#intelligent-discovery" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Contact</span></a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Privacy</span></a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors"><span data-design-text-token="body-sm">Terms</span></a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            © 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.
+          </p>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PSYCHOLOGY &amp; BEHAVIOURAL ARCHIVE</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="d1dfc10b0211679d===../../images/rail_featured_1.jpg|||a502b49b4a44c896===../../images/topic_deception.jpg|||c1b99b3d7cd7e53a===../../images/topic_attraction.jpg|||42f839d008fc68c9===../../images/pick_influence.jpg|||d16feb51ea09f10c===../../images/pick_research.jpg|||aad4d68bdf0e867d===../../images/pick_gone_girl.jpg|||cc2c9cf339ef1ce9===../../images/pick_hidden_brain.jpg|||1b4db449907a5d56===../../images/topic_body_language.jpg|||3cb2e742e2026afd===../../images/rail_book_2.jpg|||7df5f0db586355a7===../../images/rail_movie_2.jpg|||d47be3cb2fa6c407===../../images/rail_research_2.jpg|||07e87098d754cb11===../../images/format_experts.jpg|||d9a64ce7e4d3a69b===../../images/poster_shutter_island.jpg|||aad4d68bdf0e867d===../../images/pick_gone_girl.jpg|||d1dfc10b0211679d===../../images/rail_featured_1.jpg|||7df5f0db586355a7===../../images/rail_movie_2.jpg|||6b4cdecd3dd91663===../../images/poster_prestige.jpg|||66c7f1f1869b9651===../../images/poster_memento.jpg|||4a757a94bd66f2e3===../../images/topic_criminal.jpg|||42f839d008fc68c9===../../images/pick_influence.jpg|||3cb2e742e2026afd===../../images/rail_book_2.jpg|||23e262a69c7c256d===../../images/topic_biases.jpg|||9d2d7ba4d609042d===../../images/book_seduction.jpg|||2c61bb43cc2791d7===../../images/topic_behavioral_econ.jpg|||b8c35f7d54d3fcb0===../../images/topic_social_psych.jpg|||d1a7eccdeda45df2===../../images/topic_manipulation.jpg|||6b4cdecd3dd91663===../../images/poster_prestige.jpg|||1f602f3af1578add===../../images/rail_podcast_2.jpg|||cc2c9cf339ef1ce9===../../images/pick_hidden_brain.jpg|||1f602f3af1578add===../../images/rail_podcast_2.jpg|||89f1d95398c729e5===../../images/topic_eq.jpg|||fefbebf7429884cb===../../images/topic_personality.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||f3e3278ea6907be0===../../images/format_videos.jpg|||1b4db449907a5d56===../../images/topic_body_language.jpg|||efad8d92dde8ceca===../../images/topic_decision_making.jpg|||d1dfc10b0211679d===../../images/rail_featured_1.jpg|||fefbebf7429884cb===../../images/topic_personality.jpg|||7df5f0db586355a7===../../images/rail_movie_2.jpg|||c1b99b3d7cd7e53a===../../images/topic_attraction.jpg|||07e87098d754cb11===../../images/format_experts.jpg|||a502b49b4a44c896===../../images/topic_deception.jpg|||63d40b7cfcfc8ff3===../../images/anime_death_note.jpg|||00615f2a0b733690===../../images/rail_anime_1.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||6ca358260677e63c===../../images/anime_perfect_blue.jpg|||3e01e8f5446dafe8===../../images/topic_dreams.jpg|||b7eaf38039324b86===../../images/topic_dark_psych.jpg|||23e262a69c7c256d===../../images/topic_biases.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||1ac517ba61122fea===../../images/topic_attachment.jpg|||89f1d95398c729e5===../../images/topic_eq.jpg|||3e01e8f5446dafe8===../../images/topic_dreams.jpg">
+    (function () {
+      // Header dropdowns & mobile nav
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = !mobileDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          } else {
+            mobileDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          }
+        });
+      }
+
+      var notifBtn = document.getElementById('notifications-btn');
+      var notifMenu = document.getElementById('notifications-menu');
+      var profBtn = document.getElementById('profile-menu-btn');
+      var profMenu = document.getElementById('profile-menu');
+
+      function toggleDropdown(btn, menu, otherMenu, otherBtn) {
+        if (!btn || !menu) return;
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var open = !menu.hasAttribute('hidden');
+          if (otherMenu) otherMenu.setAttribute('hidden', '');
+          if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          if (open) {
+            menu.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          } else {
+            menu.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      }
+      toggleDropdown(notifBtn, notifMenu, profMenu, profBtn);
+      toggleDropdown(profBtn, profMenu, notifMenu, notifBtn);
+      document.addEventListener('click', function () {
+        if (notifMenu) notifMenu.setAttribute('hidden', '');
+        if (profMenu) profMenu.setAttribute('hidden', '');
+      });
+
+      // Dynamic Personalized Home State
+      var state = {
+        heroIndex: 0,
+        activeInterest: 'All',
+        activeVideoTab: 'videos',
+        bookmarks: { 'hero-power': false, 'book-1': true },
+        interests: ['All', 'Dark Psychology', 'Manipulation & Influence', 'Attraction & Seduction', 'Body Language', 'Criminal Psychology'],
+        heroSlides: [
+          {
+            id: 'hero-power',
+            label: 'PERSONALIZED FOR YOU',
+            title: 'The Psychology of Power',
+            description: 'Discover the invisible forces that shape influence, authority and human behaviour.',
+            reason: "Because you're interested in Dark Psychology and Manipulation.",
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-q9BGkmjp6WoSGQXWi-LZ0ULHD_YF_w5ODXFN4Vd28nxRrfwpnF-L0hf075REn0NGN3dCz7x5bS2Jsr_KqsQOhPPSYI9D_0MAO_FrdIf4AMOveq_Y6ybUfg38QDAeA4pwYBX_LgylSTAYwaExyzhi-wZP0cJUZ6MAhOk2c9fRb_8oh1dBOlxXG7eh3EgybhLwrRa9xhBhsu_XkotiHspaXjZgqLJ47DwkxHfF_FkMtwOepwjEU3CN'
+          },
+          {
+            id: 'hero-deception',
+            label: 'CURATED DOSSIER',
+            title: 'The Architecture of Deception',
+            description: 'Micro-expressions, cognitive load, and the subtle tells of concealed intent.',
+            reason: "Because you're interested in Body Language and Criminal Psychology.",
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFqe79CFJj8VljGTSNbzR-N00ZV_rTSQYfh3zpfPZsX5c6vrXckPoutdHR7gZFqkFFyherGQExaJ3ZsRv3TQXOpGL08gdq3ttjDCQgSrwhAtsUTVfraI2bVswJB8VOr2qkORT-r_mWIKmdqdnLeLjijeRvUiVTV_qCcbDIYR4QvHdDQg46Ww7PZMTPNlWqxekE6554xpULcpvBUd1Ji8vDjeOJNwRMv2DClWK5edAwuVGT9LRwEEXj-A'
+          },
+          {
+            id: 'hero-attraction',
+            label: 'BEHAVIOURAL CINEMA',
+            title: 'Desire, Mirroring & Status',
+            description: 'How unconscious vocal tone, posture, and scarcity shape romantic attraction.',
+            reason: "Because you're interested in Attraction & Seduction.",
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrC0hsGW1wjUn1G1UB1ZeV3KUXjKZ4NKsk50dNo1Lv3k9dBD8S6n0yAn3uREn1v_iBpVIxjvP7Ts8chw6SP_qZyQJbZeEB0ry7MyqS3pZVmwnZC8ORWOE77eujP3Ts2J7C9SB8vEVe7klo5pEGVFcVq0j64db4ONUN6SSIaGGADwpIMXrnR4qeGEQXD6VwkTiR4uREl1IluLUwQwWqU0OurlwliGB9qGkzrOOP4Cy4TinHf2CSZzzuV7_w'
+          }
+        ],
+        pickedForYou: [
+          { id: 'pk-1', title: 'Influence', creator: 'Robert Cialdini', format: 'BOOK', icon: 'menu_book', topic: 'Manipulation & Influence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDUYmxQiScAVUbB_JQJ9PJIPjGTYCDmYMhOw_GrMEAzPOHYA6iUdl67lv0Xv4Ns3yj4_OulHKv-n1D_wrdrOjNipMtcpITOrVGpPV27ynhNkPC1xv7qU5fi2wlPRbkepRgZu14hc5sE6L4k-V_Sg9bXCqo0Z5rUQoIngZaTyWxutjzXp8P_sMj_1iuI8EE8Lm5WjwjILe7dYKdOpHi4gybW5e-hT95MnqJ69K7tCpNAGOkwQC8RBi15' },
+          { id: 'pk-2', title: 'Behavioral Study of Obedience', creator: 'Stanley Milgram · 1963', format: 'RESEARCH', icon: 'science', topic: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB6LuJ26fQO0Gvxc1ggEQ3DyPiygpld7qh1X79wBDG4EH0-lvVuOUksnv90Jv9JkuKA0aWLRAcBsimfSXPnc93FfmK3W-D3BxYLevf91NKLy1PJvwjy0CSyF_WGkkt04xkIIDe62dMEE_-ZpJEuP4k0GK9YsBCHWSEgrvang4ckFvtyYGVGcRPXvFykjUcNvfWsbZmmb4u_TLbP0iiuwh9B0YDRSYUN-YWBRLaBqK6a9pqlLlRi' },
+          { id: 'pk-3', title: 'Gone Girl', creator: 'David Fincher', format: 'FILM', icon: 'movie', topic: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDjKVeBk2cJE06eMpFVUZcj_ylCMmYcGJKIAjeLcxQgmj_Ux_h_4C-qRfGpxDr7bgMOMadM6YLS-Ow84Wh_j8uFSb658rYtOIOoyQKGX020wcsjpABBGtddzxUtTDl2Ym4LeS3EVlXhFrkQebNcPA0jTv_0CaHiaeZyZ9IFCBsECUUSR2U9_uC0F-2si70D1WOR4F7s_4RJtP52bp6g67pEgdd5EtWUqpCKFS9wH3_lHeLVb9uexOE' },
+          { id: 'pk-4', title: 'Hidden Brain', creator: 'Shankar Vedantam', format: 'PODCAST', icon: 'podcasts', topic: 'Body Language', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1mVFmqNPrpBxV3ECjlJV6ecPBpANv8X7Th0CoBGy1vfjhTTTJueYOyIWnGFSMUgVkc4gb9dG7GaZAacidv-mRCXQ9lcwkf5T3ljIwc973wKIwj0AreDeWCDghWweB1f5WCzMVOxl8sd87S1rLfL_OyROrwf4qupYTmLv1n3GhoYULAuMYZChEqYaNKAEQa07nvTaiL6bhOBjpvuvGO3K0NfQAcqaxuapZK_BigZ3ceiLYS7mgztjHiRdx' },
+          { id: 'pk-5', title: 'What Every BODY is Saying', creator: 'Joe Navarro', format: 'BOOK', icon: 'menu_book', topic: 'Body Language', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNPCSX1wxhGIaC3h74YC77VvQ2q6PsTjWTcVBYN3H_61qCbPVqWIOTtSPEd0F1n5FZhig06NDA5vO1oyVuwX61Oj3ErLSD-hBgWP0WxJts2Uid_bf4eJDgPeALPF0-E_rOf6I_ezxMQf8zdm9Ck_sqRSJFuSIOi2k5AGWvfmt-SrGXoKbJgnJcH2_EXxTx8bt8bOar_B7WngCCN59Y3syr_wCK4kFu26oeuNClFFMvyy4KY2lWe5INHYoICg' }
+        ],
+        becauseDarkPsych: [
+          { id: 'dp-1', title: 'The Laws of Human Nature', creator: 'Robert Greene', format: 'BOOK', icon: 'menu_book', topic: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB_B65UfmGE7-i0EAH6ss3UsUrH9ONabEGNBURwNwhR7_6nTAqK0CDk85aEjNpONDdM-aVfcuveXAgpLJIVRwbaVQ6Q2fNvUiOYE6ft7DWoDXEWZtHx1WYR6pfj6R_VeNSjbhbVMSbNMQbE3U6VsBF2soJUk7k3QHQbWMa9CAcCsHbRRdV6Rv_7XXnurY4t5jh2NJ7D9n20M_EFYPgtO-zCLNQZCP8FPkBdC5BvytQTMnxaF_U' },
+          { id: 'dp-2', title: 'Mindhunter', creator: 'Joe Penhall & David Fincher', format: 'SERIES', icon: 'movie', topic: 'Criminal Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDHFdqZJHacsdq8xFsp4ZvJkMsVTUs2_J2OM5Re96b_7iG4wRZYF2Ss3auoMZD_cOBT6UUuffd9oH6PId926MLRTVcKdaJZNYsueRCPCREZrhPFx2yw_rNOGpfmXue623h5unizo_pQwjdzqMwQQksvjEoGUrBS6up6mfN44RPFXPEoMnR2YFPOWA9F-26He1lCsVkvPMEptS0OIvLjJxi2e2_SJZfslLHqx7QqwxKi3dncnPA' },
+          { id: 'dp-3', title: 'Moral Disengagement Mechanisms', creator: 'Albert Bandura · 1999', format: 'RESEARCH', icon: 'science', topic: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBsPCfudiyXJWj6NO6MyxXSYN8HMN-LNJeLkDZBhD00oyE9PVZchJnl2-2KTG6GCJEb15w7W2oz2bs5YbdtaJx9jvPr9HhS_wMRtv0jsSjSk6Rck5Cvywt87A8UfRGv1O6t2SISuo4NIKKbQX2PCscy5o34zrQD8b2bJkXbj5FJet9gjNbLTVDg1XQmINtj9LU-EYn9Uf-CzI95w5ElTVmYI8wvC9ImIpcFnjwk2kCCdXQ2fIk0Oe9hOA' },
+          { id: 'dp-4', title: 'The Dark Triad in Leadership', creator: 'Dr. Paulhus · Lecture', format: 'VIDEO', icon: 'play_circle', topic: 'Manipulation & Influence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbOviwH_eM6CLMuGq4MCdXbHmSaU5FTYiJJNQRIV3dxjA1ylDcH6LvZ7I0kdzeF3PZ7PPhQnlu5gslhDmcvgbl-tOoJWI86QsPc26ngbL4R2-GlPrEr2ILaFcJJ-fzMYj4b2JgIVawEDfJQBRu0lqmQ1Jo3nRf9SzajopFImfaLVZmAk6HlB1b3w7i7d3GWlVW1bqpiLKdNTsVZjiUrJx_PjKinU7bEBK3IBa9fkzXrgpzLEV5zXup' }
+        ],
+        movies: [
+          { id: 'mv-1', title: 'Shutter Island', year: '2010', themes: 'Dissociation · Trauma · Delusion', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDF8G5bTlm6PK7dVZmFHCqJ5IOSlsdrxK7_e2eYW4cFlzLjMkrvv16FQgz7r-d049mTu9Xs04OFklfoKxAE76EXCoVh4nzRU9L5oNUTzvmLRVwKUO_IZXUKLrIA6yEvX1Dl5CFK1ZgGwZ1zKzliEakqS5TS8mCjHPU_8BHQ71f0AQeBXjY2j0VVTu-OTDLabJTswr73HrCRWV2XWTG9j9kkSI4YaB9Q1MwkJprBu2xiVnRoffqFEsSENoo7q9cc8g' },
+          { id: 'mv-2', title: 'Gone Girl', year: '2014', themes: 'Manipulation · Persona · Deception', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDjKVeBk2cJE06eMpFVUZcj_ylCMmYcGJKIAjeLcxQgmj_Ux_h_4C-qRfGpxDr7bgMOMadM6YLS-Ow84Wh_j8uFSb658rYtOIOoyQKGX020wcsjpABBGtddzxUtTDl2Ym4LeS3EVlXhFrkQebNcPA0jTv_0CaHiaeZyZ9IFCBsECUUSR2U9_uC0F-2si70D1WOR4F7s_4RJtP52bp6g67pEgdd5EtWUqpCKFS9wH3_lHeLVb9uexOE' },
+          { id: 'mv-3', title: 'Black Swan', year: '2010', themes: 'Obsession · Identity Fracture', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-q9BGkmjp6WoSGQXWi-LZ0ULHD_YF_w5ODXFN4Vd28nxRrfwpnF-L0hf075REn0NGN3dCz7x5bS2Jsr_KqsQOhPPSYI9D_0MAO_FrdIf4AMOveq_Y6ybUfg38QDAeA4pwYBX_LgylSTAYwaExyzhi-wZP0cJUZ6MAhOk2c9fRb_8oh1dBOlxXG7eh3EgybhLwrRa9xhBhsu_XkotiHspaXjZgqLJ47DwkxHfF_FkMtwOepwjEU3CN' },
+          { id: 'mv-4', title: 'Mindhunter', year: '2017', themes: 'Criminal Profiling · Empathy', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDHFdqZJHacsdq8xFsp4ZvJkMsVTUs2_J2OM5Re96b_7iG4wRZYF2Ss3auoMZD_cOBT6UUuffd9oH6PId926MLRTVcKdaJZNYsueRCPCREZrhPFx2yw_rNOGpfmXue623h5unizo_pQwjdzqMwQQksvjEoGUrBS6up6mfN44RPFXPEoMnR2YFPOWA9F-26He1lCsVkvPMEptS0OIvLjJxi2e2_SJZfslLHqx7QqwxKi3dncnPA' },
+          { id: 'mv-5', title: 'The Prestige', year: '2006', themes: 'Rivalry · Misdirection · Sacrifice', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBVvPxLa2kj6UtFZ9ydq4BiLipolOqDAcb0T3M2FtsQsLsE8MurpmlrabFcY_ZUX3h7oh6RYWqE7awdRzsju4qCxDuJdL1WdG3c7BfLToHr9Nn2he4ftvEKil2nQ51bcczUnWHY_hZbbzUAkjxEW3DfF5Rlq4lH2V9E5Fo5nvXZMKM2lPFBjtGGYKMimoFNfJXlLl0TNQkqd5sxtUon9Oe_ROihymbGDCfZL2mJAvjFj8jArB9vfzCi' },
+          { id: 'mv-6', title: 'Memento', year: '2000', themes: 'Amnesia · Constructed Memory', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNt8afDebpVMnoViECHKJ-W0Lst3bnWrlzot0F3tZIimp6vv_5DNZS3ul7yvwuYD86-4qpfDaMkOT__y1XGA2vtShV3jLf3jm0uQ8qX3nYaoln6IKqJrBmmDbAtzt20TbMd_AES6_QfDPucwMhXQmUkO4bXIo6Hlt9symjzXz7vK2F98rzQ6V1ngk8KI2625UzQW9a1_zVHgJxtJRCcVeaIEeiKLL-_O64laju2NAKi2YsxctP-SI' },
+          { id: 'mv-7', title: 'The Machinist', year: '2004', themes: 'Guilt · Insomnia · Paranoia', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAUn3MVOkMzNcjd7kvIUmefZVJ9mJbO3SR-EKttzUqJkmAQ4nvuBpLSeEui4EmHVJr7AdRzQZ_M0a_DfU1Rp2wuBxFMSvR8326e-AZQd4pGJGapF7jH7NtyHKbF5rdFWefQsP5oNmeRMYgWa5NDPW_jKLmz5CUZx-b_UJy-0iYhodoGyoYHuJdzyxGTjL2Gi-z8_PWv5ML7rIlnTuKCT0I1eJcmf6HmIguMZom08JrsIe_jtsIHz17H' }
+        ],
+        books: [
+          { id: 'book-1', title: 'Influence', author: 'Robert Cialdini', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDUYmxQiScAVUbB_JQJ9PJIPjGTYCDmYMhOw_GrMEAzPOHYA6iUdl67lv0Xv4Ns3yj4_OulHKv-n1D_wrdrOjNipMtcpITOrVGpPV27ynhNkPC1xv7qU5fi2wlPRbkepRgZu14hc5sE6L4k-V_Sg9bXCqo0Z5rUQoIngZaTyWxutjzXp8P_sMj_1iuI8EE8Lm5WjwjILe7dYKdOpHi4gybW5e-hT95MnqJ69K7tCpNAGOkwQC8RBi15' },
+          { id: 'book-2', title: 'The Laws of Human Nature', author: 'Robert Greene', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB_B65UfmGE7-i0EAH6ss3UsUrH9ONabEGNBURwNwhR7_6nTAqK0CDk85aEjNpONDdM-aVfcuveXAgpLJIVRwbaVQ6Q2fNvUiOYE6ft7DWoDXEWZtHx1WYR6pfj6R_VeNSjbhbVMSbNMQbE3U6VsBF2soJUk7k3QHQbWMa9CAcCsHbRRdV6Rv_7XXnurY4t5jh2NJ7D9n20M_EFYPgtO-zCLNQZCP8FPkBdC5BvytQTMnxaF_U' },
+          { id: 'book-3', title: 'Thinking, Fast and Slow', author: 'Daniel Kahneman', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbTUYAtxVdRqH7650m7tpi3kJaydTzW8cPqDvMc1whs1G9EhZftx9eKLy-TSfzDKeyhcmEyHfkGyWnCi4GFfCXhzaZ5LC-Q7DtuuNva6iC09bq3c6NcSqD41WtqJ1l9n-jD4XJa_dVp0vZa5r1n3Urpzbn52jJL99LhwSc9IzuA7wrX19ahBCkvLH4stytQgsQ4LtWn246y-HsDT2CoU20zRFH9jf_xxke4kbny7vVHmNrRYw' },
+          { id: 'book-4', title: 'The Art of Seduction', author: 'Robert Greene', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC9NlxvZidQx3x1AcliV7-Bbe2rwXtvYi064bNwaJUJkIw_iXFJwuS6Wti-eCeZmHx87giKHo5H7tyaHC5YyfJ6pzG2j_Ldxriur9CJW655PL9XAXMdbtHSTOvOPpR-7-s-IutSic9KDOPyHpcCnxlwzcsuc1CnW3QFTP4irradQgERyc3Ev12iIN_GzBbAp6ew9HSv-N3QWrzB0rwMUwAGjYr4vAwAUiybcUB5S9k6IhWchfs12YA' },
+          { id: 'book-5', title: 'The Psychology of Money', author: 'Morgan Housel', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDOxtxDeI1HAClFlMdB7wkIiu0Ee-2oIwmllxa4taOBqZqwyITvvyJ6ea_Z_moUI4hBqiGa80VJgfksR_cSM6nXYsZaR_nUMsyzPwxbVw6GPyN33cEIwz_9HWyIPZQnSRRwCzW9rOnUOz0FTQpH347n6Qb1jy9-bHiAF_uZgEQhQQC-qwKhnXK3TmF_2brQ_qQdfKeL8eNoB3Ktxox-XN3Dl_VSe6YmN0cqzsia8IHQWOPlnmnL3au5eHIOCO8d' },
+          { id: 'book-6', title: 'The Social Animal', author: 'Elliot Aronson', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCBVQ2Ki8l9J8g7MijK6JoIN8GV0732qtjuJGMmZN_LpGL2SjWtTq18zJEXwg595-UhglFYHml8PumN8CEUOlxrHNq7Jkpu0lAcV1TCFjbhCdbK8-EjvS4g4v2zMqPV30jxnz-nsEN1wwq9vJxgrx2cYxtbaHZOk6GbtSmmun-RZkHoJeMIf1VFjW9iW_q2FGukvxAALtr7opNEJfaIPfppTstls9iVTFSpF9Zrli1qXKiYnG3AUKoRGUHSWw' }
+        ],
+        recentlyViewed: [
+          { id: 'rv-1', title: 'Nonverbal Leakage and Clues to Deception', creator: 'Paul Ekman · 1969', format: 'RESEARCH', icon: 'science', topic: 'Body Language', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDAPSa6RQDclRXpkyL_B-8nbLBRkbDqvWFD308fAzrTFa3d318EUOhptOmNdNn7vXZhjJAPfu1sZvsgJmOpR7F9MQJRZNYwoxAm23Lk8vU8PWSAMYvhknD7EAT4lG_VV3gW8Im5YVRZLydJAHWJ3Ds2-bBz7XK0vUad-9Y-vgIRDyDRpJcledhwJNdP1uFFIo8lAPJl8D7KTN7UvcgcMa2parJstjx38w5kOSbrKeOY4JojSP_UmtQQ8wNM' },
+          { id: 'rv-2', title: 'The Prestige', creator: 'Christopher Nolan', format: 'FILM', icon: 'movie', topic: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBVvPxLa2kj6UtFZ9ydq4BiLipolOqDAcb0T3M2FtsQsLsE8MurpmlrabFcY_ZUX3h7oh6RYWqE7awdRzsju4qCxDuJdL1WdG3c7BfLToHr9Nn2he4ftvEKil2nQ51bcczUnWHY_hZbbzUAkjxEW3DfF5Rlq4lH2V9E5Fo5nvXZMKM2lPFBjtGGYKMimoFNfJXlLl0TNQkqd5sxtUon9Oe_ROihymbGDCfZL2mJAvjFj8jArB9vfzCi' },
+          { id: 'rv-3', title: 'Where Should We Begin?', creator: 'Esther Perel', format: 'PODCAST', icon: 'podcasts', topic: 'Attraction & Seduction', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDs2nxotQoncYQO2bLf5fIS3Y50ovA9KbW0P8NBsFunnxiZ4uustQiGorZhMrepdjTKJJAKNzJCP2WzYarv623FbSWLXK0QPeIt9vTWbr_U1nKVq_kF29w4me0F544QnMnAU74hhA8rd7eJkSveEmTNQKcBZuK-x7J3s2i2r3M0qd64Qjs21lZ1qipSr01d0sIwA1M2zZJCZah0g8EsaYFRWe4Sqjuo-xK8Bb0oa16h-ENAxgLfS8dd' }
+        ],
+        researchPapers: [
+          {
+            id: 'rp-1',
+            title: 'Behavioral Study of Obedience',
+            author: 'Stanley Milgram',
+            year: '1963',
+            category: 'SOCIAL PSYCHOLOGY',
+            abstract: 'Empirical investigation into how ordinary subjects comply with authoritative commands even when conflicting with personal conscience.',
+            openAccess: true
+          },
+          {
+            id: 'rp-2',
+            title: 'Nonverbal Leakage and Clues to Deception',
+            author: 'Paul Ekman & Wallace V. Friesen',
+            year: '1969',
+            category: 'BODY LANGUAGE',
+            abstract: 'Foundational analysis of micro-expressions and how concealed emotional states leak through involuntary facial and bodily channels.',
+            openAccess: true
+          },
+          {
+            id: 'rp-3',
+            title: 'Prospect Theory: An Analysis of Decision under Risk',
+            author: 'Daniel Kahneman & Amos Tversky',
+            year: '1979',
+            category: 'COGNITIVE BIASES',
+            abstract: 'Demonstrates that human choices systematically deviate from expected utility because losses loom significantly larger than equivalent gains.',
+            openAccess: true
+          }
+        ],
+        podcasts: [
+          { id: 'pod-1', title: 'Hidden Brain', host: 'Shankar Vedantam', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1mVFmqNPrpBxV3ECjlJV6ecPBpANv8X7Th0CoBGy1vfjhTTTJueYOyIWnGFSMUgVkc4gb9dG7GaZAacidv-mRCXQ9lcwkf5T3ljIwc973wKIwj0AreDeWCDghWweB1f5WCzMVOxl8sd87S1rLfL_OyROrwf4qupYTmLv1n3GhoYULAuMYZChEqYaNKAEQa07nvTaiL6bhOBjpvuvGO3K0NfQAcqaxuapZK_BigZ3ceiLYS7mgztjHiRdx' },
+          { id: 'pod-2', title: 'Where Should We Begin?', host: 'Esther Perel', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDs2nxotQoncYQO2bLf5fIS3Y50ovA9KbW0P8NBsFunnxiZ4uustQiGorZhMrepdjTKJJAKNzJCP2WzYarv623FbSWLXK0QPeIt9vTWbr_U1nKVq_kF29w4me0F544QnMnAU74hhA8rd7eJkSveEmTNQKcBZuK-x7J3s2i2r3M0qd64Qjs21lZ1qipSr01d0sIwA1M2zZJCZah0g8EsaYFRWe4Sqjuo-xK8Bb0oa16h-ENAxgLfS8dd' },
+          { id: 'pod-3', title: 'Speaking of Psychology', host: 'American Psychological Association', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD5KLqtWdM2un_p9rQVC8aZxHf4GfD8QFXPyyiDCOLn5LMQ2jqKWnFyNp6NIibOVRjKdqQI0HWoL_1lBaJYfRtJFxyvf83JqyfdliN1l2PlEQDO-KI4i-lLQsh4X5F92TPtRTExwRCLdC28l83YUPzU0WU7DyxnoTThMigw_fieCmehNQX4QZvRr8GGQX1JBHJvw7RBWe-03ftFBI7lIGdUk3-RJKBppONFu7Ui8yyiZLI' },
+          { id: 'pod-4', title: 'The Psychology Podcast', host: 'Scott Barry Kaufman', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAMbGYn6ftIcZIe3F0aiXpNWfvwic80zwNTTS9vOE0FbHjeQ_DlVvwgoar6JWPwU5B_mkiZZbpCWjJfzxmz88ieP9KguCn_rxbItyYqEOo7EvO2yDk8sSgza2_QRBR7nyU4_H_ZFnp4YLO7oYv6DuVNb2uUyTrRj5Ie2wE7Wb-34xq2rvaGvhFFtD7oksSnG12LhGq4Vxpk2eOKJjWeFyR9RJEeYCix87l_MxdTDOjp6lOCWYBLB6312hYY' },
+          { id: 'pod-5', title: 'Huberman Lab', host: 'Andrew Huberman', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw' }
+        ],
+        videosByTab: {
+          videos: [
+            { id: 'vid-1', title: 'The Science of Persuasion', creator: 'Robert Cialdini · 12 min', format: 'VIDEO', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC48oFQO4fQE2pjlJTeZG2NHqcKlQ7h580NFmUJec3EconKeONq9aty32xgcTCcYWZ1ksHJg8hkxOjc_q0S9niPYZDUltbCUDiJrKcP-OGo8XWX3uworiSZrSzHkDSIRkSM6b-fPADG8vUBIuVw09uy0n9Nv9YLZs8l6MW1MnQTH50vUnh0wlVbC1VicG-hj29ikMqwBgFTtfCStQotP7fuQ2m1w14uX6WZ8AJcLM9OJIzTSTtpUg' },
+            { id: 'vid-2', title: 'Reading Micro-Expressions in Real Time', creator: 'Behavioral Analysis Lab · 18 min', format: 'VIDEO', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNPCSX1wxhGIaC3h74YC77VvQ2q6PsTjWTcVBYN3H_61qCbPVqWIOTtSPEd0F1n5FZhig06NDA5vO1oyVuwX61Oj3ErLSD-hBgWP0WxJts2Uid_bf4eJDgPeALPF0-E_rOf6I_ezxMQf8zdm9Ck_sqRSJFuSIOi2k5AGWvfmt-SrGXoKbJgnJcH2_EXxTx8bt8bOar_B7WngCCN59Y3syr_wCK4kFu26oeuNClFFMvyy4KY2lWe5INHYoICg' },
+            { id: 'vid-3', title: 'Why We Rationalize Bad Decisions', creator: 'Yale Open Courses · 44 min', format: 'VIDEO', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCx05SarHta6SB-LzEfQOBhVeUnGLYI5D3sKqJj1fMFlANLsHjNENsnBT_TEH2X2OR0u80_66gfLOLrNKZ-ICQRgEjkmZi_hldE3OJHzD2CYyd8bydLfdbAGTH37Lfwlxyy3OhJBZ_OxPDGILV5yHz2lNGP9p82CQSy3eQmK1pVTBDH5rNK4jIKn8J4rT89h84v7erwk9weVPPwzhHfrOsH3CZjTrSe5unPFgtWkSsuLLAfqwG8ygzcPMmVEr079g' }
+          ],
+          documentaries: [
+            { id: 'doc-1', title: 'The Century of the Self', creator: 'Adam Curtis · Documentary', format: 'DOCUMENTARY', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-q9BGkmjp6WoSGQXWi-LZ0ULHD_YF_w5ODXFN4Vd28nxRrfwpnF-L0hf075REn0NGN3dCz7x5bS2Jsr_KqsQOhPPSYI9D_0MAO_FrdIf4AMOveq_Y6ybUfg38QDAeA4pwYBX_LgylSTAYwaExyzhi-wZP0cJUZ6MAhOk2c9fRb_8oh1dBOlxXG7eh3EgybhLwrRa9xhBhsu_XkotiHspaXjZgqLJ47DwkxHfF_FkMtwOepwjEU3CN' },
+            { id: 'doc-2', title: 'Three Identical Strangers', creator: 'Tim Wardle · Documentary', format: 'DOCUMENTARY', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAMbGYn6ftIcZIe3F0aiXpNWfvwic80zwNTTS9vOE0FbHjeQ_DlVvwgoar6JWPwU5B_mkiZZbpCWjJfzxmz88ieP9KguCn_rxbItyYqEOo7EvO2yDk8sSgza2_QRBR7nyU4_H_ZFnp4YLO7oYv6DuVNb2uUyTrRj5Ie2wE7Wb-34xq2rvaGvhFFtD7oksSnG12LhGq4Vxpk2eOKJjWeFyR9RJEeYCix87l_MxdTDOjp6lOCWYBLB6312hYY' },
+            { id: 'doc-3', title: 'The Stanford Prison Archive', creator: 'BBC Horizon · Documentary', format: 'DOCUMENTARY', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDHFdqZJHacsdq8xFsp4ZvJkMsVTUs2_J2OM5Re96b_7iG4wRZYF2Ss3auoMZD_cOBT6UUuffd9oH6PId926MLRTVcKdaJZNYsueRCPCREZrhPFx2yw_rNOGpfmXue623h5unizo_pQwjdzqMwQQksvjEoGUrBS6up6mfN44RPFXPEoMnR2YFPOWA9F-26He1lCsVkvPMEptS0OIvLjJxi2e2_SJZfslLHqx7QqwxKi3dncnPA' }
+          ],
+          experts: [
+            { id: 'exp-1', title: 'Esther Perel on Erotic Intelligence', creator: 'Expert Conversation · 52 min', format: 'EXPERT TALK', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC0hsGW1wjUn1G1UB1ZeV3KUXjKZ4NKsk50dNo1Lv3k9dBD8S6n0yAn3uREn1v_iBpVIxjvP7Ts8chw6SP_qZyQJbZeEB0ry7MyqS3pZVmwnZC8ORWOE77eujP3Ts2J7C9SB8vEVe7klo5pEGVFcVq0j64db4ONUN6SSIaGGADwpIMXrnR4qeGEQXD6VwkTiR4uREl1IluLUwQwWqU0OurlwliGB9qGkzrOOP4Cy4TinHf2CSZzzuV7_w' },
+            { id: 'exp-2', title: 'Daniel Kahneman on Noise in Judgment', creator: 'Expert Conversation · 41 min', format: 'EXPERT TALK', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbOviwH_eM6CLMuGq4MCdXbHmSaU5FTYiJJNQRIV3dxjA1ylDcH6LvZ7I0kdzeF3PZ7PPhQnlu5gslhDmcvgbl-tOoJWI86QsPc26ngbL4R2-GlPrEr2ILaFcJJ-fzMYj4b2JgIVawEDfJQBRu0lqmQ1Jo3nRf9SzajopFImfaLVZmAk6HlB1b3w7i7d3GWlVW1bqpiLKdNTsVZjiUrJx_PjKinU7bEBK3IBa9fkzXrgpzLEV5zXup' },
+            { id: 'exp-3', title: 'Joe Navarro on Nonverbal Profiling', creator: 'Expert Conversation · 36 min', format: 'EXPERT TALK', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFqe79CFJj8VljGTSNbzR-N00ZV_rTSQYfh3zpfPZsX5c6vrXckPoutdHR7gZFqkFFyherGQExaJ3ZsRv3TQXOpGL08gdq3ttjDCQgSrwhAtsUTVfraI2bVswJB8VOr2qkORT-r_mWIKmdqdnLeLjijeRvUiVTV_qCcbDIYR4QvHdDQg46Ww7PZMTPNlWqxekE6554xpULcpvBUd1Ji8vDjeOJNwRMv2DClWK5edAwuVGT9LRwEEXj-A' }
+          ]
+        },
+        anime: [
+          { id: 'an-1', title: 'Death Note', creator: 'Tsugumi Ohba & Takeshi Obata', themes: 'God Complex · Cat-and-Mouse', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDPYf8QbcvTqy1GkObxaZm3Eazm7p_BnTp9M27w7OioE1GMLnL-Oix7d_UWj_ntABzsc9t0k3TxsAiwMorf2W8Gnu2SnpkTQy40mi9vy9njoLQCsJcnAYOtnhM2xwXJ_WQv9qn9Q0nBK7Kwk_MHJLmfOxNuF-PMMYgkfzv6YTTqUCCnB9Z-i__d1Kj26ScnahhUKSVuLb2nwuLUtIZo7pduf1bqBl9GBAnmcNaJFu1yrZ1MRQpMibu-9Bw' },
+          { id: 'an-2', title: 'Monster', creator: 'Naoki Urasawa', themes: 'Nihilism · Moral Philosophy', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsfsyIASIrj13a-ycyKCMPEGOhMTHI25qLfvlb5UQ90F50PNlfO8PHVlLixD8lbA0zTMjqIyAWINyOXxVUCRmZjQr25P2UN_x3rKMKFyTjHr9yuPIbgsFYE6rVzIPQeNPJnDjj5f3Ee1yzVaPl55dkeaBz47nAJuzexeEy5qPN1TfpZA1GJivG28JtJ2pYDNnmLk00AYn4spCsQK85pTb23T_4rtymL6XV0ddokKe8_RfsqH8' },
+          { id: 'an-3', title: 'Psycho-Pass', creator: 'Gen Urobuchi', themes: 'Predictive Profiling · Free Will', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw' },
+          { id: 'an-4', title: 'Perfect Blue', creator: 'Satoshi Kon', themes: 'Dissociation · Obsession', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-dYHlA0NrCaQ6iJYZRLx46yPLp1PPJ2V4yCOXkhq3E066SbM1H8waIeLqhnP-1RxKiCm07rSBtMo2fu9MuNY78FBJP9yGFhkWu12JyXwtf0LeYZ9fbi80BFsgyWtivvb4lu2M7rRFipCaO4rSgpbWcygLwv_FfTPfmHQLaJs4HBQ1cpEK77OP3A-y47FC5qKVGtcHBtI2QXWnsPbcUtfx0dpwjuUlKFKFNijYG7u58Qb7ELUEJAebSLL2-g' },
+          { id: 'an-5', title: 'Paranoia Agent', creator: 'Satoshi Kon', themes: 'Mass Hysteria · Escapism', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA2m9VRuOx6VnfvX0A1imQ6A3adgJLbgD9YF87gf_cobeOwIoz69ojbchYT_CAjbsspYTdVppbm2fEewOzMs6dj33R38p0Yru65GiNWRDbGkaT8NNrekqRkD2zzVd8ZbBkebNTE8itJCoeIGbudG5AcN_4C9zGQzJ2w6zmKZ17j9tN15Pb4cbrw_PB2ltIMM4CAVIDRr8KtyqyNDHiGZDADblsiTIiCKgHWmTTr0MdV0OE0S-o' },
+          { id: 'an-6', title: 'Death Parade', creator: 'Yuzuru Tachikawa', themes: 'Grief · Judgment Under Pressure', image: 'https://lh3.googleusercontent.com/aida/ALJJyrASpXwUuO-I5kJFnwJJ_PbZQPLowhhGAfgyWvAUNvboileEnfq_OudKlJ4Ht9tGwjgaNZAzVV8JPxucclGwU2WnWdw8RBXXozk6EOoKbr0tASEI3tbnI9mggHyfMwwtItZP6pD-GdSJ0EstHe30vk3HWum18q1BP7Xkyv3gtBsh3YfZ3PxuOY-Fw89tgwKF58LNhV1Yxch-XInXgcxq3j7S9QwZLK9fZd5Tzsa4o2oRa_JXFFWkrgAeD0U' }
+        ],
+        differentTopics: [
+          { code: '05 / HEURISTICS', title: 'Cognitive Biases', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbTUYAtxVdRqH7650m7tpi3kJaydTzW8cPqDvMc1whs1G9EhZftx9eKLy-TSfzDKeyhcmEyHfkGyWnCi4GFfCXhzaZ5LC-Q7DtuuNva6iC09bq3c6NcSqD41WtqJ1l9n-jD4XJa_dVp0vZa5r1n3Urpzbn52jJL99LhwSc9IzuA7wrX19ahBCkvLH4stytQgsQ4LtWn246y-HsDT2CoU20zRFH9jf_xxke4kbny7vVHmNrRYw' },
+          { code: '09 / NEURAL', title: 'Neuroscience', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw' },
+          { code: '16 / ATTACHMENT', title: 'Attachment Theory', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDfwF52ptPPfbf2Ye-zJMbBS8qW9DCGtPXd_YVMl8wLwwVPcT_EChIMO5n9EtFkbskwAFjubStkRdHu79ThzbOJqxMpMqAHdGIFy_RMNdZ9d0X0tXYt61XXp234j7d029i4gD7rS6uTkIk3Eon2fwTExvtGhfnIvn3WlDdAVQkO6S9q01LVIQCjFCuwBkD-TenbZq2dQ_BLbMYjF0x7e1Gllf2VAvEdBNL-CQYuvoKsUu5IY2FhXMQAAVU' },
+          { code: '07 / AFFECT', title: 'Emotional Intelligence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD5KLqtWdM2un_p9rQVC8aZxHf4GfD8QFXPyyiDCOLn5LMQ2jqKWnFyNp6NIibOVRjKdqQI0HWoL_1lBaJYfRtJFxyvf83JqyfdliN1l2PlEQDO-KI4i-lLQsh4X5F92TPtRTExwRCLdC28l83YUPzU0WU7DyxnoTThMigw_fieCmehNQX4QZvRr8GGQX1JBHJvw7RBWe-03ftFBI7lIGdUk3-RJKBppONFu7Ui8yyiZLI' },
+          { code: '12 / ONIRIC', title: 'Dreams & the Subconscious', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA2m9VRuOx6VnfvX0A1imQ6A3adgJLbgD9YF87gf_cobeOwIoz69ojbchYT_CAjbsspYTdVppbm2fEewOzMs6dj33R38p0Yru65GiNWRDbGkaT8NNrekqRkD2zzVd8ZbBkebNTE8itJCoeIGbudG5AcN_4C9zGQzJ2w6zmKZ17j9tN15Pb4cbrw_PB2ltIMM4CAVIDRr8KtyqyNDHiGZDADblsiTIiCKgHWmTTr0MdV0OE0S-o' }
+        ]
+      };
+
+      function esc(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function bookmarkBtnHtml(id, label, extraCls) {
+        var saved = !!state.bookmarks[id];
+        var icon = saved ? 'bookmark' : 'bookmark_border';
+        var fill = saved ? "font-variation-settings: 'FILL' 1;" : '';
+        var color = saved ? 'text-highlight-red border-highlight-red' : 'text-on-surface border-outline';
+        return (
+          '<button type="button" data-bookmark-id="' + esc(id) + '" aria-pressed="' + String(saved) + '" aria-label="Bookmark ' + esc(label) + '" class="bookmark-btn inline-flex items-center justify-center w-8 h-8 rounded-sm bg-surface border ' + color + ' hover:border-highlight-red hover:text-highlight-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red ' + (extraCls || '') + '">' +
+            '<span class="material-symbols-outlined text-title-md" style="' + fill + '">' + icon + '</span>' +
+          '</button>'
+        );
+      }
+
+      function renderHero() {
+        var el = document.getElementById('hero-carousel');
+        if (!el) return;
+        var slide = state.heroSlides[state.heroIndex % state.heroSlides.length];
+        var saved = !!state.bookmarks[slide.id];
+        el.innerHTML =
+          '<img src="' + esc(slide.image) + '" alt="' + esc(slide.title) + '" class="absolute inset-0 w-full h-full object-cover object-center" />' +
+          '<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-transparent pointer-events-none"></div>' +
+          '<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/40 pointer-events-none"></div>' +
+          '<div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-6 lg:px-page-margin py-12 lg:py-16 flex flex-col lg:flex-row lg:items-end justify-between gap-8">' +
+            '<div class="flex flex-col gap-4 max-w-2xl">' +
+              '<div class="flex items-center gap-3">' +
+                '<span class="w-5 h-px bg-highlight-red inline-block"></span>' +
+                '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + esc(slide.label) + '</span>' +
+              '</div>' +
+              '<h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance">' + esc(slide.title) + '</h1>' +
+              '<p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">' + esc(slide.description) + '</p>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">' + esc(slide.reason) + '</p>' +
+              '<div class="flex flex-wrap items-center gap-4 pt-2">' +
+                '<a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors">' +
+                  '<span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Collection</span>' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+                '</a>' +
+                '<button type="button" data-bookmark-id="' + esc(slide.id) + '" class="bookmark-btn inline-flex items-center gap-2 px-5 py-3 rounded-sm border ' + (saved ? 'border-highlight-red text-highlight-red' : 'border-outline text-on-surface') + ' bg-surface-container hover:border-highlight-red transition-colors">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + (saved ? 'bookmark' : 'bookmark_border') + '</span>' +
+                  '<span data-design-text-token="label-lg" class="font-body text-label-lg">' + (saved ? 'Saved to Library' : 'Save to Library') + '</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center gap-4 self-start lg:self-end">' +
+              '<div class="flex items-center gap-2">' +
+                state.heroSlides.map(function (_, i) {
+                  var active = i === (state.heroIndex % state.heroSlides.length);
+                  return '<button type="button" data-hero-dot="' + i + '" aria-label="Slide ' + (i + 1) + '" class="h-1.5 transition-colors ' + (active ? 'w-8 bg-highlight-red' : 'w-3 bg-outline hover:bg-on-surface-variant') + '"></button>';
+                }).join('') +
+              '</div>' +
+              '<div class="flex items-center gap-2">' +
+                '<button type="button" id="hero-prev" aria-label="Previous featured item" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>' +
+                '</button>' +
+                '<button type="button" id="hero-next" aria-label="Next featured item" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">' +
+                  '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+      }
+
+      function renderInterestsStrip() {
+        var el = document.getElementById('interests-strip');
+        if (!el) return;
+        el.innerHTML = state.interests.map(function (item) {
+          var active = state.activeInterest === item;
+          var cls = active
+            ? 'bg-primary text-on-primary border-primary'
+            : 'bg-surface text-on-surface-variant border-outline hover:text-on-surface hover:border-highlight-red';
+          return (
+            '<button type="button" role="tab" aria-selected="' + String(active) + '" data-interest-pill="' + esc(item) + '" class="shrink-0 px-4 py-2 rounded-sm border transition-colors ' + cls + '">' +
+              '<span data-design-text-token="label-lg" class="font-body text-label-lg">' + esc(item) + '</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderStandardCard(item, widthCls) {
+        return (
+          '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-primary ' + (widthCls || 'w-72 sm:w-80 shrink-0') + '">' +
+            '<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-container-low">' +
+              '<img src="' + esc(item.image) + '" alt="' + esc(item.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+            '</div>' +
+            '<div class="p-5 flex flex-col flex-1 justify-between gap-3">' +
+              '<header class="flex flex-col gap-2">' +
+                '<div class="flex items-center justify-between gap-2">' +
+                  '<div class="flex items-center gap-2">' +
+                    '<span class="w-3 h-px bg-highlight-red inline-block"></span>' +
+                    '<span class="material-symbols-outlined text-on-surface-variant text-body-sm" aria-hidden="true">' + esc(item.icon) + '</span>' +
+                    '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + esc(item.format) + '</span>' +
+                  '</div>' +
+                  bookmarkBtnHtml(item.id, item.title) +
+                '</div>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + esc(item.title) + '</h3>' +
+              '</header>' +
+              '<div class="flex flex-col gap-1">' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(item.creator) + '</p>' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + esc(item.topic) + '</span>' +
+              '</div>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      function renderPickedAndBecause() {
+        var pickedEl = document.getElementById('picked-rail');
+        var becauseEl = document.getElementById('because-rail');
+        var becauseHeading = document.getElementById('because-heading');
+        if (pickedEl) {
+          var list = state.activeInterest === 'All'
+            ? state.pickedForYou
+            : state.pickedForYou.filter(function (x) { return x.topic === state.activeInterest; });
+          if (!list.length) list = state.pickedForYou;
+          pickedEl.innerHTML = list.map(function (item) { return renderStandardCard(item); }).join('');
+        }
+        if (becauseHeading) {
+          var targetInterest = state.activeInterest === 'All' ? 'Dark Psychology' : state.activeInterest;
+          becauseHeading.textContent = 'Because you like ' + targetInterest;
+        }
+        if (becauseEl) {
+          becauseEl.innerHTML = state.becauseDarkPsych.map(function (item) { return renderStandardCard(item); }).join('');
+        }
+      }
+
+      function renderMoviesRail() {
+        var el = document.getElementById('movies-rail');
+        if (!el) return;
+        el.innerHTML = state.movies.map(function (m) {
+          return (
+            '<article class="group relative w-52 sm:w-56 shrink-0 aspect-[2/3] bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-highlight-red">' +
+              '<img src="' + esc(m.image) + '" alt="' + esc(m.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>' +
+              '<div class="absolute top-3 right-3 z-20">' + bookmarkBtnHtml(m.id, m.title) + '</div>' +
+              '<div class="absolute inset-x-0 bottom-0 p-4 z-10 flex flex-col gap-1.5">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + esc(m.year) + '</span>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + esc(m.title) + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant opacity-90 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity">' + esc(m.themes) + '</p>' +
+                '<a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-1 text-ivory hover:text-highlight-red mt-1 opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity">' +
+                  '<span data-design-text-token="label-lg" class="font-body text-label-lg">View Details</span>' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+                '</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderBooksRail() {
+        var el = document.getElementById('books-rail');
+        if (!el) return;
+        el.innerHTML = state.books.map(function (b) {
+          return (
+            '<article class="group flex flex-col w-48 sm:w-52 shrink-0 bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-primary">' +
+              '<div class="relative aspect-[2/3] w-full overflow-hidden bg-surface-container-low">' +
+                '<img src="' + esc(b.image) + '" alt="' + esc(b.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+                '<div class="absolute top-3 right-3 z-10">' + bookmarkBtnHtml(b.id, b.title) + '</div>' +
+              '</div>' +
+              '<div class="p-4 flex flex-col gap-1">' +
+                '<h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">' + esc(b.title) + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(b.author) + '</p>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderRecentlyViewed() {
+        var sec = document.getElementById('recently-viewed-section');
+        var rail = document.getElementById('recently-viewed-rail');
+        if (!sec || !rail) return;
+        if (!state.recentlyViewed.length) {
+          sec.setAttribute('hidden', '');
+          return;
+        }
+        sec.removeAttribute('hidden');
+        rail.innerHTML = state.recentlyViewed.map(function (item) {
+          return renderStandardCard(item, 'h-full');
+        }).join('');
+      }
+
+      function renderResearch() {
+        var el = document.getElementById('research-grid');
+        if (!el) return;
+        el.innerHTML = state.researchPapers.map(function (r) {
+          return (
+            '<article class="flex flex-col justify-between bg-surface border border-outline rounded-sm p-6 transition-colors hover:border-highlight-red h-full">' +
+              '<div class="flex flex-col gap-3">' +
+                '<div class="flex items-center justify-between gap-2">' +
+                  '<div class="flex items-center gap-2">' +
+                    '<span class="w-3 h-px bg-highlight-red inline-block"></span>' +
+                    '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + esc(r.category) + '</span>' +
+                  '</div>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface border border-outline px-2 py-0.5 bg-surface-container">' + (r.openAccess ? 'OPEN ACCESS' : 'ARCHIVED') + '</span>' +
+                '</div>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + esc(r.title) + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(r.author) + ' · ' + esc(r.year) + '</p>' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty mt-1">' + esc(r.abstract) + '</p>' +
+              '</div>' +
+              '<footer class="pt-4 mt-6 border-t border-outline-variant flex items-center justify-between">' +
+                '<a href="../explore-discovery/PsykaiExploreDiscovery.html" class="inline-flex items-center gap-1.5 text-on-surface hover:text-highlight-red transition-colors">' +
+                  '<span data-design-text-token="label-lg" class="font-body text-label-lg">Read abstract</span>' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+                '</a>' +
+                bookmarkBtnHtml(r.id, r.title) +
+              '</footer>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderPodcastsAndVideos() {
+        var podEl = document.getElementById('podcasts-rail');
+        if (podEl) {
+          podEl.innerHTML = state.podcasts.map(function (p) {
+            return (
+              '<article class="group flex flex-col w-52 sm:w-56 shrink-0 bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-primary">' +
+                '<div class="relative aspect-square w-full overflow-hidden bg-surface-container-low">' +
+                  '<img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+                  '<div class="absolute top-3 right-3 z-10">' + bookmarkBtnHtml(p.id, p.title) + '</div>' +
+                '</div>' +
+                '<div class="p-4 flex flex-col gap-1">' +
+                  '<h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">' + esc(p.title) + '</h3>' +
+                  '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(p.host) + '</p>' +
+                '</div>' +
+              '</article>'
+            );
+          }).join('');
+        }
+
+        var tabsEl = document.getElementById('video-subfilter-tabs');
+        if (tabsEl) {
+          var tabs = [
+            { id: 'videos', label: 'Videos worth watching' },
+            { id: 'documentaries', label: 'Psychology documentaries' },
+            { id: 'experts', label: 'Expert conversations' }
+          ];
+          tabsEl.innerHTML = tabs.map(function (t) {
+            var active = state.activeVideoTab === t.id;
+            var cls = active ? 'bg-primary text-on-primary border-primary' : 'bg-surface-container text-on-surface-variant border-outline hover:text-on-surface hover:border-highlight-red';
+            return '<button type="button" data-video-tab="' + t.id + '" class="px-3.5 py-2 rounded-sm border transition-colors ' + cls + '"><span data-design-text-token="body-sm" class="font-body text-body-sm">' + esc(t.label) + '</span></button>';
+          }).join('');
+        }
+
+        var vidEl = document.getElementById('videos-rail');
+        if (vidEl) {
+          var items = state.videosByTab[state.activeVideoTab] || state.videosByTab.videos;
+          vidEl.innerHTML = items.map(function (v) {
+            return (
+              '<article class="group flex flex-col w-80 sm:w-96 shrink-0 bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-primary">' +
+                '<div class="relative aspect-video w-full overflow-hidden bg-surface-container-low">' +
+                  '<img src="' + esc(v.image) + '" alt="' + esc(v.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+                  '<div class="absolute top-3 right-3 z-10">' + bookmarkBtnHtml(v.id, v.title) + '</div>' +
+                '</div>' +
+                '<div class="p-4 flex flex-col gap-1.5">' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + esc(v.format) + '</span>' +
+                  '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + esc(v.title) + '</h3>' +
+                  '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(v.creator) + '</p>' +
+                '</div>' +
+              '</article>'
+            );
+          }).join('');
+        }
+      }
+
+      function renderAnimeRail() {
+        var el = document.getElementById('anime-rail');
+        if (!el) return;
+        el.innerHTML = state.anime.map(function (a) {
+          return (
+            '<article class="group relative w-52 sm:w-56 shrink-0 aspect-[2/3] bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-highlight-red">' +
+              '<img src="' + esc(a.image) + '" alt="' + esc(a.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent"></div>' +
+              '<div class="absolute top-3 right-3 z-20">' + bookmarkBtnHtml(a.id, a.title) + '</div>' +
+              '<div class="absolute inset-x-0 bottom-0 p-4 z-10 flex flex-col gap-1">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">ANIME</span>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + esc(a.title) + '</h3>' +
+                '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + esc(a.themes) + '</p>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderDifferentTopics() {
+        var el = document.getElementById('different-topics-grid');
+        if (!el) return;
+        el.innerHTML = state.differentTopics.map(function (t) {
+          return (
+            '<a href="../explore-discovery/PsykaiExploreDiscovery.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative flex flex-col justify-end min-h-48 p-5 bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors hover:border-highlight-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">' +
+              '<img src="' + esc(t.image) + '" alt="' + esc(t.title) + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-low/80 to-transparent transition-opacity group-hover:opacity-60"></div>' +
+              '<header class="relative z-10 flex flex-col gap-1">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + esc(t.code) + '</span>' +
+                '<h3 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">' + esc(t.title) + '</h3>' +
+              '</header>' +
+            '</a>'
+          );
+        }).join('');
+      }
+
+      function renderAll() {
+        renderHero();
+        renderInterestsStrip();
+        renderPickedAndBecause();
+        renderMoviesRail();
+        renderBooksRail();
+        renderRecentlyViewed();
+        renderResearch();
+        renderPodcastsAndVideos();
+        renderAnimeRail();
+        renderDifferentTopics();
+      }
+
+      document.addEventListener('click', function (e) {
+        var bm = e.target.closest('.bookmark-btn');
+        if (bm) {
+          var id = bm.getAttribute('data-bookmark-id');
+          if (id) {
+            state.bookmarks[id] = !state.bookmarks[id];
+            renderAll();
+          }
+          return;
+        }
+
+        var dot = e.target.closest('[data-hero-dot]');
+        if (dot) {
+          state.heroIndex = parseInt(dot.getAttribute('data-hero-dot') || '0', 10);
+          renderHero();
+          return;
+        }
+
+        if (e.target.closest('#hero-prev')) {
+          state.heroIndex = (state.heroIndex + state.heroSlides.length - 1) % state.heroSlides.length;
+          renderHero();
+          return;
+        }
+
+        if (e.target.closest('#hero-next')) {
+          state.heroIndex = (state.heroIndex + 1) % state.heroSlides.length;
+          renderHero();
+          return;
+        }
+
+        var interestPill = e.target.closest('[data-interest-pill]');
+        if (interestPill) {
+          state.activeInterest = interestPill.getAttribute('data-interest-pill');
+          renderInterestsStrip();
+          renderPickedAndBecause();
+          return;
+        }
+
+        var vidTab = e.target.closest('[data-video-tab]');
+        if (vidTab) {
+          state.activeVideoTab = vidTab.getAttribute('data-video-tab');
+          renderPodcastsAndVideos();
+          return;
+        }
+
+        var scrollBtn = e.target.closest('[data-scroll-target]');
+        if (scrollBtn) {
+          var target = document.getElementById(scrollBtn.getAttribute('data-scroll-target'));
+          var dir = parseInt(scrollBtn.getAttribute('data-dir') || '1', 10);
+          if (target) target.scrollBy({ left: dir * 600, behavior: 'smooth' });
+        }
+      });
+
+      var clearHistoryBtn = document.getElementById('clear-history-btn');
+      if (clearHistoryBtn) {
+        clearHistoryBtn.addEventListener('click', function () {
+          state.recentlyViewed = [];
+          renderRecentlyViewed();
+        });
+      }
+
+      // Natural language discovery
+      var nlForm = document.getElementById('nl-discovery-form');
+      var nlInput = document.getElementById('nl-discovery-input');
+      var nlPanel = document.getElementById('nl-results-panel');
+      var nlEcho = document.getElementById('nl-query-echo');
+      function showNl(q) {
+        if (!nlPanel || !nlEcho) return;
+        nlEcho.textContent = q || 'Human behaviour';
+        nlPanel.removeAttribute('hidden');
+      }
+      if (nlForm) {
+        nlForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          showNl(nlInput ? nlInput.value.trim() : '');
+        });
+      }
+      document.querySelectorAll('.nl-prompt').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var q = btn.getAttribute('data-nl-query');
+          if (nlInput && q) {
+            nlInput.value = q;
+            showNl(q);
+          }
+        });
+      });
+
+      // Dynamic Personalization API
+      window.PSYKAI_HOME = {
+        setState: function (patch) {
+          Object.assign(state, patch || {});
+          renderAll();
+        }
+      };
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Recommendation Preferences</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-display text-headline-sm tracking-tight text-on-surface"><span data-design-text-token="headline-sm">PSYKAI</span></a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Home</span></a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Explore</span></a>
+          <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Topics</span></a>
+          <a href="../collections/PsykaiCollections.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Collections</span></a>
+          <a href="../my-library/PsykaiMyLibrary.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">My Library</span></a>
+        </nav>
+        <a href="../profile/PsykaiProfile.html" aria-label="Back to profile" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-sm border border-outline bg-surface-container-low hover:border-highlight-red">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE2DfENPlZY3wBxsM0ymLr2Wu06_aKEqR0ltssDiNs3f-yJ_6GWL8IyEjTuqv2S2NlumattwMdv7fzeGeRP_5hkju6L1yTPFk6N7bzKlaGMYA0eZo51EPFy4bJjz5noXMnl1-0JaHBLpSDG2iPr-JnEeoIRCyTjIZ6A2rFedtf5WzW3Xj9vlG49c8QkT8twCUTerYu-2ppOn3TsiM1yfBqiLe2gtpZtspCuscCtKEJCltgFW9RO0cTkw" alt="Gurneet Kaur" class="w-7 h-7 rounded-sm object-cover">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface hidden sm:inline">Gurneet Kaur</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-5 sm:px-6 lg:px-page-margin py-10 lg:py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="lg:col-span-3 bg-surface-container-low border border-outline rounded-sm p-3 flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant px-3 py-2">SETTINGS</span>
+          <a href="../settings-account/PsykaiAccountSettings.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Account</span></a>
+          <a href="../profile/PsykaiProfile.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Personal Information</span></a>
+          <a href="../onboarding-interests/PsykaiInterestSelection.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Interests &amp; Preferences</span></a>
+          <a href="../settings-recommendations/PsykaiRecommendationSettings.html" class="px-3 py-2.5 rounded-sm bg-surface border-l-2 border-highlight-red font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Recommendations</span></a>
+          <a href="../settings-privacy/PsykaiPrivacySettings.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Privacy &amp; Security</span></a>
+          <a href="../settings-privacy/PsykaiPrivacySettings.html#data-management" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Data Management</span></a>
+        </aside>
+
+        <!-- RIGHT PANEL -->
+        <section class="lg:col-span-9 bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+          <div class="border-b border-outline pb-5 flex flex-col gap-1.5">
+            <div class="flex items-center gap-3">
+              <span class="w-4 h-px bg-highlight-red inline-block"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">DISCOVERY ENGINE</span>
+            </div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Shape your recommendations</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Control what influences the resources you discover.</p>
+          </div>
+
+          <div id="rec-toggles-list" class="flex flex-col gap-3">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div class="pt-4 border-t border-outline-variant flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="../onboarding-interests/PsykaiInterestSelection.html" class="px-4 py-2 bg-surface border border-outline rounded-sm font-body text-body-sm text-on-surface hover:border-highlight-red">Edit interests</a>
+              <a href="../onboarding-formats/PsykaiFormatSelection.html" class="px-4 py-2 bg-surface border border-outline rounded-sm font-body text-body-sm text-on-surface hover:border-highlight-red">Edit preferred formats</a>
+            </div>
+            <button id="open-reset-rec-btn" type="button" class="px-4 py-2 bg-surface border border-outline rounded-sm font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:border-highlight-red">Reset recommendations</button>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Reset Confirmation Modal -->
+    <div id="reset-rec-modal" hidden role="dialog" aria-modal="true" aria-labelledby="reset-rec-title" class="fixed inset-0 z-50 bg-surface/90 flex items-center justify-center p-4">
+      <div class="w-full max-w-md bg-surface-container border border-outline rounded-sm p-6 flex flex-col gap-4">
+        <h2 id="reset-rec-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Reset recommendations?</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">This clears personalized ranking signals and rebuilds your feed from your selected topics and formats.</p>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button id="cancel-reset-rec" type="button" class="px-4 py-2 border border-outline bg-surface rounded-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="label-lg" class="font-body text-label-lg">Cancel</span></button>
+          <button id="confirm-reset-rec" type="button" class="px-4 py-2 bg-primary text-on-primary rounded-sm hover:bg-highlight-red"><span data-design-text-token="label-lg" class="font-body text-label-lg">Confirm Reset</span></button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="w-full bg-surface border-t border-outline py-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var prefs = [
+        { title: "Use selected interests", desc: "Weight your homepage and topic rails toward your followed disciplines.", on: true },
+        { title: "Use saved resources", desc: "Surface books, studies, and films related to items in your library.", on: true },
+        { title: "Use browsing history", desc: "Refine recommendations using resources you recently inspected.", on: false },
+        { title: "Use preferred content formats", desc: "Prioritize your chosen formats such as books, papers, or podcasts.", on: true },
+        { title: "Include newly published resources", desc: "Highlight recent research papers, essays, and releases.", on: true },
+        { title: "Discover topics outside selected interests", desc: "Introduce adjacent disciplines in Discover Something Different.", on: true },
+        { title: "Prioritize academic resources", desc: "Give peer-reviewed studies higher prominence in topic feeds.", on: false },
+        { title: "Prioritize free and open-access resources", desc: "Prefer open-access papers and publicly available lectures.", on: true }
+      ];
+
+      document.getElementById("rec-toggles-list").innerHTML = prefs.map(function (p, i) {
+        return (
+          '<label class="flex items-start justify-between gap-4 p-4 bg-surface border border-outline-variant rounded-sm cursor-pointer hover:border-outline">' +
+            '<div>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">' + p.title + '</p>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-0.5">' + p.desc + '</p>' +
+            '</div>' +
+            '<input type="checkbox" ' + (p.on ? 'checked' : '') + ' class="mt-1 rounded-sm bg-surface-container border-outline text-primary focus:ring-highlight-red" />' +
+          '</label>'
+        );
+      }).join("");
+
+      var modal = document.getElementById("reset-rec-modal");
+      document.getElementById("open-reset-rec-btn").addEventListener("click", function () { modal.removeAttribute("hidden"); });
+      document.getElementById("cancel-reset-rec").addEventListener("click", function () { modal.setAttribute("hidden", ""); });
+      document.getElementById("confirm-reset-rec").addEventListener("click", function () { modal.setAttribute("hidden", ""); });
+    })();
+  </script>
+
+
+</body></html>

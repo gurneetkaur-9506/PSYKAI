@@ -1,0 +1,1048 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Explore &amp; Discovery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVIGATION BAR (Shared Shell) -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline text-on-surface hover:border-highlight-red transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <a href="../landing-page/PsykaiLandingPage.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="headline-sm">PSYKAI</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#top" aria-current="page" class="font-body text-body-md text-on-surface border-b border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Explore</span>
+          </a>
+          <a href="#browse-topics" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Topics</span>
+          </a>
+          <a href="#browse-formats" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">Collections</span>
+          </a>
+          <a href="#library" class="font-body text-body-md text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="body-md">My Library</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-4">
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="hidden sm:inline-flex items-center text-on-surface-variant hover:text-on-surface px-3 py-2 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Sign In</span>
+          </button>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center bg-secondary text-on-secondary px-4 py-2 sm:px-5 sm:py-2.5 rounded-sm border border-secondary transition-colors duration-state-change ease-state-change hover:bg-on-surface-variant hover:border-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Join Free</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline bg-surface-container-low px-5 py-4 flex flex-col gap-3">
+        <a href="#top" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant">
+          <span data-design-text-token="body-md">Explore</span>
+        </a>
+        <a href="#browse-topics" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant">
+          <span data-design-text-token="body-md">Topics</span>
+        </a>
+        <a href="#browse-formats" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant">
+          <span data-design-text-token="body-md">Collections</span>
+        </a>
+        <a href="#library" class="mobile-nav-link font-body text-body-md text-on-surface py-2 border-b border-outline-variant">
+          <span data-design-text-token="body-md">My Library</span>
+        </a>
+        <button type="button" class="text-left font-body text-body-md text-on-surface-variant hover:text-on-surface py-2">
+          <span data-design-text-token="body-md">Sign In</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- DISCOVERY SEARCH & QUICK FILTER BAR -->
+      <section class="w-full border-b border-outline bg-surface-container-low py-6">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-5">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="w-5 h-px bg-highlight-red inline-block"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">DYNAMIC DISCOVERY ARCHIVE</span>
+            </div>
+
+            <form id="explore-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-stretch w-full lg:max-w-xl bg-surface border border-outline rounded-none focus-within:border-highlight-red transition-colors duration-state-change">
+              <div class="flex items-center pl-4 text-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              </div>
+              <input id="explore-search-input" type="search" aria-label="Filter archive by title, creator, topic, or format" placeholder="Search titles, researchers, films, podcasts or topics" class="w-full bg-transparent border-0 px-3.5 py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0 focus:outline-none">
+              <button type="submit" aria-label="Filter archive" class="inline-flex items-center justify-center px-5 bg-primary text-on-primary hover:bg-highlight-red transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ivory">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Format Quick Filter Strip -->
+          <div id="format-filter-strip" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Filter by format">
+            <!-- Dynamically populated by PSYKAI_CATALOG -->
+          </div>
+        </div>
+      </section>
+
+      <!-- RAIL BROWSING MODE (Netflix / JioHotstar / Spotify-inspired editorial rails) -->
+      <div id="rails-mode-container">
+
+        <!-- SECTION 1: FEATURED RESOURCES SPOTLIGHT -->
+        <section class="w-full border-b border-outline bg-surface py-10 lg:py-12">
+          <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin">
+            <div class="flex items-center justify-between gap-4 mb-6">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">FEATURED RESOURCES</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="spotlight-prev" type="button" aria-label="Previous featured resource" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+                </button>
+                <button id="spotlight-next" type="button" aria-label="Next featured resource" class="inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="featured-spotlight" class="min-h-80">
+              <!-- Dynamically populated by PSYKAI_CATALOG -->
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2..7: HORIZONTALLY SCROLLABLE RESOURCE RAILS -->
+        <div id="rails-root">
+          <!-- Dynamically populated rails:
+               - Trending psychology content
+               - Popular books
+               - Psychological movies and series
+               - Recommended research papers
+               - Popular podcasts
+               - Recently added resources
+          -->
+        </div>
+
+        <!-- SECTION 8: BROWSE BY TOPIC (Horizontal Rail) -->
+        <section id="browse-topics" class="w-full border-b border-outline bg-surface py-12">
+          <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+            <div class="flex items-baseline justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center gap-3">
+                  <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">DISCIPLINES</span>
+                </div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Browse by topic</h2>
+              </div>
+              <div class="flex items-center gap-3">
+                <button type="button" data-rail-scroll="topics-rail" data-dir="-1" aria-label="Scroll topics left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+                </button>
+                <button type="button" data-rail-scroll="topics-rail" data-dir="1" aria-label="Scroll topics right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+                <button id="view-all-topics-btn" type="button" class="inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">View all</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="topics-rail" class="flex gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2">
+              <!-- Dynamically populated by PSYKAI_CATALOG -->
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 9: BROWSE BY FORMAT -->
+        <section id="browse-formats" class="w-full border-b border-outline bg-surface-container-low py-12">
+          <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center gap-3">
+                  <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">MEDIUMS</span>
+                </div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Browse by format</h2>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Select any medium to open the filtered discovery grid.
+              </p>
+            </div>
+
+            <div id="formats-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+              <!-- Dynamically populated by PSYKAI_CATALOG -->
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- FILTERED GRID VIEW (Triggered by View All, Topic click, Format click, or Search) -->
+      <section id="filtered-grid-view" hidden class="w-full py-12 bg-surface border-b border-outline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline pb-6">
+            <div class="flex flex-col gap-2">
+              <button id="back-to-rails-btn" type="button" class="inline-flex items-center gap-2 self-start text-on-surface-variant hover:text-on-surface transition-colors mb-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Back to discovery rails</span>
+              </button>
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span id="filtered-eyebrow" data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">FILTERED ARCHIVE</span>
+              </div>
+              <h2 id="filtered-title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface">All Resources</h2>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <span id="filtered-count" data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">0 RESOURCES</span>
+              <button id="clear-filters-btn" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Reset filters</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="filtered-grid-root" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Dynamically populated filtered grid -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer id="library" class="w-full bg-surface py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border-b border-outline pb-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+            <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">Decode. Discover. Evolve.</p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6 lg:gap-8">
+            <a href="../landing-page/PsykaiLandingPage.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">About</span>
+            </a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">Explore</span>
+            </a>
+            <a href="#browse-formats" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">Resources</span>
+            </a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">Contact</span>
+            </a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">Privacy</span>
+            </a>
+            <a href="#top" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface transition-colors">
+              <span data-design-text-token="body-sm">Terms</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            © 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.
+          </p>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PSYCHOLOGY &amp; BEHAVIOURAL ARCHIVE</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="42f839d008fc68c9===../../images/pick_influence.jpg|||d16feb51ea09f10c===../../images/pick_research.jpg|||aad4d68bdf0e867d===../../images/pick_gone_girl.jpg|||cc2c9cf339ef1ce9===../../images/pick_hidden_brain.jpg|||3cb2e742e2026afd===../../images/rail_book_2.jpg|||23e262a69c7c256d===../../images/topic_biases.jpg|||1b4db449907a5d56===../../images/topic_body_language.jpg|||7df5f0db586355a7===../../images/rail_movie_2.jpg|||00615f2a0b733690===../../images/rail_anime_1.jpg|||d1dfc10b0211679d===../../images/rail_featured_1.jpg|||d47be3cb2fa6c407===../../images/rail_research_2.jpg|||b8c35f7d54d3fcb0===../../images/topic_social_psych.jpg|||d1a7eccdeda45df2===../../images/topic_manipulation.jpg|||1f602f3af1578add===../../images/rail_podcast_2.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||b7eaf38039324b86===../../images/topic_dark_psych.jpg|||b7eaf38039324b86===../../images/topic_dark_psych.jpg|||d1a7eccdeda45df2===../../images/topic_manipulation.jpg|||c1b99b3d7cd7e53a===../../images/topic_attraction.jpg|||1b4db449907a5d56===../../images/topic_body_language.jpg|||23e262a69c7c256d===../../images/topic_biases.jpg|||4a757a94bd66f2e3===../../images/topic_criminal.jpg|||89f1d95398c729e5===../../images/topic_eq.jpg|||fefbebf7429884cb===../../images/topic_personality.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||17432d3c6924209d===../../images/topic_relationships.jpg|||b8c35f7d54d3fcb0===../../images/topic_social_psych.jpg|||3e01e8f5446dafe8===../../images/topic_dreams.jpg">
+    (function () {
+      // Mobile navigation drawer
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = !mobileDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          } else {
+            mobileDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Dynamic Catalog State (replaceable via window.PSYKAI_CATALOG.setData)
+      var state = {
+        spotlightIndex: 0,
+        activeFormat: 'all',
+        activeTopic: null,
+        activeRail: null,
+        searchQuery: '',
+        bookmarks: {},
+        resources: [
+          {
+            id: 'res-1',
+            title: 'Influence: The Psychology of Persuasion',
+            creator: 'Robert Cialdini',
+            category: 'BOOK',
+            format: 'books',
+            topic: 'Manipulation & Influence',
+            description: 'The foundational behavioural examination of reciprocity, scarcity, authority, and social proof.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrDUYmxQiScAVUbB_JQJ9PJIPjGTYCDmYMhOw_GrMEAzPOHYA6iUdl67lv0Xv4Ns3yj4_OulHKv-n1D_wrdrOjNipMtcpITOrVGpPV27ynhNkPC1xv7qU5fi2wlPRbkepRgZu14hc5sE6L4k-V_Sg9bXCqo0Z5rUQoIngZaTyWxutjzXp8P_sMj_1iuI8EE8Lm5WjwjILe7dYKdOpHi4gybW5e-hT95MnqJ69K7tCpNAGOkwQC8RBi15',
+            rails: ['featured', 'trending', 'books'],
+            icon: 'menu_book'
+          },
+          {
+            id: 'res-2',
+            title: 'Behavioral Study of Obedience',
+            creator: 'Stanley Milgram · 1963',
+            category: 'RESEARCH',
+            format: 'research',
+            topic: 'Social Psychology',
+            description: 'Landmark Yale experimental paper measuring compliance under perceived institutional authority.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrB6LuJ26fQO0Gvxc1ggEQ3DyPiygpld7qh1X79wBDG4EH0-lvVuOUksnv90Jv9JkuKA0aWLRAcBsimfSXPnc93FfmK3W-D3BxYLevf91NKLy1PJvwjy0CSyF_WGkkt04xkIIDe62dMEE_-ZpJEuP4k0GK9YsBCHWSEgrvang4ckFvtyYGVGcRPXvFykjUcNvfWsbZmmb4u_TLbP0iiuwh9B0YDRSYUN-YWBRLaBqK6a9pqlLlRi',
+            rails: ['featured', 'trending', 'research'],
+            icon: 'science'
+          },
+          {
+            id: 'res-3',
+            title: 'Gone Girl',
+            creator: 'David Fincher',
+            category: 'FILM',
+            format: 'movies',
+            topic: 'Dark Psychology',
+            description: 'A razor-sharp psychological thriller dissecting curated persona, media manipulation, and domestic deception.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrDjKVeBk2cJE06eMpFVUZcj_ylCMmYcGJKIAjeLcxQgmj_Ux_h_4C-qRfGpxDr7bgMOMadM6YLS-Ow84Wh_j8uFSb658rYtOIOoyQKGX020wcsjpABBGtddzxUtTDl2Ym4LeS3EVlXhFrkQebNcPA0jTv_0CaHiaeZyZ9IFCBsECUUSR2U9_uC0F-2si70D1WOR4F7s_4RJtP52bp6g67pEgdd5EtWUqpCKFS9wH3_lHeLVb9uexOE',
+            rails: ['featured', 'trending', 'movies'],
+            icon: 'movie'
+          },
+          {
+            id: 'res-4',
+            title: 'Hidden Brain',
+            creator: 'Shankar Vedantam',
+            category: 'PODCAST',
+            format: 'podcasts',
+            topic: 'Cognitive Biases',
+            description: 'Investigative audio storytelling revealing the unconscious patterns driving human choices and relationships.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrA1mVFmqNPrpBxV3ECjlJV6ecPBpANv8X7Th0CoBGy1vfjhTTTJueYOyIWnGFSMUgVkc4gb9dG7GaZAacidv-mRCXQ9lcwkf5T3ljIwc973wKIwj0AreDeWCDghWweB1f5WCzMVOxl8sd87S1rLfL_OyROrwf4qupYTmLv1n3GhoYULAuMYZChEqYaNKAEQa07nvTaiL6bhOBjpvuvGO3K0NfQAcqaxuapZK_BigZ3ceiLYS7mgztjHiRdx',
+            rails: ['trending', 'podcasts'],
+            icon: 'podcasts'
+          },
+          {
+            id: 'res-5',
+            title: 'The Laws of Human Nature',
+            creator: 'Robert Greene',
+            category: 'BOOK',
+            format: 'books',
+            topic: 'Dark Psychology',
+            description: 'A sweeping study of covert motives, envy, self-sabotage, and reading subtle behavioural cues.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrB_B65UfmGE7-i0EAH6ss3UsUrH9ONabEGNBURwNwhR7_6nTAqK0CDk85aEjNpONDdM-aVfcuveXAgpLJIVRwbaVQ6Q2fNvUiOYE6ft7DWoDXEWZtHx1WYR6pfj6R_VeNSjbhbVMSbNMQbE3U6VsBF2soJUk7k3QHQbWMa9CAcCsHbRRdV6Rv_7XXnurY4t5jh2NJ7D9n20M_EFYPgtO-zCLNQZCP8FPkBdC5BvytQTMnxaF_U',
+            rails: ['books', 'recent'],
+            icon: 'menu_book'
+          },
+          {
+            id: 'res-6',
+            title: 'Thinking, Fast and Slow',
+            creator: 'Daniel Kahneman',
+            category: 'BOOK',
+            format: 'books',
+            topic: 'Cognitive Biases',
+            description: 'Nobel-winning synthesis of System 1 intuition, System 2 deliberation, and cognitive heuristics.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbTUYAtxVdRqH7650m7tpi3kJaydTzW8cPqDvMc1whs1G9EhZftx9eKLy-TSfzDKeyhcmEyHfkGyWnCi4GFfCXhzaZ5LC-Q7DtuuNva6iC09bq3c6NcSqD41WtqJ1l9n-jD4XJa_dVp0vZa5r1n3Urpzbn52jJL99LhwSc9IzuA7wrX19ahBCkvLH4stytQgsQ4LtWn246y-HsDT2CoU20zRFH9jf_xxke4kbny7vVHmNrRYw',
+            rails: ['books', 'trending'],
+            icon: 'menu_book'
+          },
+          {
+            id: 'res-7',
+            title: 'What Every BODY is Saying',
+            creator: 'Joe Navarro',
+            category: 'BOOK',
+            format: 'books',
+            topic: 'Body Language',
+            description: 'Former FBI counterintelligence profiler breaks down non-verbal pacifying behaviours and micro-gestures.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNPCSX1wxhGIaC3h74YC77VvQ2q6PsTjWTcVBYN3H_61qCbPVqWIOTtSPEd0F1n5FZhig06NDA5vO1oyVuwX61Oj3ErLSD-hBgWP0WxJts2Uid_bf4eJDgPeALPF0-E_rOf6I_ezxMQf8zdm9Ck_sqRSJFuSIOi2k5AGWvfmt-SrGXoKbJgnJcH2_EXxTx8bt8bOar_B7WngCCN59Y3syr_wCK4kFu26oeuNClFFMvyy4KY2lWe5INHYoICg',
+            rails: ['books', 'recent'],
+            icon: 'menu_book'
+          },
+          {
+            id: 'res-8',
+            title: 'Mindhunter',
+            creator: 'Joe Penhall & David Fincher',
+            category: 'SERIES',
+            format: 'movies',
+            topic: 'Criminal Psychology',
+            description: 'Inside the FBI Behavioral Science Unit as agents pioneer forensic profiling through killer interviews.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrDHFdqZJHacsdq8xFsp4ZvJkMsVTUs2_J2OM5Re96b_7iG4wRZYF2Ss3auoMZD_cOBT6UUuffd9oH6PId926MLRTVcKdaJZNYsueRCPCREZrhPFx2yw_rNOGpfmXue623h5unizo_pQwjdzqMwQQksvjEoGUrBS6up6mfN44RPFXPEoMnR2YFPOWA9F-26He1lCsVkvPMEptS0OIvLjJxi2e2_SJZfslLHqx7QqwxKi3dncnPA',
+            rails: ['featured', 'movies', 'trending'],
+            icon: 'movie'
+          },
+          {
+            id: 'res-9',
+            title: 'Monster',
+            creator: 'Naoki Urasawa',
+            category: 'ANIME',
+            format: 'anime',
+            topic: 'Criminal Psychology',
+            description: 'A moral and psychological cat-and-mouse thriller examining nihilism, trauma, and charismatic manipulation.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsfsyIASIrj13a-ycyKCMPEGOhMTHI25qLfvlb5UQ90F50PNlfO8PHVlLixD8lbA0zTMjqIyAWINyOXxVUCRmZjQr25P2UN_x3rKMKFyTjHr9yuPIbgsFYE6rVzIPQeNPJnDjj5f3Ee1yzVaPl55dkeaBz47nAJuzexeEy5qPN1TfpZA1GJivG28JtJ2pYDNnmLk00AYn4spCsQK85pTb23T_4rtymL6XV0ddokKe8_RfsqH8',
+            rails: ['movies', 'recent'],
+            icon: 'theaters'
+          },
+          {
+            id: 'res-10',
+            title: 'Black Swan',
+            creator: 'Darren Aronofsky',
+            category: 'FILM',
+            format: 'movies',
+            topic: 'Personality Psychology',
+            description: 'Obsessive perfectionism, dissociation, and the fracturing of identity under extreme artistic pressure.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-q9BGkmjp6WoSGQXWi-LZ0ULHD_YF_w5ODXFN4Vd28nxRrfwpnF-L0hf075REn0NGN3dCz7x5bS2Jsr_KqsQOhPPSYI9D_0MAO_FrdIf4AMOveq_Y6ybUfg38QDAeA4pwYBX_LgylSTAYwaExyzhi-wZP0cJUZ6MAhOk2c9fRb_8oh1dBOlxXG7eh3EgybhLwrRa9xhBhsu_XkotiHspaXjZgqLJ47DwkxHfF_FkMtwOepwjEU3CN',
+            rails: ['movies'],
+            icon: 'movie'
+          },
+          {
+            id: 'res-11',
+            title: 'Prospect Theory: Decision Under Risk',
+            creator: 'Kahneman & Tversky · 1979',
+            category: 'RESEARCH',
+            format: 'research',
+            topic: 'Cognitive Biases',
+            description: 'Foundational Econometrica paper proving loss aversion outweighs equivalent gains in human judgment.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrBsPCfudiyXJWj6NO6MyxXSYN8HMN-LNJeLkDZBhD00oyE9PVZchJnl2-2KTG6GCJEb15w7W2oz2bs5YbdtaJx9jvPr9HhS_wMRtv0jsSjSk6Rck5Cvywt87A8UfRGv1O6t2SISuo4NIKKbQX2PCscy5o34zrQD8b2bJkXbj5FJet9gjNbLTVDg1XQmINtj9LU-EYn9Uf-CzI95w5ElTVmYI8wvC9ImIpcFnjwk2kCCdXQ2fIk0Oe9hOA',
+            rails: ['research', 'recent'],
+            icon: 'science'
+          },
+          {
+            id: 'res-12',
+            title: 'Cognitive Consequences of Forced Compliance',
+            creator: 'Festinger & Carlsmith · 1959',
+            category: 'RESEARCH',
+            format: 'research',
+            topic: 'Social Psychology',
+            description: 'Classic empirical demonstration of cognitive dissonance when behaviour conflicts with private belief.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrCBVQ2Ki8l9J8g7MijK6JoIN8GV0732qtjuJGMmZN_LpGL2SjWtTq18zJEXwg595-UhglFYHml8PumN8CEUOlxrHNq7Jkpu0lAcV1TCFjbhCdbK8-EjvS4g4v2zMqPV30jxnz-nsEN1wwq9vJxgrx2cYxtbaHZOk6GbtSmmun-RZkHoJeMIf1VFjW9iW_q2FGukvxAALtr7opNEJfaIPfppTstls9iVTFSpF9Zrli1qXKiYnG3AUKoRGUHSWw',
+            rails: ['research'],
+            icon: 'science'
+          },
+          {
+            id: 'res-13',
+            title: 'Nonverbal Leakage and Clues to Deception',
+            creator: 'Paul Ekman & Wallace Friesen · 1969',
+            category: 'RESEARCH',
+            format: 'research',
+            topic: 'Body Language',
+            description: 'Seminal study on micro-expressions and how concealed emotions leak through facial channels.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrDAPSa6RQDclRXpkyL_B-8nbLBRkbDqvWFD308fAzrTFa3d318EUOhptOmNdNn7vXZhjJAPfu1sZvsgJmOpR7F9MQJRZNYwoxAm23Lk8vU8PWSAMYvhknD7EAT4lG_VV3gW8Im5YVRZLydJAHWJ3Ds2-bBz7XK0vUad-9Y-vgIRDyDRpJcledhwJNdP1uFFIo8lAPJl8D7KTN7UvcgcMa2parJstjx38w5kOSbrKeOY4JojSP_UmtQQ8wNM',
+            rails: ['research', 'trending'],
+            icon: 'science'
+          },
+          {
+            id: 'res-14',
+            title: 'Where Should We Begin?',
+            creator: 'Esther Perel',
+            category: 'PODCAST',
+            format: 'podcasts',
+            topic: 'Relationships',
+            description: 'Unscripted clinical sessions exploring desire, betrayal, attachment, and unspoken relational contracts.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrDs2nxotQoncYQO2bLf5fIS3Y50ovA9KbW0P8NBsFunnxiZ4uustQiGorZhMrepdjTKJJAKNzJCP2WzYarv623FbSWLXK0QPeIt9vTWbr_U1nKVq_kF29w4me0F544QnMnAU74hhA8rd7eJkSveEmTNQKcBZuK-x7J3s2i2r3M0qd64Qjs21lZ1qipSr01d0sIwA1M2zZJCZah0g8EsaYFRWe4Sqjuo-xK8Bb0oa16h-ENAxgLfS8dd',
+            rails: ['podcasts', 'trending'],
+            icon: 'podcasts'
+          },
+          {
+            id: 'res-15',
+            title: 'Huberman Lab: Neural Circuits of Focus',
+            creator: 'Andrew Huberman',
+            category: 'PODCAST',
+            format: 'podcasts',
+            topic: 'Neuroscience',
+            description: 'Translating peer-reviewed neurobiology into how dopamine, stress, and attention shape behaviour.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw',
+            rails: ['podcasts', 'recent'],
+            icon: 'podcasts'
+          },
+          {
+            id: 'res-16',
+            title: 'The Psychology of Moral Disengagement',
+            creator: 'Albert Bandura',
+            category: 'ARTICLE',
+            format: 'articles',
+            topic: 'Dark Psychology',
+            description: 'How ordinary individuals selectively suspend internal moral standards to rationalize harm.',
+            image: 'https://lh3.googleusercontent.com/aida/ALJJyrASpXwUuO-I5kJFnwJJ_PbZQPLowhhGAfgyWvAUNvboileEnfq_OudKlJ4Ht9tGwjgaNZAzVV8JPxucclGwU2WnWdw8RBXXozk6EOoKbr0tASEI3tbnI9mggHyfMwwtItZP6pD-GdSJ0EstHe30vk3HWum18q1BP7Xkyv3gtBsh3YfZ3PxuOY-Fw89tgwKF58LNhV1Yxch-XInXgcxq3j7S9QwZLK9fZd5Tzsa4o2oRa_JXFFWkrgAeD0U',
+            rails: ['recent'],
+            icon: 'article'
+          }
+        ],
+        rails: [
+          { id: 'trending', eyebrow: 'HIGH VELOCITY', title: 'Trending psychology content' },
+          { id: 'books', eyebrow: 'ESSENTIAL READING', title: 'Popular books' },
+          { id: 'movies', eyebrow: 'CINEMA & SERIES', title: 'Psychological movies and series' },
+          { id: 'research', eyebrow: 'PEER-REVIEWED ARCHIVE', title: 'Recommended research papers' },
+          { id: 'podcasts', eyebrow: 'AUDIO SESSIONS', title: 'Popular podcasts' },
+          { id: 'recent', eyebrow: 'NEWLY INDEXED', title: 'Recently added resources' }
+        ],
+        topics: [
+          { id: 'dark-psych', code: '01 / SHADOW', title: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrASpXwUuO-I5kJFnwJJ_PbZQPLowhhGAfgyWvAUNvboileEnfq_OudKlJ4Ht9tGwjgaNZAzVV8JPxucclGwU2WnWdw8RBXXozk6EOoKbr0tASEI3tbnI9mggHyfMwwtItZP6pD-GdSJ0EstHe30vk3HWum18q1BP7Xkyv3gtBsh3YfZ3PxuOY-Fw89tgwKF58LNhV1Yxch-XInXgcxq3j7S9QwZLK9fZd5Tzsa4o2oRa_JXFFWkrgAeD0U' },
+          { id: 'manipulation', code: '02 / LEVERAGE', title: 'Manipulation & Influence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDAPSa6RQDclRXpkyL_B-8nbLBRkbDqvWFD308fAzrTFa3d318EUOhptOmNdNn7vXZhjJAPfu1sZvsgJmOpR7F9MQJRZNYwoxAm23Lk8vU8PWSAMYvhknD7EAT4lG_VV3gW8Im5YVRZLydJAHWJ3Ds2-bBz7XK0vUad-9Y-vgIRDyDRpJcledhwJNdP1uFFIo8lAPJl8D7KTN7UvcgcMa2parJstjx38w5kOSbrKeOY4JojSP_UmtQQ8wNM' },
+          { id: 'attraction', code: '03 / DESIRE', title: 'Attraction & Seduction', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC0hsGW1wjUn1G1UB1ZeV3KUXjKZ4NKsk50dNo1Lv3k9dBD8S6n0yAn3uREn1v_iBpVIxjvP7Ts8chw6SP_qZyQJbZeEB0ry7MyqS3pZVmwnZC8ORWOE77eujP3Ts2J7C9SB8vEVe7klo5pEGVFcVq0j64db4ONUN6SSIaGGADwpIMXrnR4qeGEQXD6VwkTiR4uREl1IluLUwQwWqU0OurlwliGB9qGkzrOOP4Cy4TinHf2CSZzzuV7_w' },
+          { id: 'body-language', code: '04 / KINESICS', title: 'Body Language', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNPCSX1wxhGIaC3h74YC77VvQ2q6PsTjWTcVBYN3H_61qCbPVqWIOTtSPEd0F1n5FZhig06NDA5vO1oyVuwX61Oj3ErLSD-hBgWP0WxJts2Uid_bf4eJDgPeALPF0-E_rOf6I_ezxMQf8zdm9Ck_sqRSJFuSIOi2k5AGWvfmt-SrGXoKbJgnJcH2_EXxTx8bt8bOar_B7WngCCN59Y3syr_wCK4kFu26oeuNClFFMvyy4KY2lWe5INHYoICg' },
+          { id: 'biases', code: '05 / HEURISTICS', title: 'Cognitive Biases', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbTUYAtxVdRqH7650m7tpi3kJaydTzW8cPqDvMc1whs1G9EhZftx9eKLy-TSfzDKeyhcmEyHfkGyWnCi4GFfCXhzaZ5LC-Q7DtuuNva6iC09bq3c6NcSqD41WtqJ1l9n-jD4XJa_dVp0vZa5r1n3Urpzbn52jJL99LhwSc9IzuA7wrX19ahBCkvLH4stytQgsQ4LtWn246y-HsDT2CoU20zRFH9jf_xxke4kbny7vVHmNrRYw' },
+          { id: 'criminal', code: '06 / FORENSIC', title: 'Criminal Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAUn3MVOkMzNcjd7kvIUmefZVJ9mJbO3SR-EKttzUqJkmAQ4nvuBpLSeEui4EmHVJr7AdRzQZ_M0a_DfU1Rp2wuBxFMSvR8326e-AZQd4pGJGapF7jH7NtyHKbF5rdFWefQsP5oNmeRMYgWa5NDPW_jKLmz5CUZx-b_UJy-0iYhodoGyoYHuJdzyxGTjL2Gi-z8_PWv5ML7rIlnTuKCT0I1eJcmf6HmIguMZom08JrsIe_jtsIHz17H' },
+          { id: 'eq', code: '07 / AFFECT', title: 'Emotional Intelligence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD5KLqtWdM2un_p9rQVC8aZxHf4GfD8QFXPyyiDCOLn5LMQ2jqKWnFyNp6NIibOVRjKdqQI0HWoL_1lBaJYfRtJFxyvf83JqyfdliN1l2PlEQDO-KI4i-lLQsh4X5F92TPtRTExwRCLdC28l83YUPzU0WU7DyxnoTThMigw_fieCmehNQX4QZvRr8GGQX1JBHJvw7RBWe-03ftFBI7lIGdUk3-RJKBppONFu7Ui8yyiZLI' },
+          { id: 'personality', code: '08 / TRAITS', title: 'Personality Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAMbGYn6ftIcZIe3F0aiXpNWfvwic80zwNTTS9vOE0FbHjeQ_DlVvwgoar6JWPwU5B_mkiZZbpCWjJfzxmz88ieP9KguCn_rxbItyYqEOo7EvO2yDk8sSgza2_QRBR7nyU4_H_ZFnp4YLO7oYv6DuVNb2uUyTrRj5Ie2wE7Wb-34xq2rvaGvhFFtD7oksSnG12LhGq4Vxpk2eOKJjWeFyR9RJEeYCix87l_MxdTDOjp6lOCWYBLB6312hYY' },
+          { id: 'neuroscience', code: '09 / NEURAL', title: 'Neuroscience', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw' },
+          { id: 'relationships', code: '10 / ATTACHMENT', title: 'Relationships', image: 'https://lh3.googleusercontent.com/aida/ALJJyrASLk-TjnsRuiqubuFQOayrVCDa_T_v6iYGrKnbZ0Pbatpm8kepIU4O9_3_qTnKSEEajbsOU5uweOmpQp8egqTKgePrqES3SHiBC7W9FTrG_Y8YZjIHo_J1zz3wb0gk6czw0zvAK5Qjvrhbxz3q6uAU42T4RirlSw83TAJgcdy13knj4h5P2MWttKZaYaCx_h0Zpv32QwTcuh9PCJTleb9kujjdTLjRj41mIF2aPgDwBtic2Y66PvV-NeImxg' },
+          { id: 'social', code: '11 / CONFORMITY', title: 'Social Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCBVQ2Ki8l9J8g7MijK6JoIN8GV0732qtjuJGMmZN_LpGL2SjWtTq18zJEXwg595-UhglFYHml8PumN8CEUOlxrHNq7Jkpu0lAcV1TCFjbhCdbK8-EjvS4g4v2zMqPV30jxnz-nsEN1wwq9vJxgrx2cYxtbaHZOk6GbtSmmun-RZkHoJeMIf1VFjW9iW_q2FGukvxAALtr7opNEJfaIPfppTstls9iVTFSpF9Zrli1qXKiYnG3AUKoRGUHSWw' },
+          { id: 'dreams', code: '12 / SUBCONSCIOUS', title: 'Dreams & the Subconscious', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA2m9VRuOx6VnfvX0A1imQ6A3adgJLbgD9YF87gf_cobeOwIoz69ojbchYT_CAjbsspYTdVppbm2fEewOzMs6dj33R38p0Yru65GiNWRDbGkaT8NNrekqRkD2zzVd8ZbBkebNTE8itJCoeIGbudG5AcN_4C9zGQzJ2w6zmKZ17j9tN15Pb4cbrw_PB2ltIMM4CAVIDRr8KtyqyNDHiGZDADblsiTIiCKgHWmTTr0MdV0OE0S-o' }
+        ],
+        formats: [
+          { id: 'books', label: 'Books', icon: 'menu_book', descriptor: 'CURATED VOLUMES' },
+          { id: 'research', label: 'Research Papers', icon: 'science', descriptor: 'PEER-REVIEWED' },
+          { id: 'articles', label: 'Articles', icon: 'article', descriptor: 'EDITORIAL ESSAYS' },
+          { id: 'videos', label: 'Videos', icon: 'play_circle', descriptor: 'LECTURES & TALKS' },
+          { id: 'podcasts', label: 'Podcasts', icon: 'podcasts', descriptor: 'AUDIO SERIES' },
+          { id: 'movies', label: 'Movies', icon: 'movie', descriptor: 'PSYCHOLOGICAL CINEMA' },
+          { id: 'anime', label: 'Anime', icon: 'theaters', descriptor: 'MIND & THRILLER' },
+          { id: 'experts', label: 'Experts', icon: 'person_search', descriptor: 'RESEARCHERS' }
+        ]
+      };
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function createResourceCardHtml(item, extraClass) {
+        var isSaved = !!state.bookmarks[item.id];
+        var iconName = isSaved ? 'bookmark' : 'bookmark_border';
+        var fillStyle = isSaved ? "font-variation-settings: 'FILL' 1;" : '';
+        var btnColor = isSaved ? 'text-highlight-red border-highlight-red' : 'text-on-surface border-outline';
+        return (
+          '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors duration-state-change ease-state-change hover:border-primary ' + (extraClass || '') + '">' +
+            '<div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-container-low">' +
+              '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+            '</div>' +
+            '<div class="p-5 flex flex-col flex-1 justify-between gap-3">' +
+              '<header class="flex flex-col gap-2">' +
+                '<div class="flex items-center justify-between gap-2">' +
+                  '<div class="flex items-center gap-2">' +
+                    '<span class="w-3 h-px bg-highlight-red inline-block"></span>' +
+                    '<span class="material-symbols-outlined text-on-surface-variant text-body-sm" aria-hidden="true">' + escapeHtml(item.icon || 'article') + '</span>' +
+                    '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + escapeHtml(item.category) + '</span>' +
+                  '</div>' +
+                  '<button type="button" data-bookmark-id="' + escapeHtml(item.id) + '" aria-pressed="' + String(isSaved) + '" aria-label="Bookmark ' + escapeHtml(item.title) + '" class="bookmark-btn inline-flex items-center justify-center w-8 h-8 rounded-sm bg-surface border ' + btnColor + ' hover:border-highlight-red hover:text-highlight-red transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">' +
+                    '<span class="material-symbols-outlined text-title-md" style="' + fillStyle + '">' + iconName + '</span>' +
+                  '</button>' +
+                '</div>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + escapeHtml(item.title) + '</h3>' +
+              '</header>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">' + escapeHtml(item.creator) + '</p>' +
+            '</div>' +
+          '</article>'
+        );
+      }
+
+      function renderFormatFilterStrip() {
+        var strip = document.getElementById('format-filter-strip');
+        if (!strip) return;
+        var pills = [{ id: 'all', label: 'All Resources' }].concat(state.formats.map(function (f) { return { id: f.id, label: f.label }; }));
+        strip.innerHTML = pills.map(function (p) {
+          var active = state.activeFormat === p.id && !state.activeTopic && !state.activeRail;
+          var cls = active
+            ? 'bg-primary text-on-primary border-primary'
+            : 'bg-surface text-on-surface-variant border-outline hover:text-on-surface hover:border-highlight-red';
+          return (
+            '<button type="button" role="tab" aria-selected="' + String(active) + '" data-filter-format="' + escapeHtml(p.id) + '" class="shrink-0 px-4 py-2 rounded-sm border transition-colors duration-state-change ' + cls + '">' +
+              '<span data-design-text-token="label-lg" class="font-body text-label-lg">' + escapeHtml(p.label) + '</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderFeaturedSpotlight() {
+        var root = document.getElementById('featured-spotlight');
+        if (!root) return;
+        var featured = state.resources.filter(function (r) { return r.rails.indexOf('featured') !== -1; });
+        if (!featured.length) featured = state.resources.slice(0, 1);
+        var item = featured[state.spotlightIndex % featured.length];
+        if (!item) return;
+
+        root.innerHTML =
+          '<article class="grid grid-cols-1 lg:grid-cols-12 bg-surface-container-low border border-outline rounded-sm overflow-hidden">' +
+            '<div class="lg:col-span-7 relative min-h-72 lg:min-h-96 overflow-hidden bg-surface-container">' +
+              '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" class="w-full h-full object-cover" />' +
+              '<div class="absolute inset-0 bg-gradient-to-r from-transparent via-surface-container-low/40 to-surface-container-low pointer-events-none hidden lg:block"></div>' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent pointer-events-none lg:hidden"></div>' +
+            '</div>' +
+            '<div class="lg:col-span-5 p-6 lg:p-10 flex flex-col justify-between gap-6">' +
+              '<div class="flex flex-col gap-3">' +
+                '<div class="flex items-center gap-2">' +
+                  '<span class="w-4 h-px bg-highlight-red inline-block"></span>' +
+                  '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + escapeHtml(item.category) + ' · ' + escapeHtml(item.topic.toUpperCase()) + '</span>' +
+                '</div>' +
+                '<h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">' + escapeHtml(item.title) + '</h1>' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">' + escapeHtml(item.description) + '</p>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">' +
+                '<span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">' + escapeHtml(item.creator) + '</span>' +
+                '<div class="flex items-center gap-3">' +
+                  '<button type="button" data-bookmark-id="' + escapeHtml(item.id) + '" aria-pressed="' + String(!!state.bookmarks[item.id]) + '" aria-label="Bookmark ' + escapeHtml(item.title) + '" class="bookmark-btn inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface border border-outline text-on-surface hover:border-highlight-red hover:text-highlight-red transition-colors">' +
+                    '<span class="material-symbols-outlined text-title-md">' + (state.bookmarks[item.id] ? 'bookmark' : 'bookmark_border') + '</span>' +
+                  '</button>' +
+                  '<button type="button" data-view-all-rail="featured" class="inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-sm hover:bg-highlight-red transition-colors">' +
+                    '<span data-design-text-token="label-lg" class="font-body text-label-lg">Explore featured</span>' +
+                    '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</article>';
+      }
+
+      function renderRails() {
+        var root = document.getElementById('rails-root');
+        if (!root) return;
+        root.innerHTML = state.rails.map(function (rail, idx) {
+          var items = state.resources.filter(function (r) { return r.rails.indexOf(rail.id) !== -1; });
+          if (!items.length) return '';
+          var bgClass = idx % 2 === 0 ? 'bg-surface-container-low' : 'bg-surface';
+          var railContainerId = 'rail-scroll-' + rail.id;
+          return (
+            '<section class="w-full border-b border-outline ' + bgClass + ' py-10 lg:py-12">' +
+              '<div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-6">' +
+                '<div class="flex items-baseline justify-between gap-4">' +
+                  '<div class="flex flex-col gap-2">' +
+                    '<div class="flex items-center gap-3">' +
+                      '<span class="w-4 h-px bg-highlight-red inline-block"></span>' +
+                      '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">' + escapeHtml(rail.eyebrow) + '</span>' +
+                    '</div>' +
+                    '<h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">' + escapeHtml(rail.title) + '</h2>' +
+                  '</div>' +
+                  '<div class="flex items-center gap-3">' +
+                    '<button type="button" data-rail-scroll="' + railContainerId + '" data-dir="-1" aria-label="Scroll ' + escapeHtml(rail.title) + ' left" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">' +
+                      '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>' +
+                    '</button>' +
+                    '<button type="button" data-rail-scroll="' + railContainerId + '" data-dir="1" aria-label="Scroll ' + escapeHtml(rail.title) + ' right" class="hidden sm:inline-flex items-center justify-center w-8 h-8 rounded-sm border border-outline bg-surface-container text-on-surface hover:border-highlight-red transition-colors">' +
+                      '<span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>' +
+                    '</button>' +
+                    '<button type="button" data-view-all-rail="' + escapeHtml(rail.id) + '" class="inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5 transition-colors">' +
+                      '<span data-design-text-token="label-lg" class="font-body text-label-lg">View all</span>' +
+                      '<span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>' +
+                    '</button>' +
+                  '</div>' +
+                '</div>' +
+                '<div id="' + railContainerId + '" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 items-stretch">' +
+                  items.map(function (item) {
+                    return createResourceCardHtml(item, 'w-72 sm:w-80 shrink-0');
+                  }).join('') +
+                '</div>' +
+              '</div>' +
+            '</section>'
+          );
+        }).join('');
+      }
+
+      function renderTopicsRail() {
+        var root = document.getElementById('topics-rail');
+        if (!root) return;
+        root.innerHTML = state.topics.map(function (t) {
+          return (
+            '<button type="button" data-filter-topic="' + escapeHtml(t.title) + '" class="group relative flex flex-col justify-end text-left w-64 sm:w-72 min-h-52 shrink-0 p-5 bg-surface-container border border-outline rounded-sm overflow-hidden transition-colors duration-state-change hover:border-highlight-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">' +
+              '<img src="' + escapeHtml(t.image) + '" alt="' + escapeHtml(t.title) + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-low/80 to-transparent transition-opacity duration-state-change group-hover:opacity-60"></div>' +
+              '<header class="relative z-10 flex flex-col gap-1">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + escapeHtml(t.code) + '</span>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">' + escapeHtml(t.title) + '</h3>' +
+              '</header>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderFormatsGrid() {
+        var root = document.getElementById('formats-grid');
+        if (!root) return;
+        root.innerHTML = state.formats.map(function (f) {
+          var liveCount = state.resources.filter(function (r) { return r.format === f.id; }).length;
+          var countLabel = liveCount > 0 ? (liveCount + ' INDEXED') : f.descriptor;
+          return (
+            '<button type="button" data-filter-format="' + escapeHtml(f.id) + '" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between text-left p-5 bg-surface border border-outline rounded-sm transition-colors duration-state-change hover:border-highlight-red hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">' +
+              '<div class="flex items-center gap-3.5">' +
+                '<span class="material-symbols-outlined text-highlight-red text-headline-sm" aria-hidden="true">' + escapeHtml(f.icon) + '</span>' +
+                '<div>' +
+                  '<h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">' + escapeHtml(f.label) + '</h3>' +
+                  '<p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + escapeHtml(countLabel) + '</p>' +
+                '</div>' +
+              '</div>' +
+              '<span class="material-symbols-outlined text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">north_east</span>' +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      function renderFilteredGrid() {
+        var railsMode = document.getElementById('rails-mode-container');
+        var gridView = document.getElementById('filtered-grid-view');
+        var gridRoot = document.getElementById('filtered-grid-root');
+        var titleEl = document.getElementById('filtered-title');
+        var eyebrowEl = document.getElementById('filtered-eyebrow');
+        var countEl = document.getElementById('filtered-count');
+        if (!railsMode || !gridView || !gridRoot) return;
+
+        var isFiltered = state.activeFormat !== 'all' || !!state.activeTopic || !!state.activeRail || !!state.searchQuery;
+        if (!isFiltered) {
+          railsMode.removeAttribute('hidden');
+          gridView.setAttribute('hidden', '');
+          return;
+        }
+
+        railsMode.setAttribute('hidden', '');
+        gridView.removeAttribute('hidden');
+
+        var filtered = state.resources.filter(function (r) {
+          if (state.activeRail && r.rails.indexOf(state.activeRail) === -1) return false;
+          if (state.activeFormat !== 'all' && r.format !== state.activeFormat) return false;
+          if (state.activeTopic && r.topic !== state.activeTopic) return false;
+          if (state.searchQuery) {
+            var q = state.searchQuery.toLowerCase();
+            var hay = (r.title + ' ' + r.creator + ' ' + r.topic + ' ' + r.category + ' ' + r.description).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        var heading = 'Filtered Archive';
+        var eyebrow = 'FILTERED COLLECTION';
+        if (state.activeRail) {
+          var railObj = state.rails.filter(function (x) { return x.id === state.activeRail; })[0];
+          if (railObj) {
+            heading = railObj.title;
+            eyebrow = railObj.eyebrow;
+          } else if (state.activeRail === 'featured') {
+            heading = 'Featured Resources';
+            eyebrow = 'EDITORIAL SPOTLIGHT';
+          }
+        } else if (state.activeTopic) {
+          heading = state.activeTopic;
+          eyebrow = 'TOPIC ARCHIVE';
+        } else if (state.activeFormat !== 'all') {
+          var fmtObj = state.formats.filter(function (x) { return x.id === state.activeFormat; })[0];
+          heading = fmtObj ? fmtObj.label : state.activeFormat;
+          eyebrow = 'FORMAT ARCHIVE';
+        } else if (state.searchQuery) {
+          heading = 'Results for “' + state.searchQuery + '”';
+          eyebrow = 'SEARCH ARCHIVE';
+        }
+
+        if (titleEl) titleEl.textContent = heading;
+        if (eyebrowEl) eyebrowEl.textContent = eyebrow;
+        if (countEl) countEl.textContent = filtered.length + (filtered.length === 1 ? ' RESOURCE' : ' RESOURCES');
+
+        if (!filtered.length) {
+          gridRoot.innerHTML =
+            '<div class="col-span-full p-10 bg-surface-container-low border border-outline text-center flex flex-col items-center gap-3">' +
+              '<span class="material-symbols-outlined text-on-surface-variant text-headline-lg" aria-hidden="true">search_off</span>' +
+              '<p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">No matching resources indexed yet</p>' +
+              '<p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Try another format, topic, or reset filters to return to the full discovery rails.</p>' +
+            '</div>';
+          return;
+        }
+
+        gridRoot.innerHTML = filtered.map(function (item) {
+          return createResourceCardHtml(item, 'h-full');
+        }).join('');
+      }
+
+      function renderAll() {
+        renderFormatFilterStrip();
+        renderFeaturedSpotlight();
+        renderRails();
+        renderTopicsRail();
+        renderFormatsGrid();
+        renderFilteredGrid();
+      }
+
+      // Event Delegation
+      document.addEventListener('click', function (e) {
+        var bmBtn = e.target.closest('.bookmark-btn');
+        if (bmBtn) {
+          var id = bmBtn.getAttribute('data-bookmark-id');
+          if (id) {
+            state.bookmarks[id] = !state.bookmarks[id];
+            renderAll();
+          }
+          return;
+        }
+
+        var scrollBtn = e.target.closest('[data-rail-scroll]');
+        if (scrollBtn) {
+          var targetId = scrollBtn.getAttribute('data-rail-scroll');
+          var dir = parseInt(scrollBtn.getAttribute('data-dir') || '1', 10);
+          var container = document.getElementById(targetId);
+          if (container) {
+            container.scrollBy({ left: dir * 640, behavior: 'smooth' });
+          }
+          return;
+        }
+
+        var railBtn = e.target.closest('[data-view-all-rail]');
+        if (railBtn) {
+          state.activeRail = railBtn.getAttribute('data-view-all-rail');
+          state.activeFormat = 'all';
+          state.activeTopic = null;
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+
+        var fmtBtn = e.target.closest('[data-filter-format]');
+        if (fmtBtn) {
+          state.activeFormat = fmtBtn.getAttribute('data-filter-format') || 'all';
+          state.activeRail = null;
+          state.activeTopic = null;
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+
+        var topicBtn = e.target.closest('[data-filter-topic]');
+        if (topicBtn) {
+          state.activeTopic = topicBtn.getAttribute('data-filter-topic');
+          state.activeRail = null;
+          state.activeFormat = 'all';
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+      });
+
+      var prevBtn = document.getElementById('spotlight-prev');
+      var nextBtn = document.getElementById('spotlight-next');
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          state.spotlightIndex = (state.spotlightIndex + 3) % 4;
+          renderFeaturedSpotlight();
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          state.spotlightIndex = (state.spotlightIndex + 1) % 4;
+          renderFeaturedSpotlight();
+        });
+      }
+
+      var backBtn = document.getElementById('back-to-rails-btn');
+      var clearBtn = document.getElementById('clear-filters-btn');
+      function resetFilters() {
+        state.activeFormat = 'all';
+        state.activeTopic = null;
+        state.activeRail = null;
+        state.searchQuery = '';
+        var inp = document.getElementById('explore-search-input');
+        if (inp) inp.value = '';
+        renderAll();
+      }
+      if (backBtn) backBtn.addEventListener('click', resetFilters);
+      if (clearBtn) clearBtn.addEventListener('click', resetFilters);
+
+      var viewAllTopicsBtn = document.getElementById('view-all-topics-btn');
+      if (viewAllTopicsBtn) {
+        viewAllTopicsBtn.addEventListener('click', function () {
+          state.activeRail = 'trending';
+          state.activeFormat = 'all';
+          state.activeTopic = null;
+          renderAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      var searchForm = document.getElementById('explore-search-form');
+      var searchInput = document.getElementById('explore-search-input');
+      if (searchForm && searchInput) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          state.searchQuery = searchInput.value.trim();
+          state.activeRail = null;
+          renderAll();
+        });
+      }
+
+      // Public Dynamic Catalog API for Database Integration
+      window.PSYKAI_CATALOG = {
+        setResources: function (items) {
+          if (Array.isArray(items)) {
+            state.resources = items;
+            renderAll();
+          }
+        },
+        updateResource: function (id, patch) {
+          state.resources = state.resources.map(function (r) {
+            return r.id === id ? Object.assign({}, r, patch) : r;
+          });
+          renderAll();
+        },
+        setTopics: function (topics) {
+          if (Array.isArray(topics)) {
+            state.topics = topics;
+            renderAll();
+          }
+        },
+        setFormats: function (formats) {
+          if (Array.isArray(formats)) {
+            state.formats = formats;
+            renderAll();
+          }
+        },
+        openFilteredGrid: function (opts) {
+          opts = opts || {};
+          state.activeRail = opts.rail || null;
+          state.activeFormat = opts.format || 'all';
+          state.activeTopic = opts.topic || null;
+          state.searchQuery = opts.query || '';
+          renderAll();
+        }
+      };
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

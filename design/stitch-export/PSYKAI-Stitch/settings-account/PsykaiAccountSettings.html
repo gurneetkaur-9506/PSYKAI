@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Account Settings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- AUTHENTICATED NAVIGATION -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-display text-headline-sm tracking-tight text-on-surface"><span data-design-text-token="headline-sm">PSYKAI</span></a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Home</span></a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Explore</span></a>
+          <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Topics</span></a>
+          <a href="../collections/PsykaiCollections.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Collections</span></a>
+          <a href="../my-library/PsykaiMyLibrary.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">My Library</span></a>
+        </nav>
+        <a href="../profile/PsykaiProfile.html" aria-label="Back to profile" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-sm border border-outline bg-surface-container-low hover:border-highlight-red">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE2DfENPlZY3wBxsM0ymLr2Wu06_aKEqR0ltssDiNs3f-yJ_6GWL8IyEjTuqv2S2NlumattwMdv7fzeGeRP_5hkju6L1yTPFk6N7bzKlaGMYA0eZo51EPFy4bJjz5noXMnl1-0JaHBLpSDG2iPr-JnEeoIRCyTjIZ6A2rFedtf5WzW3Xj9vlG49c8QkT8twCUTerYu-2ppOn3TsiM1yfBqiLe2gtpZtspCuscCtKEJCltgFW9RO0cTkw" alt="Gurneet Kaur" class="w-7 h-7 rounded-sm object-cover">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface hidden sm:inline">Gurneet Kaur</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-5 sm:px-6 lg:px-page-margin py-10 lg:py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="lg:col-span-3 bg-surface-container-low border border-outline rounded-sm p-3 flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant px-3 py-2">SETTINGS</span>
+          <a href="../settings-account/PsykaiAccountSettings.html" class="px-3 py-2.5 rounded-sm bg-surface border-l-2 border-highlight-red font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Account</span></a>
+          <a href="../profile/PsykaiProfile.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Personal Information</span></a>
+          <a href="../onboarding-interests/PsykaiInterestSelection.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Interests &amp; Preferences</span></a>
+          <a href="../settings-recommendations/PsykaiRecommendationSettings.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Recommendations</span></a>
+          <button type="button" data-subpanel="appearance" class="subpanel-btn text-left px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Appearance</span></button>
+          <button type="button" data-subpanel="notifications" class="subpanel-btn text-left px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Notifications</span></button>
+          <a href="../settings-privacy/PsykaiPrivacySettings.html" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Privacy &amp; Security</span></a>
+          <a href="../settings-privacy/PsykaiPrivacySettings.html#data-management" class="px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Data Management</span></a>
+          <button type="button" data-subpanel="help" class="subpanel-btn text-left px-3 py-2.5 rounded-sm font-body text-body-md text-on-surface-variant hover:text-on-surface hover:bg-surface"><span data-design-text-token="body-md">Help &amp; Support</span></button>
+          <a href="../auth-signin/PsykaiSignIn.html" class="mt-2 pt-3 border-t border-outline-variant px-3 py-2 font-body text-body-md text-on-surface-variant hover:text-on-surface"><span data-design-text-token="body-md">Sign Out</span></a>
+        </aside>
+
+        <!-- RIGHT PANEL -->
+        <div class="lg:col-span-9 flex flex-col gap-8">
+
+          <!-- ACCOUNT PANEL -->
+          <section id="panel-account" class="bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+            <div class="border-b border-outline pb-5 flex flex-col gap-1.5">
+              <div class="flex items-center gap-3">
+                <span class="w-4 h-px bg-highlight-red inline-block"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">ACCOUNT DETAILS</span>
+              </div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Account Settings</h1>
+            </div>
+
+            <div class="flex items-center gap-5 pb-5 border-b border-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE2DfENPlZY3wBxsM0ymLr2Wu06_aKEqR0ltssDiNs3f-yJ_6GWL8IyEjTuqv2S2NlumattwMdv7fzeGeRP_5hkju6L1yTPFk6N7bzKlaGMYA0eZo51EPFy4bJjz5noXMnl1-0JaHBLpSDG2iPr-JnEeoIRCyTjIZ6A2rFedtf5WzW3Xj9vlG49c8QkT8twCUTerYu-2ppOn3TsiM1yfBqiLe2gtpZtspCuscCtKEJCltgFW9RO0cTkw" alt="Gurneet Kaur" class="w-16 h-16 rounded-full object-cover border border-outline">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PROFILE PHOTOGRAPH</span>
+                <button type="button" class="px-4 py-1.5 bg-surface border border-outline rounded-sm font-body text-body-sm text-on-surface hover:border-highlight-red self-start">Upload new photo</button>
+              </div>
+            </div>
+
+            <form id="account-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="flex flex-col gap-1.5">
+                <label for="acc-name" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">DISPLAY NAME</label>
+                <input id="acc-name" type="text" value="Gurneet Kaur" class="bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-highlight-red focus:ring-0">
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="acc-user" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">USERNAME</label>
+                <input id="acc-user" type="text" value="gurneetkaur" class="bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-highlight-red focus:ring-0">
+              </div>
+
+              <div class="sm:col-span-2 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <label for="acc-email" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">EMAIL ADDRESS</label>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase px-2 py-0.5 border border-outline bg-surface text-on-surface">VERIFIED</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <input id="acc-email" type="email" value="gurneet.kaur@psykai.org" class="flex-1 bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-highlight-red focus:ring-0">
+                  <a href="../auth-verify-email/PsykaiEmailVerification.html" class="px-4 py-2.5 bg-surface border border-outline rounded-sm font-body text-body-sm text-on-surface hover:border-highlight-red text-center">Change email</a>
+                </div>
+              </div>
+
+              <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-surface border border-outline-variant rounded-sm">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">AUTHENTICATION</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-0.5">Connected Google Account · gurneet.kaur@gmail.com</p>
+                </div>
+                <a href="../auth-reset-password/PsykaiResetPassword.html" class="px-4 py-2 bg-surface-container border border-outline rounded-sm font-body text-body-sm text-on-surface hover:border-highlight-red self-start sm:self-auto">Change password</a>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="acc-lang" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">PREFERRED LANGUAGE</label>
+                <select id="acc-lang" class="bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-highlight-red focus:ring-0">
+                  <option>English (UK)</option>
+                  <option>English (US)</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="acc-region" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">COUNTRY OR REGION</label>
+                <select id="acc-region" class="bg-surface border border-outline rounded-sm px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-highlight-red focus:ring-0">
+                  <option>India</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>Canada</option>
+                </select>
+              </div>
+
+              <div class="sm:col-span-2 pt-4 border-t border-outline-variant flex items-center justify-between gap-4">
+                <span id="acc-saved-msg" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Changes saved.</span>
+                <div class="flex items-center gap-3 ml-auto">
+                  <button type="reset" class="px-4 py-2.5 border border-outline bg-surface rounded-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="label-lg" class="font-body text-label-lg">Cancel</span></button>
+                  <button type="submit" class="px-5 py-2.5 bg-primary text-on-primary rounded-sm hover:bg-highlight-red transition-colors"><span data-design-text-token="label-lg" class="font-body text-label-lg">Save Changes</span></button>
+                </div>
+              </div>
+            </form>
+          </section>
+
+          <!-- APPEARANCE SUBPANEL -->
+          <section id="panel-appearance" hidden class="bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+            <div class="border-b border-outline pb-5">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Appearance</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">Customize the reading and discovery environment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <button type="button" class="p-4 bg-surface border-2 border-highlight-red rounded-sm text-left flex flex-col gap-2">
+                <div class="h-12 w-full bg-surface-container border border-outline rounded-sm"></div>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Dark Mode — Default</span>
+              </button>
+              <button type="button" class="p-4 bg-surface border border-outline rounded-sm text-left flex flex-col gap-2 hover:border-highlight-red">
+                <div class="h-12 w-full bg-ivory border border-outline rounded-sm"></div>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Light Mode</span>
+              </button>
+              <button type="button" class="p-4 bg-surface border border-outline rounded-sm text-left flex flex-col gap-2 hover:border-highlight-red">
+                <div class="h-12 w-full bg-gradient-to-r from-surface to-ivory border border-outline rounded-sm"></div>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">System Default</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Reduced motion</span>
+                <input type="checkbox" class="rounded-sm bg-surface-container border-outline text-primary focus:ring-highlight-red">
+              </label>
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Higher contrast text</span>
+                <input type="checkbox" checked class="rounded-sm bg-surface-container border-outline text-primary focus:ring-highlight-red">
+              </label>
+            </div>
+          </section>
+
+          <!-- NOTIFICATIONS SUBPANEL -->
+          <section id="panel-notifications" hidden class="bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+            <div class="border-b border-outline pb-5">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Notification Settings</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">Manage archive updates across in-app and email channels.</p>
+            </div>
+            <div class="flex flex-col gap-3">
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm"><span class="font-body text-body-md text-on-surface">New personalized recommendations</span><input type="checkbox" checked class="rounded-sm bg-surface-container border-outline text-primary"></label>
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm"><span class="font-body text-body-md text-on-surface">New resources in followed topics</span><input type="checkbox" checked class="rounded-sm bg-surface-container border-outline text-primary"></label>
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm"><span class="font-body text-body-md text-on-surface">Updates from followed experts</span><input type="checkbox" checked class="rounded-sm bg-surface-container border-outline text-primary"></label>
+              <label class="flex items-center justify-between p-4 bg-surface border border-outline-variant rounded-sm"><span class="font-body text-body-md text-on-surface">Product announcements (optional)</span><input type="checkbox" class="rounded-sm bg-surface-container border-outline text-primary"></label>
+            </div>
+          </section>
+
+          <!-- HELP SUBPANEL -->
+          <section id="panel-help" hidden class="bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-5">
+            <div class="border-b border-outline pb-5">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Help &amp; Support</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <a href="../settings-recommendations/PsykaiRecommendationSettings.html" class="p-4 bg-surface border border-outline rounded-sm hover:border-highlight-red"><p class="font-headline text-title-md text-on-surface">How recommendations work</p><p class="font-body text-body-sm text-on-surface-variant mt-1">Understand how interests and formats shape your feed.</p></a>
+              <a href="../settings-privacy/PsykaiPrivacySettings.html" class="p-4 bg-surface border border-outline rounded-sm hover:border-highlight-red"><p class="font-headline text-title-md text-on-surface">Privacy Policy &amp; Terms</p><p class="font-body text-body-sm text-on-surface-variant mt-1">How PSYKAI protects your reading archive.</p></a>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="w-full bg-surface border-t border-outline py-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface">PSYKAI</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 PSYKAI. Curated Behavioural Science &amp; Psychological Cinema Archive.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById("account-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        document.getElementById("acc-saved-msg").removeAttribute("hidden");
+      });
+
+      document.querySelectorAll(".subpanel-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-subpanel");
+          ["account", "appearance", "notifications", "help"].forEach(function (id) {
+            var el = document.getElementById("panel-" + id);
+            if (el) {
+              if (id === target) el.removeAttribute("hidden");
+              else el.setAttribute("hidden", "");
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

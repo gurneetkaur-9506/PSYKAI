@@ -1,0 +1,301 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Interest Selection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- MINIMAL ONBOARDING HEADER -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="../landing-page/PsykaiLandingPage.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <span data-design-text-token="headline-sm">PSYKAI</span>
+        </a>
+
+        <a href="../explore-discovery/PsykaiExploreDiscovery.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red py-1 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Skip for now</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 w-full py-10 lg:py-12">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin flex flex-col gap-10">
+
+        <!-- Editorial Intro -->
+        <section class="flex flex-col gap-4 max-w-2xl">
+          <div class="flex items-center gap-3">
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">PERSONALIZE YOUR ARCHIVE</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">What fascinates you about the <em class="italic font-normal">human mind</em>?</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">Choose at least five topics to personalize your discovery experience.</p>
+        </section>
+
+        <!-- 18-TOPIC INTEREST SELECTION GRID -->
+        <section aria-label="Psychology topics selection">
+          <div id="interest-grid" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 items-stretch">
+            <!-- Dynamically rendered 18 topic cards -->
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- STICKY BOTTOM ACTION BAR -->
+    <div class="sticky bottom-0 z-30 w-full bg-surface border-t border-outline">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin py-4 flex items-center justify-between gap-4">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+          <span id="selection-count-label" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">5 topics selected</span>
+          <span id="selection-hint-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">READY TO PERSONALIZE</span>
+        </div>
+
+        <!-- COMPONENT: button-primary-crimson -->
+        <button id="continue-btn" data-component-id="button-primary-crimson" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-sm border border-primary transition-colors duration-state-change ease-state-change hover:bg-highlight-red hover:border-highlight-red focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ivory disabled:opacity-40 disabled:cursor-not-allowed disabled:bg-surface-container disabled:border-outline disabled:text-on-surface-variant">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Continue</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="b7eaf38039324b86===../../images/topic_dark_psych.jpg|||d1a7eccdeda45df2===../../images/topic_manipulation.jpg|||c1b99b3d7cd7e53a===../../images/topic_attraction.jpg|||1b4db449907a5d56===../../images/topic_body_language.jpg|||23e262a69c7c256d===../../images/topic_biases.jpg|||4a757a94bd66f2e3===../../images/topic_criminal.jpg|||89f1d95398c729e5===../../images/topic_eq.jpg|||fefbebf7429884cb===../../images/topic_personality.jpg|||1a4b1f389b20011b===../../images/topic_neuroscience.jpg|||17432d3c6924209d===../../images/topic_relationships.jpg|||b8c35f7d54d3fcb0===../../images/topic_social_psych.jpg|||3e01e8f5446dafe8===../../images/topic_dreams.jpg|||a502b49b4a44c896===../../images/topic_deception.jpg|||62de9f0a62903d53===../../images/topic_persuasion.jpg|||2c61bb43cc2791d7===../../images/topic_behavioral_econ.jpg|||1ac517ba61122fea===../../images/topic_attachment.jpg|||bfc8af675bf5792c===../../images/topic_trauma_memory.jpg|||efad8d92dde8ceca===../../images/topic_decision_making.jpg">
+    (function () {
+      var topics = [
+        { id: 'dark-psychology', code: '01 / SHADOW', title: 'Dark Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrASpXwUuO-I5kJFnwJJ_PbZQPLowhhGAfgyWvAUNvboileEnfq_OudKlJ4Ht9tGwjgaNZAzVV8JPxucclGwU2WnWdw8RBXXozk6EOoKbr0tASEI3tbnI9mggHyfMwwtItZP6pD-GdSJ0EstHe30vk3HWum18q1BP7Xkyv3gtBsh3YfZ3PxuOY-Fw89tgwKF58LNhV1Yxch-XInXgcxq3j7S9QwZLK9fZd5Tzsa4o2oRa_JXFFWkrgAeD0U', selected: true },
+        { id: 'manipulation-influence', code: '02 / LEVERAGE', title: 'Manipulation & Influence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDAPSa6RQDclRXpkyL_B-8nbLBRkbDqvWFD308fAzrTFa3d318EUOhptOmNdNn7vXZhjJAPfu1sZvsgJmOpR7F9MQJRZNYwoxAm23Lk8vU8PWSAMYvhknD7EAT4lG_VV3gW8Im5YVRZLydJAHWJ3Ds2-bBz7XK0vUad-9Y-vgIRDyDRpJcledhwJNdP1uFFIo8lAPJl8D7KTN7UvcgcMa2parJstjx38w5kOSbrKeOY4JojSP_UmtQQ8wNM', selected: true },
+        { id: 'attraction-seduction', code: '03 / DESIRE', title: 'Attraction & Seduction', image: 'https://lh3.googleusercontent.com/aida/ALJJyrC0hsGW1wjUn1G1UB1ZeV3KUXjKZ4NKsk50dNo1Lv3k9dBD8S6n0yAn3uREn1v_iBpVIxjvP7Ts8chw6SP_qZyQJbZeEB0ry7MyqS3pZVmwnZC8ORWOE77eujP3Ts2J7C9SB8vEVe7klo5pEGVFcVq0j64db4ONUN6SSIaGGADwpIMXrnR4qeGEQXD6VwkTiR4uREl1IluLUwQwWqU0OurlwliGB9qGkzrOOP4Cy4TinHf2CSZzzuV7_w', selected: false },
+        { id: 'body-language', code: '04 / KINESICS', title: 'Body Language', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNPCSX1wxhGIaC3h74YC77VvQ2q6PsTjWTcVBYN3H_61qCbPVqWIOTtSPEd0F1n5FZhig06NDA5vO1oyVuwX61Oj3ErLSD-hBgWP0WxJts2Uid_bf4eJDgPeALPF0-E_rOf6I_ezxMQf8zdm9Ck_sqRSJFuSIOi2k5AGWvfmt-SrGXoKbJgnJcH2_EXxTx8bt8bOar_B7WngCCN59Y3syr_wCK4kFu26oeuNClFFMvyy4KY2lWe5INHYoICg', selected: true },
+        { id: 'cognitive-biases', code: '05 / HEURISTICS', title: 'Cognitive Biases', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbTUYAtxVdRqH7650m7tpi3kJaydTzW8cPqDvMc1whs1G9EhZftx9eKLy-TSfzDKeyhcmEyHfkGyWnCi4GFfCXhzaZ5LC-Q7DtuuNva6iC09bq3c6NcSqD41WtqJ1l9n-jD4XJa_dVp0vZa5r1n3Urpzbn52jJL99LhwSc9IzuA7wrX19ahBCkvLH4stytQgsQ4LtWn246y-HsDT2CoU20zRFH9jf_xxke4kbny7vVHmNrRYw', selected: true },
+        { id: 'criminal-psychology', code: '06 / FORENSIC', title: 'Criminal Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAUn3MVOkMzNcjd7kvIUmefZVJ9mJbO3SR-EKttzUqJkmAQ4nvuBpLSeEui4EmHVJr7AdRzQZ_M0a_DfU1Rp2wuBxFMSvR8326e-AZQd4pGJGapF7jH7NtyHKbF5rdFWefQsP5oNmeRMYgWa5NDPW_jKLmz5CUZx-b_UJy-0iYhodoGyoYHuJdzyxGTjL2Gi-z8_PWv5ML7rIlnTuKCT0I1eJcmf6HmIguMZom08JrsIe_jtsIHz17H', selected: false },
+        { id: 'emotional-intelligence', code: '07 / AFFECT', title: 'Emotional Intelligence', image: 'https://lh3.googleusercontent.com/aida/ALJJyrD5KLqtWdM2un_p9rQVC8aZxHf4GfD8QFXPyyiDCOLn5LMQ2jqKWnFyNp6NIibOVRjKdqQI0HWoL_1lBaJYfRtJFxyvf83JqyfdliN1l2PlEQDO-KI4i-lLQsh4X5F92TPtRTExwRCLdC28l83YUPzU0WU7DyxnoTThMigw_fieCmehNQX4QZvRr8GGQX1JBHJvw7RBWe-03ftFBI7lIGdUk3-RJKBppONFu7Ui8yyiZLI', selected: false },
+        { id: 'personality-psychology', code: '08 / TRAITS', title: 'Personality Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAMbGYn6ftIcZIe3F0aiXpNWfvwic80zwNTTS9vOE0FbHjeQ_DlVvwgoar6JWPwU5B_mkiZZbpCWjJfzxmz88ieP9KguCn_rxbItyYqEOo7EvO2yDk8sSgza2_QRBR7nyU4_H_ZFnp4YLO7oYv6DuVNb2uUyTrRj5Ie2wE7Wb-34xq2rvaGvhFFtD7oksSnG12LhGq4Vxpk2eOKJjWeFyR9RJEeYCix87l_MxdTDOjp6lOCWYBLB6312hYY', selected: false },
+        { id: 'neuroscience', code: '09 / NEURAL', title: 'Neuroscience', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAiWCvc04BaEIR74A1WcYAQt1wFmbK_aHE93PW1MqSy8j_OAET99h78aCXww09umKFQgnAENE-ZpdN9cL_UCS20UxMzl3fItMRvLH4q-W23CzCOXuw6hTWeuYBzJZMmyYAYXQu4h_aBUBbW44ibpbjtHSJn7J3ufVmBfKSGxXxwdlcBUSkWPGDktZMz7WUuerO2aAiglHyLjY46bG2IEiYE5wuQE2_ddp95ppBPXbWVQTreS2X4pMinILnepw', selected: false },
+        { id: 'relationships', code: '10 / BONDING', title: 'Relationships', image: 'https://lh3.googleusercontent.com/aida/ALJJyrASLk-TjnsRuiqubuFQOayrVCDa_T_v6iYGrKnbZ0Pbatpm8kepIU4O9_3_qTnKSEEajbsOU5uweOmpQp8egqTKgePrqES3SHiBC7W9FTrG_Y8YZjIHo_J1zz3wb0gk6czw0zvAK5Qjvrhbxz3q6uAU42T4RirlSw83TAJgcdy13knj4h5P2MWttKZaYaCx_h0Zpv32QwTcuh9PCJTleb9kujjdTLjRj41mIF2aPgDwBtic2Y66PvV-NeImxg', selected: false },
+        { id: 'social-psychology', code: '11 / CONFORMITY', title: 'Social Psychology', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCBVQ2Ki8l9J8g7MijK6JoIN8GV0732qtjuJGMmZN_LpGL2SjWtTq18zJEXwg595-UhglFYHml8PumN8CEUOlxrHNq7Jkpu0lAcV1TCFjbhCdbK8-EjvS4g4v2zMqPV30jxnz-nsEN1wwq9vJxgrx2cYxtbaHZOk6GbtSmmun-RZkHoJeMIf1VFjW9iW_q2FGukvxAALtr7opNEJfaIPfppTstls9iVTFSpF9Zrli1qXKiYnG3AUKoRGUHSWw', selected: false },
+        { id: 'dreams-subconscious', code: '12 / ONIRIC', title: 'Dreams & the Subconscious', image: 'https://lh3.googleusercontent.com/aida/ALJJyrA2m9VRuOx6VnfvX0A1imQ6A3adgJLbgD9YF87gf_cobeOwIoz69ojbchYT_CAjbsspYTdVppbm2fEewOzMs6dj33R38p0Yru65GiNWRDbGkaT8NNrekqRkD2zzVd8ZbBkebNTE8itJCoeIGbudG5AcN_4C9zGQzJ2w6zmKZ17j9tN15Pb4cbrw_PB2ltIMM4CAVIDRr8KtyqyNDHiGZDADblsiTIiCKgHWmTTr0MdV0OE0S-o', selected: false },
+        { id: 'deception-lie-detection', code: '13 / VERACITY', title: 'Deception & Lie Detection', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFqe79CFJj8VljGTSNbzR-N00ZV_rTSQYfh3zpfPZsX5c6vrXckPoutdHR7gZFqkFFyherGQExaJ3ZsRv3TQXOpGL08gdq3ttjDCQgSrwhAtsUTVfraI2bVswJB8VOr2qkORT-r_mWIKmdqdnLeLjijeRvUiVTV_qCcbDIYR4QvHdDQg46Ww7PZMTPNlWqxekE6554xpULcpvBUd1Ji8vDjeOJNwRMv2DClWK5edAwuVGT9LRwEEXj-A', selected: true },
+        { id: 'persuasion', code: '14 / RHETORIC', title: 'Persuasion', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCdgFivY5c1UMT4HlGY3HtvKg3X279NHpF5v9SibKwcATygyePEdyoMKTtXg6r-3zn-Pi9qowY6mFNJjNa9A3AwfHWFDnbDKCmX_unOdvuFEWUnYK3SvlmKk3KY0uwAZLzvc4FLmUC_8qtBlBiT5mXbXwF2I-hWCuIQDHb0wWvAHHprv9GavsLig3kKK3aRCspl0ekE-f6etGZLS4I7qRRT5D9ys1O-k-2UKH0FHFFJb5o2KrodbB6YQoc', selected: false },
+        { id: 'behavioural-economics', code: '15 / INCENTIVES', title: 'Behavioural Economics', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDOxtxDeI1HAClFlMdB7wkIiu0Ee-2oIwmllxa4taOBqZqwyITvvyJ6ea_Z_moUI4hBqiGa80VJgfksR_cSM6nXYsZaR_nUMsyzPwxbVw6GPyN33cEIwz_9HWyIPZQnSRRwCzW9rOnUOz0FTQpH347n6Qb1jy9-bHiAF_uZgEQhQQC-qwKhnXK3TmF_2brQ_qQdfKeL8eNoB3Ktxox-XN3Dl_VSe6YmN0cqzsia8IHQWOPlnmnL3au5eHIOCO8d', selected: false },
+        { id: 'attachment-theory', code: '16 / ATTACHMENT', title: 'Attachment Theory', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDfwF52ptPPfbf2Ye-zJMbBS8qW9DCGtPXd_YVMl8wLwwVPcT_EChIMO5n9EtFkbskwAFjubStkRdHu79ThzbOJqxMpMqAHdGIFy_RMNdZ9d0X0tXYt61XXp234j7d029i4gD7rS6uTkIk3Eon2fwTExvtGhfnIvn3WlDdAVQkO6S9q01LVIQCjFCuwBkD-TenbZq2dQ_BLbMYjF0x7e1Gllf2VAvEdBNL-CQYuvoKsUu5IY2FhXMQAAVU', selected: false },
+        { id: 'trauma-memory', code: '17 / RECALL', title: 'Trauma & Memory', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAeOLrV9Qg_q9Vc2SORyKK_xbLDFUDbN8L7QkFXvLiXn9CIIjOJSelg-fzAH4TMHwe6qi5i1OK_Ftw-PlMB0FJU2tK_FHvhlZD7V_w_LDS6zxu5HR63GDBWMT0AFKlzg_JVA2KM5wT68Ob6NWSdljj7teAqv6Nppo1vB1enuOZJrD68GV_rvN443S0BEL4vzxkdWwDHZO3pnK1whpJ39FfRVOJePUo2D8PlMXbDwijgY3GpfnbULQt8DQg08Jw', selected: false },
+        { id: 'human-decision-making', code: '18 / JUDGMENT', title: 'Human Decision-Making', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCx05SarHta6SB-LzEfQOBhVeUnGLYI5D3sKqJj1fMFlANLsHjNENsnBT_TEH2X2OR0u80_66gfLOLrNKZ-ICQRgEjkmZi_hldE3OJHzD2CYyd8bydLfdbAGTH37Lfwlxyy3OhJBZ_OxPDGILV5yHz2lNGP9p82CQSy3eQmK1pVTBDH5rNK4jIKn8J4rT89h84v7erwk9weVPPwzhHfrOsH3CZjTrSe5unPFgtWkSsuLLAfqwG8ygzcPMmVEr079g', selected: false }
+      ];
+
+      var gridEl = document.getElementById('interest-grid');
+      var countLabel = document.getElementById('selection-count-label');
+      var hintLabel = document.getElementById('selection-hint-label');
+      var continueBtn = document.getElementById('continue-btn');
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderGrid() {
+        if (!gridEl) return;
+        gridEl.innerHTML = topics.map(function (t) {
+          var borderClass = t.selected ? 'border-highlight-red' : 'border-outline hover:border-highlight-red';
+          var scrimOpacity = t.selected ? 'opacity-50' : 'opacity-90 group-hover:opacity-60';
+          var checkBoxClass = t.selected
+            ? 'bg-primary border-highlight-red text-on-primary'
+            : 'bg-surface border-outline text-transparent group-hover:border-highlight-red';
+
+          return (
+            '<button ' +
+              'type="button" ' +
+              'role="checkbox" ' +
+              'aria-checked="' + String(t.selected) + '" ' +
+              'data-topic-id="' + escapeHtml(t.id) + '" ' +
+              'data-component-id="card-interactive" ' +
+              'data-component-type="card" ' +
+              'data-component-variant="interactive" ' +
+              'class="group relative flex flex-col justify-between text-left min-h-56 p-4 bg-surface-container border ' + borderClass + ' rounded-sm overflow-hidden transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight-red"' +
+            '>' +
+              '<img src="' + escapeHtml(t.image) + '" alt="' + escapeHtml(t.title) + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" />' +
+              '<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface-container-low/80 to-transparent transition-opacity duration-state-change ' + scrimOpacity + '"></div>' +
+              '<div class="relative z-10 flex justify-end w-full">' +
+                '<span class="inline-flex items-center justify-center w-6 h-6 rounded-sm border transition-colors duration-state-change ' + checkBoxClass + '" aria-hidden="true">' +
+                  '<span class="material-symbols-outlined text-body-md" style="font-variation-settings: \'FILL\' 1;">check</span>' +
+                '</span>' +
+              '</div>' +
+              '<header class="relative z-10 flex flex-col gap-1 mt-auto pt-8">' +
+                '<span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">' + escapeHtml(t.code) + '</span>' +
+                '<h2 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">' + escapeHtml(t.title) + '</h2>' +
+              '</header>' +
+            '</button>'
+          );
+        }).join('');
+
+        updateStatusBar();
+      }
+
+      function updateStatusBar() {
+        var count = topics.filter(function (t) { return t.selected; }).length;
+        if (countLabel) {
+          countLabel.textContent = count + (count === 1 ? ' topic selected' : ' topics selected');
+        }
+        if (hintLabel) {
+          if (count < 5) {
+            var remaining = 5 - count;
+            hintLabel.textContent = 'SELECT ' + remaining + ' MORE';
+          } else {
+            hintLabel.textContent = 'READY TO PERSONALIZE';
+          }
+        }
+        if (continueBtn) {
+          continueBtn.disabled = count < 5;
+        }
+      }
+
+      if (gridEl) {
+        gridEl.addEventListener('click', function (e) {
+          var card = e.target.closest('[data-topic-id]');
+          if (!card) return;
+          var id = card.getAttribute('data-topic-id');
+          topics.forEach(function (t) {
+            if (t.id === id) t.selected = !t.selected;
+          });
+          renderGrid();
+        });
+      }
+
+      if (continueBtn) {
+        continueBtn.addEventListener('click', function () {
+          if (continueBtn.disabled) return;
+          window.location.href = '../explore-discovery/PsykaiExploreDiscovery.html';
+        });
+      }
+
+      renderGrid();
+    })();
+  </script>
+
+
+</body></html>

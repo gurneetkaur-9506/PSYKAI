@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — AI Discovery Welcome</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. AUTHENTICATED NAVIGATION -->
+    <header class="w-full bg-surface border-b border-outline sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline text-on-surface hover:border-highlight-red">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors"><span data-design-text-token="headline-sm">PSYKAI</span></a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 lg:gap-8">
+          <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Home</span></a>
+          <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Explore</span></a>
+          <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Topics</span></a>
+          <a href="../collections/PsykaiCollections.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">Collections</span></a>
+          <a href="../my-library/PsykaiMyLibrary.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface py-1"><span data-design-text-token="body-md">My Library</span></a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 sm:gap-3 relative">
+          <a href="PsykaiAiWelcome.html" aria-current="page" class="inline-flex items-center gap-2 bg-primary text-on-primary px-3.5 py-2 rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">psychology</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg whitespace-nowrap">Ask PSYKAI</span>
+          </a>
+
+          <div class="relative">
+            <button id="notifications-btn" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="notifications-menu" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-highlight-red" aria-hidden="true"></span>
+            </button>
+            <div id="notifications-menu" hidden class="absolute right-0 mt-2 w-72 bg-surface-container border border-outline rounded-sm p-4 z-40">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-2 mb-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">ARCHIVE UPDATES</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface">1 NEW</span>
+              </div>
+              <a href="../topic-details/PsykaiTopicDetails.html" class="block text-left hover:text-ivory">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">New paper added in Dark Psychology</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-0.5">2H AGO</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="relative">
+            <button id="profile-menu-btn" type="button" aria-label="Open user profile menu" aria-expanded="false" aria-controls="profile-menu" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-sm border border-outline bg-surface-container-low hover:border-highlight-red">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE2DfENPlZY3wBxsM0ymLr2Wu06_aKEqR0ltssDiNs3f-yJ_6GWL8IyEjTuqv2S2NlumattwMdv7fzeGeRP_5hkju6L1yTPFk6N7bzKlaGMYA0eZo51EPFy4bJjz5noXMnl1-0JaHBLpSDG2iPr-JnEeoIRCyTjIZ6A2rFedtf5WzW3Xj9vlG49c8QkT8twCUTerYu-2ppOn3TsiM1yfBqiLe2gtpZtspCuscCtKEJCltgFW9RO0cTkw" alt="Gurneet Kaur" class="w-7 h-7 rounded-sm object-cover">
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-menu" hidden class="absolute right-0 mt-2 w-56 bg-surface-container border border-outline rounded-sm py-2 z-40">
+              <div class="px-4 py-2.5 border-b border-outline-variant">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Gurneet Kaur</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">@gurneetkaur</p>
+              </div>
+              <a href="../profile/PsykaiProfile.html" class="block px-4 py-2 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high"><span data-design-text-token="body-sm">My Profile</span></a>
+              <a href="../my-library/PsykaiMyLibrary.html" class="block px-4 py-2 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high"><span data-design-text-token="body-sm">My Library</span></a>
+              <a href="../onboarding-interests/PsykaiInterestSelection.html" class="block px-4 py-2 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high"><span data-design-text-token="body-sm">Edit Interests</span></a>
+              <a href="../settings-account/PsykaiAccountSettings.html" class="block px-4 py-2 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high"><span data-design-text-token="body-sm">Settings</span></a>
+              <a href="../auth-signin/PsykaiSignIn.html" class="block px-4 py-2 font-body text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high border-t border-outline-variant"><span data-design-text-token="body-sm">Sign Out</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline bg-surface-container-low px-5 py-4 flex flex-col gap-3">
+        <a href="../home-personalized/PsykaiPersonalizedHome.html" class="font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant">Home</a>
+        <a href="../explore-discovery/PsykaiExploreDiscovery.html" class="font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant">Explore</a>
+        <a href="../topic-details/PsykaiTopicDetails.html" class="font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant">Topics</a>
+        <a href="../collections/PsykaiCollections.html" class="font-body text-body-md text-on-surface-variant py-2 border-b border-outline-variant">Collections</a>
+        <a href="../my-library/PsykaiMyLibrary.html" class="font-body text-body-md text-on-surface-variant py-2">My Library</a>
+      </nav>
+    </header>
+
+    <!-- MAIN WORKSPACE: CONVERSATION SIDEBAR + AI WELCOME -->
+    <div class="flex-1 flex flex-col lg:flex-row relative">
+
+      <!-- Mobile Sidebar Drawer Backdrop -->
+      <div id="sidebar-backdrop" hidden class="fixed inset-0 bg-surface/80 z-30 lg:hidden"></div>
+
+      <!-- 2. CONVERSATION SIDEBAR -->
+      <aside id="conversation-sidebar" aria-label="Conversation history" class="fixed lg:static inset-y-0 left-0 z-40 w-72 shrink-0 bg-surface-container-low border-r border-outline flex flex-col min-h-[1024px] -translate-x-full lg:translate-x-0 transition-transform duration-surface-enter" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="p-4 border-b border-outline-variant flex items-center justify-between gap-2">
+          <a href="PsykaiAiWelcome.html" class="flex-1 inline-flex items-center justify-center gap-2 bg-surface-container border border-outline hover:border-highlight-red text-on-surface px-3 py-2 rounded-sm transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">New Conversation</span>
+          </a>
+          <button id="collapse-sidebar-btn" type="button" aria-label="Collapse sidebar" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline text-on-surface-variant hover:text-on-surface hover:border-highlight-red">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_right</span>
+          </button>
+        </div>
+
+        <div class="p-4 flex flex-col gap-3 border-b border-outline-variant">
+          <div class="relative">
+            <span class="material-symbols-outlined text-body-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+            <input id="search-conv-input" type="search" placeholder="Search conversations..." aria-label="Search conversations" class="w-full bg-surface border border-outline rounded-sm pl-9 pr-3 py-2 font-body text-body-sm text-on-surface placeholder:text-neutral-60 focus:border-highlight-red focus:ring-0">
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <button id="saved-responses-btn" type="button" class="inline-flex items-center gap-2 text-on-surface-variant hover:text-on-surface py-1">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Saved Responses</span>
+            </button>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">04</span>
+          </div>
+
+          <label class="flex items-center justify-between gap-2 pt-1 cursor-pointer">
+            <span class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true">visibility_off</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Private Conversation</span>
+            </span>
+            <input id="private-conv-toggle" type="checkbox" class="w-4 h-4 rounded-xs border-outline bg-surface text-primary focus:ring-highlight-red">
+          </label>
+        </div>
+
+        <div id="conversation-list" class="flex-1 overflow-y-auto p-4 flex flex-col gap-5">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant mb-2">TODAY</p>
+            <ul class="flex flex-col gap-1">
+              <li class="group flex items-center justify-between gap-1 px-2.5 py-2 rounded-sm hover:bg-surface-container border border-transparent hover:border-outline-variant">
+                <a href="../ai-conversation/PsykaiAiConversation.html" class="flex-1 min-w-0 truncate font-body text-body-sm text-on-surface"><span data-design-text-token="body-sm">Understanding Emotional Attachment</span></a>
+                <div class="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <button type="button" aria-label="Pin conversation" class="text-on-surface-variant hover:text-on-surface p-0.5"><span class="material-symbols-outlined text-body-sm">push_pin</span></button>
+                  <button type="button" aria-label="Rename conversation" class="text-on-surface-variant hover:text-on-surface p-0.5"><span class="material-symbols-outlined text-body-sm">edit</span></button>
+                  <button type="button" aria-label="Delete conversation" class="text-on-surface-variant hover:text-highlight-red p-0.5"><span class="material-symbols-outlined text-body-sm">delete</span></button>
+                </div>
+              </li>
+              <li class="group flex items-center justify-between gap-1 px-2.5 py-2 rounded-sm hover:bg-surface-container border border-transparent hover:border-outline-variant">
+                <a href="../ai-conversation/PsykaiAiConversation.html" class="flex-1 min-w-0 truncate font-body text-body-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="body-sm">Psychology Behind Manipulation</span></a>
+                <div class="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <button type="button" aria-label="Pin conversation" class="text-on-surface-variant hover:text-on-surface p-0.5"><span class="material-symbols-outlined text-body-sm">push_pin</span></button>
+                  <button type="button" aria-label="Rename conversation" class="text-on-surface-variant hover:text-on-surface p-0.5"><span class="material-symbols-outlined text-body-sm">edit</span></button>
+                  <button type="button" aria-label="Delete conversation" class="text-on-surface-variant hover:text-highlight-red p-0.5"><span class="material-symbols-outlined text-body-sm">delete</span></button>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant mb-2">YESTERDAY</p>
+            <ul class="flex flex-col gap-1">
+              <li class="group flex items-center justify-between gap-1 px-2.5 py-2 rounded-sm hover:bg-surface-container border border-transparent hover:border-outline-variant">
+                <a href="../ai-comparison/PsykaiAiComparison.html" class="flex-1 min-w-0 truncate font-body text-body-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="body-sm">Books About Human Behaviour</span></a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant mb-2">PREVIOUS 7 DAYS</p>
+            <ul class="flex flex-col gap-1">
+              <li class="group flex items-center justify-between gap-1 px-2.5 py-2 rounded-sm hover:bg-surface-container border border-transparent hover:border-outline-variant">
+                <a href="../ai-conversation/PsykaiAiConversation.html" class="flex-1 min-w-0 truncate font-body text-body-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="body-sm">Understanding Criminal Psychology</span></a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant mb-2">OLDER CONVERSATIONS</p>
+            <ul class="flex flex-col gap-1">
+              <li class="group flex items-center justify-between gap-1 px-2.5 py-2 rounded-sm hover:bg-surface-container border border-transparent hover:border-outline-variant">
+                <a href="../ai-contextual-panel/PsykaiAiContextualPanel.html" class="flex-1 min-w-0 truncate font-body text-body-sm text-on-surface-variant hover:text-on-surface"><span data-design-text-token="body-sm">Psychological Movies Like Gone Girl</span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN WELCOME STAGE -->
+      <main class="flex-1 relative flex flex-col justify-between overflow-hidden">
+        <!-- Subtle Monochromatic Psychological Artwork Backdrop -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOrIf-z2wEvYYNfotlDrxrHcCl3LNzXQFNeJQ17wP9GQw_1T1oV9z8RmhJaUK-g0lmBz33uWKRMEqSgq7urwO3t5S6ClB26Fqs079D-kH6MAuzqMKnbD-W1sxrb5mYKFfUEhqVUZrWVr61bim5SDYJp-v8GPNdjI8O3bKRhOYHnSiG-KxZOsviALJMXMgjHV6cO-tK1oSjrmKbLEPB_EJhSvjD9RTYFToUvDvTqu1Ua7Yy9zSMy5AtY0nTnjs" alt class="w-full h-full object-cover object-center opacity-25">
+          <div class="absolute inset-0 bg-gradient-to-b from-surface via-surface/70 to-surface"></div>
+        </div>
+
+        <!-- Top Bar inside Main Stage (Mobile sidebar trigger & Desktop reopen) -->
+        <div class="relative z-10 px-5 sm:px-8 pt-5 flex items-center justify-between">
+          <button id="open-sidebar-btn" type="button" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red lg:hidden">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">history</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">HISTORY</span>
+          </button>
+          <span id="private-badge" hidden data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant border border-outline px-2.5 py-1 rounded-sm bg-surface-container-low">PRIVATE MODE · HISTORY NOT SAVED</span>
+        </div>
+
+        <!-- 3. AI DISCOVERY WELCOME & 4. INTELLIGENT SEARCH INPUT -->
+        <section class="relative z-10 w-full max-w-4xl mx-auto px-5 sm:px-8 py-12 lg:py-16 flex flex-col items-center text-center">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">PSYKAI INTELLIGENCE</span>
+            <span class="w-5 h-px bg-highlight-red inline-block"></span>
+          </div>
+
+          <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-surface text-balance mb-4">
+            What&#39;s on your <em class="italic font-normal">mind</em>?
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty mb-10">
+            Ask a question. Discover the psychology behind it. Explore the resources that bring it to life.
+          </p>
+
+          <!-- Discovery Modes Selector -->
+          <div role="tablist" aria-label="Discovery modes" class="w-full flex flex-wrap items-center justify-center gap-2 mb-4">
+            <button type="button" role="tab" aria-selected="true" class="mode-tab px-3.5 py-1.5 rounded-sm border border-highlight-red bg-surface-container text-on-surface font-body text-body-sm"><span data-design-text-token="body-sm">Explain a Concept</span></button>
+            <button type="button" role="tab" aria-selected="false" class="mode-tab px-3.5 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red font-body text-body-sm"><span data-design-text-token="body-sm">Find Resources</span></button>
+            <a href="../ai-comparison/PsykaiAiComparison.html" class="px-3.5 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red font-body text-body-sm"><span data-design-text-token="body-sm">Compare Resources</span></a>
+            <button type="button" role="tab" aria-selected="false" class="mode-tab px-3.5 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red font-body text-body-sm"><span data-design-text-token="body-sm">Explore Research</span></button>
+            <button type="button" role="tab" aria-selected="false" class="mode-tab px-3.5 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red font-body text-body-sm"><span data-design-text-token="body-sm">Find Similar Content</span></button>
+          </div>
+
+          <!-- Large Central Conversational Input Box -->
+          <form action="../ai-conversation/PsykaiAiConversation.html" method="get" class="w-full bg-surface-container border border-outline rounded-sm p-4 sm:p-5 text-left focus-within:border-highlight-red transition-colors">
+            <label for="ai-prompt-input" class="sr-only">Ask anything about psychology, human behaviour or a resource you are looking for</label>
+            <textarea id="ai-prompt-input" rows="3" placeholder="Ask anything about psychology, human behaviour or a resource you&#39;re looking for..." class="w-full bg-transparent border-0 p-0 font-body text-body-lg text-on-surface placeholder:text-neutral-60 focus:ring-0 resize-none"></textarea>
+
+            <div class="mt-4 pt-4 border-t border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2">
+                <label for="format-select" class="sr-only">Resource format</label>
+                <select id="format-select" class="bg-surface-container-low border border-outline rounded-sm px-3 py-1.5 font-body text-body-sm text-on-surface focus:border-highlight-red focus:ring-0">
+                  <option>All Resources</option>
+                  <option>Books</option>
+                  <option>Research Papers</option>
+                  <option>Articles</option>
+                  <option>Videos</option>
+                  <option>Podcasts</option>
+                  <option>Movies &amp; Series</option>
+                  <option>Anime</option>
+                  <option>Experts</option>
+                </select>
+
+                <label for="topic-select" class="sr-only">Topic preference</label>
+                <select id="topic-select" class="bg-surface-container-low border border-outline rounded-sm px-3 py-1.5 font-body text-body-sm text-on-surface-variant focus:border-highlight-red focus:ring-0">
+                  <option>All Topics</option>
+                  <option>Dark Psychology</option>
+                  <option>Manipulation &amp; Influence</option>
+                  <option>Emotional Attachment</option>
+                  <option>Criminal Psychology</option>
+                  <option>Body Language</option>
+                </select>
+
+                <button id="toggle-filters-btn" type="button" aria-expanded="false" aria-controls="search-filters-bar" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-outline bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:border-highlight-red">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">tune</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Filters</span>
+                </button>
+              </div>
+
+              <button type="submit" aria-label="Send query to PSYKAI" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors shrink-0">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Ask PSYKAI</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+            <div id="search-filters-bar" hidden class="mt-3 pt-3 border-t border-outline-variant flex flex-wrap items-center gap-4">
+              <label class="inline-flex items-center gap-2 font-body text-body-sm text-on-surface-variant cursor-pointer">
+                <input type="checkbox" checked class="w-4 h-4 rounded-xs border-outline bg-surface text-primary focus:ring-highlight-red">
+                <span>Peer-reviewed sources first</span>
+              </label>
+              <label class="inline-flex items-center gap-2 font-body text-body-sm text-on-surface-variant cursor-pointer">
+                <input type="checkbox" class="w-4 h-4 rounded-xs border-outline bg-surface text-primary focus:ring-highlight-red">
+                <span>Free &amp; open-access only</span>
+              </label>
+              <label class="inline-flex items-center gap-2 font-body text-body-sm text-on-surface-variant cursor-pointer">
+                <input type="checkbox" class="w-4 h-4 rounded-xs border-outline bg-surface text-primary focus:ring-highlight-red">
+                <span>Beginner-friendly</span>
+              </label>
+            </div>
+          </form>
+
+          <!-- 5. SUGGESTED QUESTIONS (01–06) -->
+          <div class="w-full mt-10 text-left">
+            <div class="flex items-center justify-between mb-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">SUGGESTED INQUIRIES</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">06 PROMPTS</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-stretch">
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">01 · DARK PSYCHOLOGY</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">psychology</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Why do people manipulate others?</p>
+              </a>
+
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">02 · BOOKS</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">menu_book</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Recommend psychology books for a beginner.</p>
+              </a>
+
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">03 · ATTRACTION</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">favorite</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">What makes someone emotionally attractive?</p>
+              </a>
+
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">04 · CINEMA</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">movie</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Suggest psychological thrillers based on unreliable narrators.</p>
+              </a>
+
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">05 · BEHAVIOUR</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">visibility</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">What does science say about body language?</p>
+              </a>
+
+              <a href="../ai-conversation/PsykaiAiConversation.html" class="group flex flex-col justify-between p-5 bg-surface-container-low border border-outline rounded-sm hover:border-highlight-red hover:bg-surface-container transition-colors h-full">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">06 · ATTACHMENT</span>
+                  <span class="material-symbols-outlined text-body-md text-on-surface-variant group-hover:text-on-surface" aria-hidden="true">hub</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Why do people develop emotional attachments?</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 12. TRUST AND TRANSPARENCY DISCLAIMER FOOTER -->
+        <footer class="relative z-10 w-full border-t border-outline bg-surface py-5 px-5 sm:px-8">
+          <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              AI-generated explanations may contain errors. Check the linked sources for important information.
+            </p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant shrink-0">EDUCATIONAL DISCOVERY ARCHIVE</span>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          const open = mobileDrawer.hasAttribute('hidden');
+          mobileDrawer.toggleAttribute('hidden', !open);
+          mobileToggle.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      const notifBtn = document.getElementById('notifications-btn');
+      const notifMenu = document.getElementById('notifications-menu');
+      const profBtn = document.getElementById('profile-menu-btn');
+      const profMenu = document.getElementById('profile-menu');
+
+      if (notifBtn && notifMenu) {
+        notifBtn.addEventListener('click', function () {
+          const open = notifMenu.hasAttribute('hidden');
+          notifMenu.toggleAttribute('hidden', !open);
+          notifBtn.setAttribute('aria-expanded', String(open));
+          if (profMenu) profMenu.setAttribute('hidden', '');
+        });
+      }
+      if (profBtn && profMenu) {
+        profBtn.addEventListener('click', function () {
+          const open = profMenu.hasAttribute('hidden');
+          profMenu.toggleAttribute('hidden', !open);
+          profBtn.setAttribute('aria-expanded', String(open));
+          if (notifMenu) notifMenu.setAttribute('hidden', '');
+        });
+      }
+
+      const sidebar = document.getElementById('conversation-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      const openSidebarBtn = document.getElementById('open-sidebar-btn');
+      const collapseSidebarBtn = document.getElementById('collapse-sidebar-btn');
+
+      if (openSidebarBtn && sidebar && backdrop) {
+        openSidebarBtn.addEventListener('click', function () {
+          sidebar.classList.remove('-translate-x-full');
+          backdrop.removeAttribute('hidden');
+        });
+      }
+      if (collapseSidebarBtn && sidebar && backdrop) {
+        collapseSidebarBtn.addEventListener('click', function () {
+          if (window.innerWidth < 1024) {
+            sidebar.classList.add('-translate-x-full');
+            backdrop.setAttribute('hidden', '');
+          } else {
+            sidebar.classList.toggle('hidden');
+          }
+        });
+      }
+      if (backdrop && sidebar) {
+        backdrop.addEventListener('click', function () {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.setAttribute('hidden', '');
+        });
+      }
+
+      const privateToggle = document.getElementById('private-conv-toggle');
+      const privateBadge = document.getElementById('private-badge');
+      if (privateToggle && privateBadge) {
+        privateToggle.addEventListener('change', function () {
+          privateBadge.toggleAttribute('hidden', !privateToggle.checked);
+        });
+      }
+
+      const filtersBtn = document.getElementById('toggle-filters-btn');
+      const filtersBar = document.getElementById('search-filters-bar');
+      if (filtersBtn && filtersBar) {
+        filtersBtn.addEventListener('click', function () {
+          const open = filtersBar.hasAttribute('hidden');
+          filtersBar.toggleAttribute('hidden', !open);
+          filtersBtn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      document.querySelectorAll('.mode-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.mode-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('border-highlight-red', 'bg-surface-container', 'text-on-surface');
+            t.classList.add('border-outline', 'bg-surface-container-low', 'text-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('border-highlight-red', 'bg-surface-container', 'text-on-surface');
+          tab.classList.remove('border-outline', 'bg-surface-container-low', 'text-on-surface-variant');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

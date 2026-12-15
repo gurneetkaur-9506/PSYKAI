@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSYKAI — Email Verification</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8B1015',
+        'on-primary': '#F5EFE6',
+        'deep-crimson': '#8B1015',
+        'highlight-red': '#B51F26',
+        'accent': '#B51F26',
+        'on-accent': '#F5EFE6',
+        'secondary': '#F5EFE6',
+        'on-secondary': '#090909',
+        'ivory': '#F5EFE6',
+        'background': '#090909',
+        'on-background': '#F5EFE6',
+        'surface': '#090909',
+        'on-surface': '#F5EFE6',
+        'surface-container-low': '#121212',
+        'surface-secondary': '#121212',
+        'surface-container': '#191919',
+        'surface-elevated': '#191919',
+        'surface-container-high': '#222222',
+        'on-surface-variant': '#CBC6BD',
+        'text-secondary': '#CBC6BD',
+        'outline': '#303030',
+        'outline-variant': '#242424',
+        'primary-20': '#680008',
+        'primary-30': '#8E1317',
+        'primary-40': '#B02D2B',
+        'neutral-10': '#1C1B1B',
+        'neutral-20': '#313030',
+        'neutral-60': '#929090',
+        'neutral-80': '#C9C6C5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'section-lg': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.02em', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.015em', fontWeight: '500' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '500' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.12em', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="relative min-h-[1024px] flex flex-col justify-between bg-surface overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcv6WS3QWQLo7blpaFf64ieydd8WsdncXHOzjSWUGueS9AFzEge00mlE9HcyqIOzEOH_LN87gmjasdFj8gpwm-9FkFx9F-tK9EZIAj2iuz9_HyNdOhGlSgFcai5LfCdtD_DFyfiH3UmTvg8-zTYZouAeKY-J8rzTO1Auohxeitj1PcV4L4vaRr4NbME4AmpM9XylLtmwAVlAzhbJcxrUbGDUlKkJYYvEK-xVQxnXH5Jp4DLXr5" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center opacity-15">
+    <div class="absolute inset-0 bg-gradient-to-b from-surface via-surface/90 to-surface"></div>
+
+    <header class="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between">
+      <a href="../landing-page/PsykaiLandingPage.html" class="font-display text-headline-sm tracking-tight text-on-surface hover:text-ivory transition-colors">
+        <span data-design-text-token="headline-sm">PSYKAI</span>
+      </a>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">VERIFICATION</span>
+    </header>
+
+    <main class="relative z-10 flex-1 flex items-center justify-center px-5 py-12">
+      <div class="w-full max-w-md bg-surface-container-low border border-outline rounded-sm p-6 sm:p-8 flex flex-col gap-6">
+
+        <!-- Minimal Scientific Line Artwork -->
+        <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+          <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="3" y="9" width="34" height="22" stroke="#303030" stroke-width="1"></rect>
+            <path d="M3 10L20 22L37 10" stroke="#F5EFE6" stroke-width="1"></path>
+            <circle cx="20" cy="22" r="2.5" fill="#B51F26"></circle>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">FIG. 03 / DISPATCH</span>
+        </div>
+
+        <!-- Pending Verification State -->
+        <div id="verify-pending-state" class="flex flex-col gap-5">
+          <div class="flex flex-col gap-2">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Check your inbox.</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              We&#39;ve sent a verification link to your email address. Verify your account to continue discovering PSYKAI.
+            </p>
+          </div>
+
+          <div class="p-3.5 bg-surface border border-outline rounded-sm flex items-center justify-between gap-3">
+            <span id="masked-email" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">a•••••r@psykai.org</span>
+            <button id="change-email-toggle" type="button" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface border-b border-outline hover:border-highlight-red">
+              <span data-design-text-token="body-sm">Change email</span>
+            </button>
+          </div>
+
+          <form id="change-email-form" hidden class="flex items-stretch gap-2">
+            <input id="new-verify-email" type="email" required placeholder="Enter new email" class="flex-1 bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-sm text-on-surface focus:border-highlight-red focus:ring-0">
+            <button type="submit" class="px-4 py-2 bg-primary text-on-primary rounded-sm font-body text-body-sm hover:bg-highlight-red">Update</button>
+          </form>
+
+          <div id="expired-banner" hidden class="p-3 bg-surface border border-highlight-red rounded-sm">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">This verification link has expired. Request a fresh link below.</p>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <button id="resend-verify-btn" type="button" class="w-full inline-flex items-center justify-center px-5 py-3 bg-primary text-on-primary rounded-sm border border-primary hover:bg-highlight-red hover:border-highlight-red transition-colors">
+              <span id="resend-verify-label" data-design-text-token="label-lg" class="font-body text-label-lg">Resend verification email</span>
+            </button>
+
+            <button id="simulate-verified-btn" type="button" class="w-full inline-flex items-center justify-center px-5 py-2.5 bg-surface border border-outline rounded-sm text-on-surface hover:border-highlight-red transition-colors">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Confirm Verification</span>
+            </button>
+          </div>
+
+          <div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+            <a href="../auth-signin/PsykaiSignIn.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface border-b border-transparent hover:border-highlight-red pb-0.5">
+              <span data-design-text-token="body-sm">Back to Sign In</span>
+            </a>
+            <button id="toggle-expired-btn" type="button" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">
+              <span data-design-text-token="body-sm">Simulate expired link</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Verified Success State -->
+        <div id="verify-success-state" hidden class="flex flex-col gap-5">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-4 h-px bg-highlight-red inline-block"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">ACCOUNT VERIFIED</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Email verified.</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Your account is ready. Select your psychological interests to personalize your discovery archive.
+            </p>
+          </div>
+
+          <a href="../onboarding-interests/PsykaiInterestSelection.html" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-primary text-on-primary rounded-sm hover:bg-highlight-red transition-colors">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Continue to Interest Selection</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+      </div>
+    </main>
+
+    <footer class="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-6 lg:px-page-margin py-6 flex items-center justify-between border-t border-outline-variant">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 PSYKAI</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">DECODE. DISCOVER. EVOLVE.</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var pending = document.getElementById("verify-pending-state");
+      var success = document.getElementById("verify-success-state");
+      var changeToggle = document.getElementById("change-email-toggle");
+      var changeForm = document.getElementById("change-email-form");
+      var masked = document.getElementById("masked-email");
+      var resendBtn = document.getElementById("resend-verify-btn");
+      var resendLabel = document.getElementById("resend-verify-label");
+      var expiredBanner = document.getElementById("expired-banner");
+
+      changeToggle.addEventListener("click", function () {
+        if (changeForm.hasAttribute("hidden")) changeForm.removeAttribute("hidden");
+        else changeForm.setAttribute("hidden", "");
+      });
+
+      changeForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var v = (document.getElementById("new-verify-email").value || "").trim();
+        if (v && v.indexOf("@") > 0) {
+          var parts = v.split("@");
+          masked.textContent = parts[0].charAt(0) + "•••••@" + parts[1];
+          changeForm.setAttribute("hidden", "");
+        }
+      });
+
+      resendBtn.addEventListener("click", function () {
+        expiredBanner.setAttribute("hidden", "");
+        resendLabel.textContent = "Verification Email Sent";
+        resendBtn.disabled = true;
+      });
+
+      document.getElementById("simulate-verified-btn").addEventListener("click", function () {
+        pending.setAttribute("hidden", "");
+        success.removeAttribute("hidden");
+      });
+
+      document.getElementById("toggle-expired-btn").addEventListener("click", function () {
+        expiredBanner.removeAttribute("hidden");
+      });
+    })();
+  </script>
+
+
+</body></html>
